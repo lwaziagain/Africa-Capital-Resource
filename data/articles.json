@@ -1,5 +1,759 @@
 [
   {
+    "id": "feed-d9a767a4095f708aa11467c8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "INEC says Edo mock accreditation successful despite late arrival of materials",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T19:46:57+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "INEC says Edo mock accreditation successful despite late arrival of materials",
+        "url": "https://businessday.ng/news/article/inec-says-edo-mock-accreditation-successful-despite-late-arrival-of-materials/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-658525062d146966d5adf9c1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kano graduates first batch of National Forest Guards to strengthen border security",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T19:42:00+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Kano graduates first batch of National Forest Guards to strengthen border security",
+        "url": "https://businessday.ng/news/article/kano-graduates-first-batch-of-national-forest-guards-to-strengthen-border-security/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-009bf8ef187f00bc9efbb3f6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "​INEC mock election records poor turnout in Anambra, polling units empty as officials arrive ate",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T19:34:28+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "​INEC mock election records poor turnout in Anambra, polling units empty as officials arrive ate",
+        "url": "https://businessday.ng/news/article/inec-mock-election-records-poor-turnout-in-anambra-polling-units-empty-as-officials-arrive-ate/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-faa87459d3be86162262dade",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Adebule’s death throws APC’s Lagos West ticket into 14-day deadline contest",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T19:30:08+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Adebule’s death throws APC’s Lagos West ticket into 14-day deadline contest",
+        "url": "https://businessday.ng/politics/article/adebules-death-throws-apcs-lagos-west-ticket-into-14-day-deadline-contest/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-a188f5713734cdf7a8ae046c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt seeks to turn AfCFTA into investment, trade opportunities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T19:05:35+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt seeks to turn AfCFTA into investment, trade opportunities",
+        "url": "https://dailynewsegypt.com/2026/11/28/egypt-seeks-to-turn-afcfta-into-investment-trade-opportunities/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-01f01402c760c38bf4817784",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt working on risk cover for investors in Africa, Kouchouk tells InovesTri 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T19:02:28+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt working on risk cover for investors in Africa, Kouchouk tells InovesTri 2026",
+        "url": "https://dailynewsegypt.com/2026/11/28/egypt-working-on-risk-cover-for-investors-in-africa-kouchouk-tells-inovestri-2026/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-9a1ef92de8385e048a994a21",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egyptian investment in Africa stands at $14bn and set to grow, says Abdelatty",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:57:22+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egyptian investment in Africa stands at $14bn and set to grow, says Abdelatty",
+        "url": "https://dailynewsegypt.com/2026/11/28/egyptian-investment-in-africa-stands-at-14bn-and-set-to-grow-says-abdelatty/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-382e76fd93d07aaaf37d881c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Madbouly tours Beni Suef factories and high-speed rail station",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:50:38+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Madbouly tours Beni Suef factories and high-speed rail station",
+        "url": "https://dailynewsegypt.com/2026/11/28/madbouly-tours-beni-suef-factories-and-high-speed-rail-station/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-affef24c65e91de59191528e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt prepares national grid for Dabaa nuclear power as Essmat reviews supply security",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:45:36+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt prepares national grid for Dabaa nuclear power as Essmat reviews supply security",
+        "url": "https://dailynewsegypt.com/2026/11/28/egypt-prepares-national-grid-for-dabaa-nuclear-power-as-essmat-reviews-supply-security/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-096b13d983b2e408bb2459bf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt explores rural development, blue economy partnerships with Italy’s CIHEAM Bari",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:41:57+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt explores rural development, blue economy partnerships with Italy’s CIHEAM Bari",
+        "url": "https://dailynewsegypt.com/2026/11/28/egypt-explores-rural-development-blue-economy-partnerships-with-italys-ciheam-bari/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-1abc858b34ab6d78eff3e8a4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos senator Idiat Adebule is dead",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:37:24+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Lagos senator Idiat Adebule is dead",
+        "url": "https://businessday.ng/news/article/lagos-senator-idiat-adebule-is-dead/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-7fcab22ead366f7438cd49a2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt identifies 30 victims of Warraq Ring Road fire, begins compensation procedures",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:35:55+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt identifies 30 victims of Warraq Ring Road fire, begins compensation procedures",
+        "url": "https://dailynewsegypt.com/2026/11/28/egypt-identifies-30-victims-of-warraq-ring-road-fire-begins-compensation-procedures/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-3becb3bfa73b0b8aa4fc9eb1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Military production minister reviews Q1 results of affiliated companies",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:32:19+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Military production minister reviews Q1 results of affiliated companies",
+        "url": "https://dailynewsegypt.com/2026/11/28/military-production-minister-reviews-q1-results-of-affiliated-companies/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-518c0c660905e33afdf50574",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "33 Egyptian companies showcase their products at Germany’s MEDICA, Food Ingredients Europe exhibitions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:22:10+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "33 Egyptian companies showcase their products at Germany’s MEDICA, Food Ingredients Europe exhibitions",
+        "url": "https://dailynewsegypt.com/2026/11/28/33-egyptian-companies-showcase-their-products-at-germanys-medica-food-ingredients-europe-exhibitions/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-05aa84b3c74592c4fdaa765c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt moves from economic stabilisation to comprehensive transformation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:17:02+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt moves from economic stabilisation to comprehensive transformation",
+        "url": "https://dailynewsegypt.com/2026/11/28/egypt-moves-from-economic-stabilisation-to-comprehensive-transformation/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-a13fa1be4620e80ed8c1147b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Anatomy of business resilience: Why your capital architecture dictates your survival",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T18:09:28+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "The Anatomy of business resilience: Why your capital architecture dictates your survival",
+        "url": "https://nairametrics.com/2026/11/28/the-anatomy-of-business-resilience-why-your-capital-architecture-dictates-your-survival/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-8e27f6c7bc11dea92ce48f5b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Senator Idiat Adebule dies at 56 after brief illness",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T17:57:08+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Senator Idiat Adebule dies at 56 after brief illness",
+        "url": "https://nairametrics.com/2026/11/28/senator-idiat-adebule-dies-at-56-after-brief-illness/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-adc9cbcd376fe275c5a39952",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Zichis targets N700 million monthly revenue as Nigeria’s poultry supply gap widens",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T17:50:51+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Zichis targets N700 million monthly revenue as Nigeria’s poultry supply gap widens",
+        "url": "https://nairametrics.com/2026/11/28/zichis-targets-n700-million-monthly-revenue-as-nigerias-poultry-supply-gap-widens/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-e92c57504a8504f4564d3924",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Former Lagos Deputy Governor Idiat Adebule Dies",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T17:50:35+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Former Lagos Deputy Governor Idiat Adebule Dies",
+        "url": "https://businesspost.ng/general/former-lagos-deputy-governor-idiat-adebule-dies/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-1517753259228f2ecd9615f1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ROX brings its 15,000 km African Grand Tour to Nigeria, with Etihad Airways as strategic partner",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T17:40:44+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "ROX brings its 15,000 km African Grand Tour to Nigeria, with Etihad Airways as strategic partner",
+        "url": "https://nairametrics.com/2026/11/28/rox-brings-its-15000-km-african-grand-tour-to-nigeria-with-etihad-airways-as-strategic-partner/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-1e688a48357742968a54c251",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos among African cities sinking faster than previously estimated – Report",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T17:16:24+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lagos among African cities sinking faster than previously estimated – Report",
+        "url": "https://nairametrics.com/2026/11/28/lagos-among-african-cities-sinking-faster-than-previously-estimated-report/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-e3233cd0789289c623719666",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Wale Tinubu, Otedola lead billionaire NGX gainers as Dangote loses N30.1 billion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T16:08:36+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Wale Tinubu, Otedola lead billionaire NGX gainers as Dangote loses N30.1 billion",
+        "url": "https://nairametrics.com/2026/11/28/wale-tinubu-otedola-lead-billionaire-ngx-gainers-as-dangote-loses-n30-1-billion/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-7af13fbd01f49a738bb875c6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CEO Weekends: Fawzia Ali-Kimanthi on Reinvention, Leadership and Paying It Forward",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T15:42:22+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "CEO Weekends: Fawzia Ali-Kimanthi on Reinvention, Leadership and Paying It Forward",
+        "url": "https://techmoran.com/2026/11/28/ceo-weekends-fawzia-ali-kimanthi-on-reinvention-leadership-and-paying-it-forward/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-b644b2b664b25b9d0d0897b9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Best-performing Nigerian stocks for the week ended November 27, 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T13:57:45+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Best-performing Nigerian stocks for the week ended November 27, 2026",
+        "url": "https://nairametrics.com/2026/11/28/best-performing-nigerian-stocks-for-the-week-ended-november-27-2026/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-6ec88a87a3220c1222e5f57e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos unveils December 2026 calendar with over 30 tourism, entertainment events",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T13:40:20+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lagos unveils December 2026 calendar with over 30 tourism, entertainment events",
+        "url": "https://nairametrics.com/2026/11/28/lagos-unveils-december-2026-calendar-with-over-30-tourism-entertainment-events/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-83d48a901cdb42430055fee6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s economic crisis goes beyond APC, PDP – Zinnc CEO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-28",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T13:34:00+00:00",
+    "collectedAt": "2026-11-28T21:14:09+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s economic crisis goes beyond APC, PDP – Zinnc CEO",
+        "url": "https://nairametrics.com/2026/11/28/nigerias-economic-crisis-goes-beyond-apc-pdp-zinnc-ceo/",
+        "date": "2026-11-28",
+        "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "feed-32493a186a1294220406a02b",
     "kind": "syndicated",
     "status": "published",
