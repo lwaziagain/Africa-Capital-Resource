@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-24cc3cc88cc4f0a42737d13f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Otti flags off 2026 Abia Secondary Schools Games with torch lighting",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T01:57:23+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Otti flags off 2026 Abia Secondary Schools Games with torch lighting",
+        "url": "https://businessday.ng/life/article/otti-flags-off-2026-abia-secondary-schools-games-with-torch-lighting/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-f9f7b64d1f8545f879e8639f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s improving fundamentals strengthen prospects for monetary easing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T01:51:59+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s improving fundamentals strengthen prospects for monetary easing",
+        "url": "https://businessday.ng/life/article/nigerias-improving-fundamentals-strengthen-prospects-for-monetary-easing/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-3eb5f35e8e1a99a47fd3a091",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Saraki warns Abdulrazaq against intimidating Kwara royal fathers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T01:49:37+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Saraki warns Abdulrazaq against intimidating Kwara royal fathers",
+        "url": "https://businessday.ng/life/article/saraki-warns-abdulrazaq-against-intimidating-kwara-royal-fathers/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-0697d9129a5588c010c84008",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "TUC threatens action over 14-year pension remittance failure, workers’ welfare in Rivers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "personal-finance",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T01:45:23+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "TUC threatens action over 14-year pension remittance failure, workers’ welfare in Rivers",
+        "url": "https://businessday.ng/life/article/tuc-threatens-action-over-14-year-pension-remittance-failure-workers-welfare-in-rivers/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-68e3357fd53d9364bfecca5d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "African stories deserve a place on global animation, entertainment industry – Solesi",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T01:40:36+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "African stories deserve a place on global animation, entertainment industry – Solesi",
+        "url": "https://businessday.ng/life/article/african-stories-deserve-a-place-on-global-animation-entertainment-industry-solesi/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-9a0b02779deb81e4320ffd4e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Come to Singapore, Understand Asia: Singapore as a Gateway to the Region",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T01:00:00+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Come to Singapore, Understand Asia: Singapore as a Gateway to the Region",
+        "url": "https://businesspost.ng/media-outreach/come-to-singapore-understand-asia-singapore-as-a-gateway-to-the-region/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "feed-d9a767a4095f708aa11467c8",
     "kind": "syndicated",
     "status": "published",
@@ -1069,6 +1243,35 @@
         "url": "https://nairametrics.com/2026/11/28/fcc-lifts-suspension-of-customs-recruitment-training-exercise-to-resume/",
         "date": "2026-11-28",
         "checked": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-d7b43a36af00c427fbad8401",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "World-Leading Scientific Minds to Gather at VinFuture Sci-Tech Week 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-28T10:57:00+00:00",
+    "collectedAt": "2026-11-29T02:34:01+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "World-Leading Scientific Minds to Gather at VinFuture Sci-Tech Week 2026",
+        "url": "https://businesspost.ng/media-outreach/world-leading-scientific-minds-to-gather-at-vinfuture-sci-tech-week-2026/",
+        "date": "2026-11-28",
+        "checked": "2026-11-29"
       }
     ]
   },
