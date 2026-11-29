@@ -1,5 +1,875 @@
 [
   {
+    "id": "feed-f02e3f85d454e2ba8e4c0469",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Arbeloa defends Calvin Bassey after costly error in Fulham defeat to Bournemouth",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:36:15+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Arbeloa defends Calvin Bassey after costly error in Fulham defeat to Bournemouth",
+        "url": "https://businessday.ng/sports/article/arbeloa-defends-calvin-bassey-after-costly-error-in-fulham-defeat-to-bournemouth/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-ec300699c0b7512bfba82a9a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Horizon Egypt secures EGP 15.5bn financing from NBE, Ajman Bank for SA’ADA New Cairo",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:17:10+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Horizon Egypt secures EGP 15.5bn financing from NBE, Ajman Bank for SA’ADA New Cairo",
+        "url": "https://dailynewsegypt.com/2026/11/29/horizon-egypt-secures-egp-15-5bn-financing-from-nbe-ajman-bank-for-saada-new-cairo/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-580617ffd083512f684a3602",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "INEC disowns NEIS over fake mock election results",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:12:40+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "INEC disowns NEIS over fake mock election results",
+        "url": "https://businessday.ng/politics/article/inec-disowns-neis-over-fake-mock-election-results/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-296d1aec9b7ed33c65de2fab",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "PosteFinances Senegal selects PaySky to develop digital banking platform",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:12:00+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "PosteFinances Senegal selects PaySky to develop digital banking platform",
+        "url": "https://dailynewsegypt.com/2026/11/29/postefinances-senegal-selects-paysky-to-develop-digital-banking-platform/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-a650e4c4e9e860937d25128a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi reviews Egypt’s Los Angeles 2028 Olympic preparations with sports minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:04:10+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi reviews Egypt’s Los Angeles 2028 Olympic preparations with sports minister",
+        "url": "https://dailynewsegypt.com/2026/11/29/al-sisi-reviews-egypts-los-angeles-2028-olympic-preparations-with-sports-minister/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-fcac78d30a023b287fab8d43",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CUBE Consultants explores AI-powered knowledge system for smarter decision-making",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:58:46+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "CUBE Consultants explores AI-powered knowledge system for smarter decision-making",
+        "url": "https://dailynewsegypt.com/2026/11/29/cube-consultants-explores-ai-powered-knowledge-system-for-smarter-decision-making/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-369f77c1474d5b9648bf6847",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FCCPC summons Air Peace, United Nigeria Airlines over festive fare surge",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:56:37+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FCCPC summons Air Peace, United Nigeria Airlines over festive fare surge",
+        "url": "https://businessday.ng/aviation/article/fccpc-summons-air-peace-united-nigeria-airlines-over-festive-fare-surge/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-90da8a8c13ab610b68787b59",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s Association of Real Estate Developers discusses local market challenges with Senate",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:55:56+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s Association of Real Estate Developers discusses local market challenges with Senate",
+        "url": "https://dailynewsegypt.com/2026/11/29/egypts-association-of-real-estate-developers-discusses-local-market-challenges-with-senate/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-61d836120138b41d2d0855dd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Namaa Holding launches asset management arm with portfolio exceeding EGP 5.5bn",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:53:05+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Namaa Holding launches asset management arm with portfolio exceeding EGP 5.5bn",
+        "url": "https://dailynewsegypt.com/2026/11/29/namaa-holding-launches-asset-management-arm-with-portfolio-exceeding-egp-5-5bn/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-4f0ac8010a4e7e6e5a28fdc8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Emzor offers 22% yield on N10 billion commercial paper",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:49:22+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Emzor offers 22% yield on N10 billion commercial paper",
+        "url": "https://nairametrics.com/2026/11/29/emzor-offers-22-yield-on-n10-billion-commercial-paper/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-e3e9d2ad5f9883fe35b21d70",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Royal Developments invests EGP 1bn in Monarch project, targets first-phase delivery in July 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:49:21+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Royal Developments invests EGP 1bn in Monarch project, targets first-phase delivery in July 2027",
+        "url": "https://dailynewsegypt.com/2026/11/29/royal-developments-invests-egp-1bn-in-monarch-project-targets-first-phase-delivery-in-july-2027/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-87ce5ffa109feafeb0dca1c8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Urbnlanes targets EGP 40bn in real estate sales in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:45:55+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Urbnlanes targets EGP 40bn in real estate sales in 2027",
+        "url": "https://dailynewsegypt.com/2026/11/29/urbnlanes-targets-egp-40bn-in-real-estate-sales-in-2027/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-92b88b8b5b246a3338dc7a42",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FCCPC summons Air Peace, United Nigeria Airlines over festive airfare hikes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:20:39+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FCCPC summons Air Peace, United Nigeria Airlines over festive airfare hikes",
+        "url": "https://nairametrics.com/2026/11/29/fccpc-summons-air-peace-united-nigeria-airlines-over-festive-airfare-hikes/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-57b3ed2eca401b2575767072",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cairo real estate market maintains resilience across sectors in Q3 2026: JLL",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:18:21+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cairo real estate market maintains resilience across sectors in Q3 2026: JLL",
+        "url": "https://dailynewsegypt.com/2026/11/29/cairo-real-estate-market-maintains-resilience-across-sectors-in-q3-2026-jll/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-da28bc0ae82bb4e0ce3aef74",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Absa, Vodacom Partner to Tap Africa’s Growing Digital Finance Market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:15:49+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Absa, Vodacom Partner to Tap Africa’s Growing Digital Finance Market",
+        "url": "https://techmoran.com/2026/11/29/absa-vodacom-partner-to-tap-africas-growing-digital-finance-market/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-a2e8ab652f594098b14a3ffb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Capital Agro Group launches AI-powered cold storage, logistics platform in Egypt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:07:59+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Capital Agro Group launches AI-powered cold storage, logistics platform in Egypt",
+        "url": "https://dailynewsegypt.com/2026/11/29/capital-agro-group-launches-ai-powered-cold-storage-logistics-platform-in-egypt/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-7a5b922ae64120bbb5efd3a9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "DR Congo signs preliminary fuel supply agreement with Dangote Refinery",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:06:14+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "DR Congo signs preliminary fuel supply agreement with Dangote Refinery",
+        "url": "https://nairametrics.com/2026/11/29/dr-congo-signs-preliminary-fuel-supply-agreement-with-dangote-refinery/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-ea0a43829b4e43f65435e72b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How to Get the Most Out of Your Samsung AC",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T17:05:23+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "How to Get the Most Out of Your Samsung AC",
+        "url": "https://techmoran.com/2026/11/29/how-to-get-the-most-out-of-your-samsung-ac/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-778028175f723d293adbad0c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cardoso: 53% of Nigerian adults save through banks, but only 10% borrow formally",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T16:44:33+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Cardoso: 53% of Nigerian adults save through banks, but only 10% borrow formally",
+        "url": "https://nairametrics.com/2026/11/29/cardoso-53-of-nigerian-adults-save-through-banks-but-only-10-borrow-formally/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-1d3534e9f4fa66a6f409f0c6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Roma considering January move for Ademola Lookman",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T15:54:57+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Roma considering January move for Ademola Lookman",
+        "url": "https://businessday.ng/sports/article/roma-considering-january-move-for-ademola-lookman/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-a4ad534e4e660e30446e9800",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Akpabio warns south-east against four-year presidential pact",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T15:47:13+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Akpabio warns south-east against four-year presidential pact",
+        "url": "https://businessday.ng/politics/article/akpabio-warns-south-east-against-four-year-presidential-pact/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-9c8e444d21125ad748d3e23c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX: Retail investors record N17.75 billion net buying in October",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T15:25:15+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX: Retail investors record N17.75 billion net buying in October",
+        "url": "https://nairametrics.com/2026/11/29/ngx-retail-investors-record-n17-75-billion-net-buying-in-october/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-65a25d146f104927a9ba05b8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX equity transactions rise 13.7% to N2.07 trillion in October, highest since July",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T15:11:04+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX equity transactions rise 13.7% to N2.07 trillion in October, highest since July",
+        "url": "https://nairametrics.com/2026/11/29/ngx-equity-transactions-rise-13-7-to-n2-07-trillion-in-october-highest-since-july/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-7579cd6aef1a6b28effbbab4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Detty December gets costlier as Lagos and Abuja accommodation bookings surge",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T15:02:04+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Detty December gets costlier as Lagos and Abuja accommodation bookings surge",
+        "url": "https://nairametrics.com/2026/11/29/detty-december-gets-costlier-as-lagos-and-abuja-accommodation-bookings-surge/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-74c00f74cbb3d66011c68ec6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Top 10 NMX 100 company CEOs with the largest followers on LinkedIn",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T14:31:05+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Top 10 NMX 100 company CEOs with the largest followers on LinkedIn",
+        "url": "https://nairametrics.com/2026/11/29/top-10-nmx-100-company-ceos-with-the-largest-followers-on-linkedin/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-117ade860e3dc252341e7ffd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T14:19:48+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+        "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-520866ecbb05e976754cbbd3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T13:18:57+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos",
+        "url": "https://nairametrics.com/2026/11/29/ndlea-busts-uk-deportee-producing-cannabis-laced-with-rat-poison-in-lagos/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-9858595deedee1999a88c09e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T12:43:32+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs",
+        "url": "https://nairametrics.com/2026/11/29/zichis-ceo-seeks-local-supply-chains-to-curb-nigerias-animal-feed-costs/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-f2caf17eacd1a3defa7b1297",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s foreign reserves lose $1.18 billion in 24 days, fall to $53.99 billion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T11:59:00+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s foreign reserves lose $1.18 billion in 24 days, fall to $53.99 billion",
+        "url": "https://nairametrics.com/2026/11/29/nigerias-foreign-reserves-lose-1-18-billion-in-24-days-fall-to-53-99-billion/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-215214d11f0216872111c33e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T11:31:10+00:00",
+    "collectedAt": "2026-11-29T19:07:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
+        "url": "https://nairametrics.com/2026/11/29/ncdmb-commissions-monarch-alloys-lagos-plant-after-80-million-investment/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "feed-4faaf410bd3bb1da34431539",
     "kind": "syndicated",
     "status": "published",
