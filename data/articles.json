@@ -1,5 +1,324 @@
 [
   {
+    "id": "feed-4faaf410bd3bb1da34431539",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Before the ballots: Yayi’s invitation to accountability",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T10:46:49+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Before the ballots: Yayi’s invitation to accountability",
+        "url": "https://businessday.ng/life/article/before-the-ballots-yayis-invitation-to-accountability/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-2154f96e7eef0aad7778f909",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Akande Oluwatobi, Favour Emmanuel win N500,000 for Air Peace Rebrand Challenge at Think UX 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T10:36:39+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Akande Oluwatobi, Favour Emmanuel win N500,000 for Air Peace Rebrand Challenge at Think UX 2026",
+        "url": "https://businessday.ng/aviation/article/akande-oluwatobi-favour-emmanuel-win-n500000-for-air-peace-rebrand-challenge-at-think-ux-2026/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-901a9d67636caee5210f7b60",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Streetbound: How a city can close its doors on homelessness",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T10:30:18+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Streetbound: How a city can close its doors on homelessness",
+        "url": "https://businessday.ng/life/article/streetbound-how-a-city-can-close-its-doors-on-homelessness/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-a30dadd6a95043de5582bcc6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Plateau parties delay campaigns, await presidential campaign council inauguration despite INEC nod",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T10:27:16+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Plateau parties delay campaigns, await presidential campaign council inauguration despite INEC nod",
+        "url": "https://businessday.ng/politics/article/plateau-parties-delay-campaigns-await-presidential-campaign-council-inauguration-despite-inec-nod/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-35b2ede7e8321c2c8ccca971",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Akande’s 10-year proposal for Tinubu presidency sparks fresh constitutional intrigues",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T10:20:22+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Akande’s 10-year proposal for Tinubu presidency sparks fresh constitutional intrigues",
+        "url": "https://businessday.ng/politics/article/akandes-10-year-proposal-for-tinubu-presidency-sparks-fresh-constitutional-intrigues/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-316224d3bfb67b951e11671d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T10:12:22+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities",
+        "url": "https://nairametrics.com/2026/11/29/nigerian-fmcg-stocks-rally-71-4-as-sector-begins-real-growth-recovery-sbg-securities/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-ecb44d211e3734801d99a691",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Moniepoint CEO warns AI could displace millions of white-collar workers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T09:55:08+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Moniepoint CEO warns AI could displace millions of white-collar workers",
+        "url": "https://nairametrics.com/2026/11/29/moniepoint-ceo-warns-ai-could-displace-millions-of-white-collar-workers/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-a30ae3375d0a49765515be81",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T09:37:44+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
+        "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-9931c8b73bce0627095cbaa9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tanzanian Government Increases Shareholding in Mortgage Refinance Company to 27.73% and Becomes Largest Shareholder",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T07:44:47+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Tanzanian Government Increases Shareholding in Mortgage Refinance Company to 27.73% and Becomes Largest Shareholder",
+        "url": "https://www.tanzaniainvest.com/construction/realestate/government-otr-tmrc-stake",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-012da8edc3abf85ee26bb1cb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why converting crypto to naira remains difficult – MyPadi AI CEO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "crypto",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T07:40:48+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Why converting crypto to naira remains difficult – MyPadi AI CEO",
+        "url": "https://nairametrics.com/2026/11/29/why-converting-crypto-to-naira-remains-difficult-mypadi-ai-ceo/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-bb61fbf92e1c2e59331fed6a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "TCN announces two-day electricity outage on Katsina-Daura line for railway project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-29",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T06:46:41+00:00",
+    "collectedAt": "2026-11-29T10:55:05+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "TCN announces two-day electricity outage on Katsina-Daura line for railway project",
+        "url": "https://nairametrics.com/2026/11/29/tcn-announces-two-day-electricity-outage-on-katsina-daura-line-for-railway-project/",
+        "date": "2026-11-29",
+        "checked": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "feed-24cc3cc88cc4f0a42737d13f",
     "kind": "syndicated",
     "status": "published",
