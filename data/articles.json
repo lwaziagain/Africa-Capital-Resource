@@ -1,5 +1,411 @@
 [
   {
+    "id": "feed-16985aae8ded06cbfb04b05d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mart Networks seeks to strengthen Nigeria’s IT ecosystem with integrated technology solutions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-30T00:28:54+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Mart Networks seeks to strengthen Nigeria’s IT ecosystem with integrated technology solutions",
+        "url": "https://businessday.ng/news/article/mart-networks-seeks-to-strengthen-nigerias-it-ecosystem-with-integrated-technology-solutions/",
+        "date": "2026-11-30",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-421d6b850cabe7a68890d4ee",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Akano Diamonds draws on African heritage to redefine luxury jewellery",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-30T00:23:07+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Akano Diamonds draws on African heritage to redefine luxury jewellery",
+        "url": "https://businessday.ng/life-culture/article/akano-diamonds-draws-on-african-heritage-to-redefine-luxury-jewellery/",
+        "date": "2026-11-30",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-7920472dc2bbc3c5013a77e7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Adebayo warns opposition against Anti-Tinubu coalition without clear agenda",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T22:00:09+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Adebayo warns opposition against Anti-Tinubu coalition without clear agenda",
+        "url": "https://businessday.ng/politics/article/adebayo-warns-opposition-against-anti-tinubu-coalition-without-clear-agenda/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-d95cad0c5ea9cd55f4a0d4f5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NCX, Jigawa build $6m agro-industrial clusters, set to create rural jobs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T21:35:39+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NCX, Jigawa build $6m agro-industrial clusters, set to create rural jobs",
+        "url": "https://businessday.ng/labour/article/ncx-jigawa-build-6m-agro-industrial-clusters-set-to-create-rural-jobs/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-6f67b839d171f0eb82b26b37",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian developers will fail without construction economics – Ameh",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T21:32:07+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigerian developers will fail without construction economics – Ameh",
+        "url": "https://businessday.ng/real-estate/article/nigerian-developers-will-fail-without-construction-economics-ameh/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-90b23a3e8142a2b86822d2a5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Suez Canal tows Saipem’s Perro Negro 4 rig to Port Said for first-of-its-kind repair",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T19:10:54+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Suez Canal tows Saipem’s Perro Negro 4 rig to Port Said for first-of-its-kind repair",
+        "url": "https://dailynewsegypt.com/2026/11/29/suez-canal-tows-saipems-perro-negro-4-rig-to-port-said-for-first-of-its-kind-repair/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-0ca5d938b3fd347dbca6f4f8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s net FDI reaches $18bn in FY2025/26",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T19:08:18+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s net FDI reaches $18bn in FY2025/26",
+        "url": "https://dailynewsegypt.com/2026/11/29/egypts-net-fdi-reaches-18bn-in-fy2025-26/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-ae185a3c51a2721d8f4b5ee5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi discusses stronger parliamentary cooperation with Arab Parliament speaker",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T19:04:53+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi discusses stronger parliamentary cooperation with Arab Parliament speaker",
+        "url": "https://dailynewsegypt.com/2026/11/29/al-sisi-discusses-stronger-parliamentary-cooperation-with-arab-parliament-speaker/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-352ddb3d1556a6373b433f53",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Madbouly pledges road safety strategy as Warraq crash driver tests positive for hashish",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T19:02:00+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Madbouly pledges road safety strategy as Warraq crash driver tests positive for hashish",
+        "url": "https://dailynewsegypt.com/2026/11/29/madbouly-pledges-road-safety-strategy-as-warraq-crash-driver-tests-positive-for-hashish/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-ef9a3e37a83e96cdb86e09ca",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Planning minister reveals upcoming programme to turn students’ innovative ideas into viable projects",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:58:41+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Planning minister reveals upcoming programme to turn students’ innovative ideas into viable projects",
+        "url": "https://dailynewsegypt.com/2026/11/29/planning-minister-reveals-upcoming-programme-to-turn-students-innovative-ideas-into-viable-projects/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-8d1d2a1ccf2bb3878bc6e55f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SCZONE seeks to attract more investment from China’s Zhejiang",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:55:14+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "SCZONE seeks to attract more investment from China’s Zhejiang",
+        "url": "https://dailynewsegypt.com/2026/11/29/sczone-seeks-to-attract-more-investment-from-chinas-zhejiang/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-f617fa5c5df99eb1390a4c53",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "New €25m Egyptian-German debt swap tranche to fund Upper Egypt water services",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:51:29+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "New €25m Egyptian-German debt swap tranche to fund Upper Egypt water services",
+        "url": "https://dailynewsegypt.com/2026/11/29/new-e25m-egyptian-german-debt-swap-tranche-to-fund-upper-egypt-water-services/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-e8cd54efb9d9927e1465cfe0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FRA requires insurers to obtain customers’ written consent before disclosing personal data",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:48:20+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "FRA requires insurers to obtain customers’ written consent before disclosing personal data",
+        "url": "https://dailynewsegypt.com/2026/11/29/fra-requires-insurers-to-obtain-customers-written-consent-before-disclosing-personal-data/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "feed-c05f24f7322cdf34938a454d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Raya Holding to acquire GPX Egypt in $145m deal",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-11-30",
+    "eventDate": "",
+    "publishedAt": "2026-11-29T18:45:14+00:00",
+    "collectedAt": "2026-11-30T01:34:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Raya Holding to acquire GPX Egypt in $145m deal",
+        "url": "https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/",
+        "date": "2026-11-29",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "feed-f02e3f85d454e2ba8e4c0469",
     "kind": "syndicated",
     "status": "published",
