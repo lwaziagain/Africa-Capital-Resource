@@ -1,5 +1,643 @@
 [
   {
+    "id": "feed-3c1811ecb7cfb0a5dfc351ce",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gold heading back to $4,000/oz in 2027 amid turmoil",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Gold heading back to $4,000/oz in 2027 amid turmoil",
+        "url": "https://miningmx.com/2026-12-03-gold-heading-back-to-4-000-oz-amid-war-and-inflation",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-d0d2b327c10433f80eecc85b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Trafigura to lend $120m for new Congo gold mine",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Trafigura to lend $120m for new Congo gold mine",
+        "url": "https://miningmx.com/2026-12-03-trafigura-to-lend-120m-for-new-congo-gold-mine",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-3c1bc8fc73dfb7719280dcf4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Activist Elliott urges Northern Star to engage with Gold Fields",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Activist Elliott urges Northern Star to engage with Gold Fields",
+        "url": "https://miningmx.com/2026-12-03-activist-elliott-urges-northern-star-to-engage-with-gold-fields",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-d762bb8c8b7cdff1702df2a7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tharisa eyes Zimbabwe currency deal by Christmas",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Zimbabwe",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Tharisa eyes Zimbabwe currency deal by Christmas",
+        "url": "https://miningmx.com/2026-12-03-tharisa-eyes-zimbabwe-currency-deal-by-christmas",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-18628c1cd11c5731f67554f2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SA mining fatalities rise to highest level since 2021",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "SA mining fatalities rise to highest level since 2021",
+        "url": "https://miningmx.com/2026-12-03-sa-mining-fatalities-rise-to-highest-level-since-2021",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-e8b279494c27ccb6f2c7911b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BHP approves $4.3bn investment in Argentine copper project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "BHP approves $4.3bn investment in Argentine copper project",
+        "url": "https://miningmx.com/2026-12-03-bhp-approves-4-3bn-investment-in-argentine-copper-project",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-66df5f511d0359a7251d66b7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Australia clears Glencore coal joint venture until 2045",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Australia clears Glencore coal joint venture until 2045",
+        "url": "https://miningmx.com/2026-12-03-australia-clears-glencore-coal-joint-venture-until-2045",
+        "date": "",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-d585a09a6123bd6b54933c08",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote Refinery proposes N16 dividend as shareholders eye January payout",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T22:07:21+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Dangote Refinery proposes N16 dividend as shareholders eye January payout",
+        "url": "https://businessday.ng/companies/article/dangote-refinery-proposes-n16-dividend-as-shareholders-eye-january-payout/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-dd5f322d12f0a9e72746e632",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "UNIMED VC, Irukera demand stronger laws to protect health workers, patients in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T22:05:54+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "UNIMED VC, Irukera demand stronger laws to protect health workers, patients in Nigeria",
+        "url": "https://businessday.ng/news/article/unimed-vc-irukera-demand-stronger-laws-to-protect-health-workers-patients-in-nigeria/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-51ba9f0b2293725c8ebf39d5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EFCC investigator tells Court Union Bank issued no direct loan to Arik Air",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T22:05:05+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "EFCC investigator tells Court Union Bank issued no direct loan to Arik Air",
+        "url": "https://businessday.ng/news/legal-business/article/efcc-investigator-tells-court-union-bank-issued-no-direct-loan-to-arik-air/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-a2f8a10f1bc84b4433b43dd5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Weak institutions, declining public trust undermine Nigeria’s global image",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T22:04:43+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Weak institutions, declining public trust undermine Nigeria’s global image",
+        "url": "https://businessday.ng/news/article/weak-institutions-declining-public-trust-undermine-nigerias-global-image/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-a07a4ede66a6bb12a431c298",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Piers Morgan bets £1,000 on Man United relegation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T21:11:38+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Piers Morgan bets £1,000 on Man United relegation",
+        "url": "https://businessday.ng/sports/article/piers-morgan-bets-1000-on-man-united-relegation/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-fa1332a925c23b6c4d40dcb3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX sheds N34 billion as insurance stocks sink, bank rebound fails to save market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T18:30:18+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX sheds N34 billion as insurance stocks sink, bank rebound fails to save market",
+        "url": "https://nairametrics.com/2026/12/03/ngx-sheds-n34-billion-as-insurance-stocks-sink-bank-rebound-fails-to-save-market/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-eaf83d1f038bb662438d97c5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Army Council promotes 98 senior officers to Major General, Brigadier General ranks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T18:14:06+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Army Council promotes 98 senior officers to Major General, Brigadier General ranks",
+        "url": "https://nairametrics.com/2026/12/03/army-council-promotes-98-senior-officers-to-major-general-brigadier-general-ranks/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-d2a29f1d21d6d567e0d7296b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "‘The Secret Lives of Baba Segi’s Wives’ records N10.5 million advance ticket sales in 24 hours",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T17:45:03+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "‘The Secret Lives of Baba Segi’s Wives’ records N10.5 million advance ticket sales in 24 hours",
+        "url": "https://nairametrics.com/2026/12/03/the-secret-lives-of-baba-segis-wives-records-n10-5-million-advance-ticket-sales-in-24-hours/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-8294e189b70a7dc734068f57",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "UK Climate Finance Facility Targets 51,000 Nigerian Homes with N27bn Investment",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T17:35:53+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "UK Climate Finance Facility Targets 51,000 Nigerian Homes with N27bn Investment",
+        "url": "https://businesspost.ng/general/uk-climate-finance-facility-targets-51000-nigerian-homes-with-n27bn-investment/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-935be0939a1b4aab0213ee52",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Police to replace manual Police Extract applications with online process from December 4",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T17:18:27+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Police to replace manual Police Extract applications with online process from December 4",
+        "url": "https://nairametrics.com/2026/12/03/police-to-replace-manual-police-extract-applications-with-online-process-from-december-4/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-b53983e5eee6e015e91717a4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Top 10 busiest airports in the world in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T17:10:12+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Top 10 busiest airports in the world in 2026",
+        "url": "https://nairametrics.com/2026/12/03/top-10-busiest-airports-in-the-world-in-2026/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-6c8a45084089de8496a684bd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Afriland Properties, LSDPC Commence Construction of Heirs Falomo Towers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T17:06:19+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Afriland Properties, LSDPC Commence Construction of Heirs Falomo Towers",
+        "url": "https://nairametrics.com/2026/12/03/afriland-properties-lsdpc-commence-construction-of-heirs-falomo-towers/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-3d1ecbc5348937459fe60e6f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "KPMG One Africa Picks Keshnie Martin as Africa Head of People",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T17:05:36+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "KPMG One Africa Picks Keshnie Martin as Africa Head of People",
+        "url": "https://businesspost.ng/jobs/kpmg-one-africa-picks-keshnie-martin-as-africa-head-of-people/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-c84af362a06093a82d848fb5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria to Fence Strategic Borders, Deploy Drones Against Terrorists",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T16:37:27+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigeria to Fence Strategic Borders, Deploy Drones Against Terrorists",
+        "url": "https://businesspost.ng/general/nigeria-to-fence-strategic-borders-deploy-drones-against-terrorists/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-95d92926d980ca3c5d531389",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote’s Nominee Devakumar Edwin Joins Kenya Pipeline Company Board",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T16:28:28+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Dangote’s Nominee Devakumar Edwin Joins Kenya Pipeline Company Board",
+        "url": "https://businesspost.ng/jobs/dangotes-nominee-devakumar-edwin-joins-kenya-pipeline-company-board/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "feed-e02d3af616d636938d0af74e",
     "kind": "syndicated",
     "status": "published",
@@ -661,6 +1299,35 @@
         "name": "CNBC Africa",
         "title": "In Sudan’s capital, food price shock puts basic staples out of reach",
         "url": "https://cms.cnbcafrica.com/2026/in-sudans-capital-food-price-shock-puts-basic-staples-out-of-reach/",
+        "date": "2026-12-03",
+        "checked": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "feed-5396c372600364b123ef6155",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sterling Bank Recognised for Mobilising Capital for Water, Sanitation at Africa WaterCredit Forum 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-03",
+    "eventDate": "",
+    "publishedAt": "2026-12-03T14:28:22+00:00",
+    "collectedAt": "2026-12-03T23:37:31+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Sterling Bank Recognised for Mobilising Capital for Water, Sanitation at Africa WaterCredit Forum 2026",
+        "url": "https://nairametrics.com/2026/12/03/sterling-bank-recognised-for-mobilising-capital-for-water-sanitation-at-africa-watercredit-forum-2026/",
         "date": "2026-12-03",
         "checked": "2026-12-03"
       }
