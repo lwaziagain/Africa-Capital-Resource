@@ -277,6 +277,12 @@ def validate_draft(result, brief):
     text = " ".join([result["headline"]] + [p["text"] for p in paras])
     evidence = " ".join(f["text"] for f in brief["facts"])
     numbers = set(re.findall(r"\d+(?:\.\d+)?", evidence))
+    # The source-supported event date is a separate brief field. Allow its
+    # day/month/year in prose without mistaking them for invented amounts.
+    # Semantic date correctness still needs the source review; checked_date
+    # and other metadata are deliberately not treated as story evidence.
+    event_date = date.fromisoformat(brief["event_date"])
+    numbers.update(str(n) for n in (event_date.day, event_date.month, event_date.year))
     if set(re.findall(r"\d+(?:\.\d+)?", text)) - numbers:
         raise EditorialError("Draft contains numbers missing from the approved facts.")
     return result
