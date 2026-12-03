@@ -252,7 +252,8 @@ the AI assistance disclosure with any future approved article. No AI drafts are
 automatically added to the archive, homepage, search index or sitemap.
 
 Offline tests: `python3 -m unittest discover -s tests -p 'test_editorial.py' -v`.
-The writer uses ACS's clear business newsroom tone and an ordered structure:
+The writer uses explanatory business journalism in ACS's clear business newsroom
+voice and an ordered structure:
 headline → opening → key details → optional context → optional supported impact
 → optional confirmed next steps → source links. A draft must have exactly one
 opening paragraph and at least one details paragraph. Unsupported optional sections
@@ -265,6 +266,16 @@ as the evidence warrants, with a lead and details followed by supported context,
 impact and next steps. Its voice is curious, commercially informed and specific
 to the African countries involved: strong factual openings, useful explanations,
 varied prose, clear attribution and no invented drama, hype or filler.
+
+The explanatory style was adopted on 4 December 2026. Each report follows a
+useful question supported by the evidence: where the money goes, what changes,
+who is affected or what remains unresolved. Early key details explain the sourced
+purpose or practical significance before the full numerical breakdown. Broader
+context and attributed projected outcomes retain their existing section order.
+Evidence-based interpretation must be signalled and supported by fact IDs; it
+does not permit invented consequences, reactions or predictions. Subheadings may
+be added during editorial preparation when they help readers navigate a report;
+the API draft schema still returns plain paragraphs with section metadata.
 
 API token and spending limits remain operational safeguards. They are not article
 length targets: output stopped by the API limit is rejected as incomplete, never
