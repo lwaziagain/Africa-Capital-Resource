@@ -1274,7 +1274,8 @@
     "feed-d79a9a43ec181333edfdb962": "baseline",
     "feed-8284142ce4d30ae94376c3c4": "baseline",
     "feed-3c1811ecb7cfb0a5dfc351ce": "rejected",
-    "feed-d585a09a6123bd6b54933c08": "rejected"
+    "feed-d585a09a6123bd6b54933c08": "rejected",
+    "feed-fa1332a925c23b6c4d40dcb3": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2549,7 +2550,8 @@
     "f53b619e6b8ba87243fbea8db92f3417c8cbbe1ace284e42d42ef6da48fd858a",
     "3ad609559ea6eab6930e124ad5a583534da21896abed2dcac5e1c010262b1c22",
     "3c1811ecb7cfb0a5dfc351ced8d67a51c1bc5335e4b77b704524c5a60456ab36",
-    "d585a09a6123bd6b54933c08c54840eb91e34cf54bcc3006bfd7c050d01abd7b"
+    "d585a09a6123bd6b54933c08c54840eb91e34cf54bcc3006bfd7c050d01abd7b",
+    "fa1332a925c23b6c4d40dcb360a8d7d016c401241c5252b828ca966b5bf9aa50"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -2593,6 +2595,16 @@
       },
       "ambiguous_charge": false,
       "reason": "Draft contains numbers missing from the approved facts."
+    },
+    "feed-fa1332a925c23b6c4d40dcb3": {
+      "started_at": "2026-12-03T23:43:20.256341+00:00",
+      "source_id": "nairametrics-com",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false
     }
   },
   "last_run": "2026-12-03T23:39:19.105031+00:00",
