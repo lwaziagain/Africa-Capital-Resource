@@ -6,7 +6,6 @@
     "checked_date": "2026-12-03",
     "category": "markets",
     "country": "Kenya",
-    "max_words": 150,
     "sources": [
       {
         "id": "s1",
@@ -46,7 +45,6 @@
     "checked_date": "2026-12-03",
     "category": "infrastructure",
     "country": "Pan-African",
-    "max_words": 150,
     "sources": [
       {
         "id": "s1",
@@ -96,7 +94,6 @@
     "checked_date": "2026-12-03",
     "category": "companies",
     "country": "South Africa",
-    "max_words": 150,
     "sources": [
       {
         "id": "s1",
@@ -146,7 +143,6 @@
     "checked_date": "2026-12-03",
     "category": "companies",
     "country": "Senegal",
-    "max_words": 150,
     "sources": [
       {
         "id": "s1",
@@ -196,7 +192,6 @@
     "checked_date": "2026-12-03",
     "category": "infrastructure",
     "country": "Nigeria",
-    "max_words": 150,
     "sources": [
       {
         "id": "s1",
