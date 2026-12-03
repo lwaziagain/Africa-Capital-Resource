@@ -252,6 +252,15 @@ the AI assistance disclosure with any future approved article. No AI drafts are
 automatically added to the archive, homepage, search index or sitemap.
 
 Offline tests: `python3 -m unittest discover -s tests -p 'test_editorial.py' -v`.
+The writer uses ACS's clear business newsroom tone and an ordered structure:
+headline → opening → key details → optional context → optional supported impact
+→ optional confirmed next steps → source links. A draft must have exactly one
+opening paragraph and at least one details paragraph. Unsupported optional sections
+are omitted. Each paragraph has a validated section label and evidence IDs; labels
+are saved in `ai.paragraph_sections`, while `body` remains a list of plain strings
+for reader compatibility. These checks enforce structure, not factual accuracy.
+The pilot's 130-word brief and existing token/spending limits are unchanged.
+
 CLI (using a securely supplied environment key): `python3 scripts/claude_editorial.py`
 checks access; adding `--draft` authorizes one paid draft. Never put the key in a
 command argument or commit it. To prevent accidental local recharges, the script
