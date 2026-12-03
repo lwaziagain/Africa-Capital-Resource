@@ -85,5 +85,7 @@
       "text": "GSMA Intelligence calls the difference between coverage and actual mobile-internet adoption the usage gap. Its June 2026 report says closing this gap requires action on device affordability, digital skills and social barriers that infrastructure investment alone cannot resolve."
     }
   ],
-  "purpose": "One user-requested unpublished test of the updated ACS voice, using the Vodafone story. No automatic publishing or recurring generation."
+  "purpose": "One user-requested unpublished test of the updated ACS voice, using the Vodafone story. No automatic publishing or recurring generation.",
+  "previous_attempt_cost_usd": "0.01572",
+  "previous_attempt_run": "https://github.com/lwaziagain/Africa-Capital-Resource/actions/runs/47210557247"
 }
