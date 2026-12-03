@@ -1272,7 +1272,8 @@
     "feed-657d9d6538ac97c836d60e24": "baseline",
     "feed-4cabccf55471074af9193139": "baseline",
     "feed-d79a9a43ec181333edfdb962": "baseline",
-    "feed-8284142ce4d30ae94376c3c4": "baseline"
+    "feed-8284142ce4d30ae94376c3c4": "baseline",
+    "feed-3c1811ecb7cfb0a5dfc351ce": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2545,9 +2546,21 @@
     "e02d3af616d636938d0af74e7b2d0d26c4418605854952797871e225a8fc0b2a",
     "0d1a7887035d975b6d01721b2e4483e9dff927ffe587adbe5c130fb682738d38",
     "f53b619e6b8ba87243fbea8db92f3417c8cbbe1ace284e42d42ef6da48fd858a",
-    "3ad609559ea6eab6930e124ad5a583534da21896abed2dcac5e1c010262b1c22"
+    "3ad609559ea6eab6930e124ad5a583534da21896abed2dcac5e1c010262b1c22",
+    "3c1811ecb7cfb0a5dfc351ced8d67a51c1bc5335e4b77b704524c5a60456ab36"
   ],
-  "attempts": {},
+  "attempts": {
+    "feed-3c1811ecb7cfb0a5dfc351ce": {
+      "started_at": "2026-12-03T23:38:44.226446+00:00",
+      "source_id": "miningmx-com",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false
+    }
+  },
   "last_run": "2026-12-03T23:36:12.356434+00:00",
   "status": "initialised_future_only"
 }
