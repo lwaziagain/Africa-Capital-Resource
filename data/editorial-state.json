@@ -2615,9 +2615,12 @@
           "cost_usd": "0.014966",
           "input_tokens": 3138,
           "output_tokens": 869
+        },
+        "review": {
+          "status": "reserved"
         }
       },
-      "ambiguous_charge": false
+      "ambiguous_charge": true
     }
   },
   "last_run": "2026-12-03T23:39:19.105031+00:00",
