@@ -2,6 +2,7 @@ import copy
 import tempfile
 import unittest
 from pathlib import Path
+from decimal import Decimal
 from unittest.mock import patch
 
 from test_editorial import FakeClaude, brief
@@ -52,6 +53,21 @@ class BatchTests(unittest.TestCase):
             with self.assertRaises(editorial.EditorialError):
                 batch.run_batch(client, briefs(), out)
             self.assertEqual(sum(p == '/messages' for p, _ in client.calls), 1)
+
+    def test_resume_charges_only_remaining_story_and_includes_prior_spend(self):
+        client = FakeClaude()
+        data = briefs()
+        completed = [b['id'] for b in data[:4]]
+        with tempfile.TemporaryDirectory() as out:
+            batch.run_batch(client, data, out, completed, Decimal('0.035924'))
+            paid = [b for p, b in client.calls if p == '/messages']
+            self.assertEqual(len(paid), 1)
+            self.assertIn('test-4', paid[0]['messages'][0]['content'])
+            self.assertIn('0.038324', (Path(out) / 'usage.json').read_text())
+        client = FakeClaude()
+        with self.assertRaises(editorial.EditorialError):
+            batch.preflight(client, data, completed, Decimal('0.124'))
+        self.assertTrue(all(p != '/messages' for p, _ in client.calls))
 
     def test_only_public_sens_query_is_allowed(self):
         data = brief()
