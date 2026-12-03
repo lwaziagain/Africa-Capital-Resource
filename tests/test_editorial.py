@@ -123,7 +123,7 @@ class EditorialTests(unittest.TestCase):
             self.assertNotIn("tools", client.calls[1][1])
             self.assertEqual(client.calls[0][1]["system"], client.calls[1][1]["system"])
             self.assertIn("Clear business newsroom", client.calls[1][1]["system"])
-            self.assertEqual(set(p.name for p in Path(out).iterdir()), {"draft.json", "draft.md", "generation-attempt.json"})
+            self.assertEqual(set(p.name for p in Path(out).iterdir()), {"draft.json", "draft.md", "generation-attempt.json", "response-unreviewed.json"})
 
     def test_timeout_or_repeat_cannot_generate_twice(self):
         with tempfile.TemporaryDirectory() as out:
@@ -193,7 +193,23 @@ class EditorialTests(unittest.TestCase):
                 editorial.draft_once(client, brief(), out)
             self.assertFalse((Path(out) / "draft.json").exists())
             self.assertTrue((Path(out) / "generation-attempt.json").exists())
+            saved = json.loads((Path(out) / "response-unreviewed.json").read_text())
+            self.assertEqual(saved, client.response)
             self.assertEqual(sum(path == "/messages" for path, _ in client.calls), 1)
+
+    def test_previous_attempt_cost_counts_towards_the_same_budget(self):
+        for cost in ("0.09", "-1", "NaN", "Infinity", "invalid"):
+            client = FakeClaude()
+            with self.subTest(cost=cost), tempfile.TemporaryDirectory() as out:
+                with self.assertRaises(editorial.EditorialError):
+                    editorial.draft_once(client, {**brief(), "previous_attempt_cost_usd": cost}, out)
+                self.assertFalse(any(path == "/messages" for path, _ in client.calls))
+        client = FakeClaude()
+        with tempfile.TemporaryDirectory() as out:
+            editorial.draft_once(client, {**brief(), "previous_attempt_cost_usd": "0.01572"}, out)
+            record = json.loads((Path(out) / "generation-attempt.json").read_text())
+            self.assertEqual(Decimal(record["total_estimated_usage_usd"]), Decimal("0.01812"))
+            self.assertNotIn("previous_attempt_cost_usd", json.loads(client.calls[0][1]["messages"][0]["content"]))
 
     def test_workflow_has_no_schedule_or_publish_permission(self):
         path = editorial.ROOT / ".github/workflows/claude-draft.yml"
