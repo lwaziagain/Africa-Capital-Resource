@@ -1,0 +1,51 @@
+name: Write future ACS articles
+on:
+  workflow_run:
+    workflows: [Collect news]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      initialize:
+        description: "Initialize future-only baseline (no paid calls; first setup only)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+# Shares a lock with the feed collector; both write the same data branch.
+concurrency:
+  group: acs-news-collection
+  cancel-in-progress: false
+jobs:
+  write:
+    if: >-
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify editorial safeguards without paid calls
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Prepare existing data branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin acs-data
+          git worktree add --detach ../acs-news-data FETCH_HEAD
+      - name: Initialize future-only baseline
+        if: github.event_name == 'workflow_dispatch' && inputs.initialize
+        run: python scripts/auto_editorial.py --output ../acs-news-data/data --initialize
+      - name: Write and check new stories within the approved budget
+        if: "!(github.event_name == 'workflow_dispatch' && inputs.initialize)"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/auto_editorial.py --output ../acs-news-data/data
