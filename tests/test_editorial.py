@@ -1,0 +1,145 @@
+"""Offline tests: no credentials, publisher requests or paid model calls."""
+import copy
+import json
+import sys
+import tempfile
+import unittest
+from decimal import Decimal
+from pathlib import Path
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import claude_editorial as editorial
+
+
+def brief():
+    return {
+        "id": "test-brief", "approved_for_drafting": True,
+        "event_date": "2026-01-01", "checked_date": "2026-01-02",
+        "category": "companies", "country": "South Africa", "max_words": 130,
+        "sources": [{"id": "s1", "name": "Example organisation",
+                     "title": "Test announcement", "url": "https://example.com/news",
+                     "date": "2026-01-01"}],
+        "facts": [
+            {"id": "f1", "source_id": "s1", "text": "An organisation announced a new training programme."},
+            {"id": "f2", "source_id": "s1", "text": "The programme is open to adults."},
+            {"id": "f3", "source_id": "s1", "text": "Applications can be made at the organisation's office."}]}
+
+
+def response_draft():
+    return {"can_draft": True, "headline": "Organisation announces adult training programme",
+            "paragraphs": [
+                {"text": "An organisation has announced a new training programme, according to its announcement. The programme is open to adults. The organisation says applications can be made at its office. These application arrangements and eligibility details were included in the announcement about the programme.",
+                 "fact_ids": ["f1", "f2", "f3"]}], "review_notes": []}
+
+
+class FakeClaude:
+    def __init__(self, tokens=600, response=None, error=False):
+        self.calls = []
+        self.tokens, self.error = tokens, error
+        self.response = response or {"stop_reason": "end_turn", "usage": {"input_tokens": 600, "output_tokens": 120},
+                                     "content": [{"type": "text", "text": json.dumps(response_draft())}]}
+
+    def request(self, path, body=None):
+        self.calls.append((path, body))
+        if path == "/messages/count_tokens":
+            return {"input_tokens": self.tokens}
+        if self.error:
+            raise editorial.EditorialError("Simulated timeout; no retry.")
+        return self.response
+
+
+class EditorialTests(unittest.TestCase):
+    def test_requires_evidence_and_explicit_approval(self):
+        for change in ({"approved_for_drafting": False}, {"facts": []}, {"facts": brief()["facts"][:1]}):
+            data = {**brief(), **change}
+            with self.assertRaises(editorial.EditorialError):
+                editorial.validate_brief(data)
+
+    def test_missing_key_never_starts_network(self):
+        with patch.object(editorial, "build_opener") as opener:
+            with self.assertRaises(editorial.EditorialError):
+                editorial.Claude(None)
+            opener.assert_not_called()
+
+    def test_source_links_and_evidence_must_be_valid(self):
+        for url in ("javascript:alert(1)", "https://user:password@example.com", "https://example.com?key=secret"):
+            data = brief()
+            data["sources"][0]["url"] = url
+            with self.assertRaises(editorial.EditorialError):
+                editorial.validate_brief(data)
+        data = brief()
+        data["facts"][0]["source_id"] = "unknown"
+        with self.assertRaises(editorial.EditorialError):
+            editorial.validate_brief(data)
+
+    def test_budget_blocks_before_generation(self):
+        for tokens in (9000, -1, True, None):
+            client = FakeClaude(tokens=tokens)
+            with tempfile.TemporaryDirectory() as out:
+                with self.assertRaises(editorial.EditorialError):
+                    editorial.draft_once(client, brief(), out)
+                self.assertEqual([c[0] for c in client.calls], ["/messages/count_tokens"])
+                self.assertFalse((Path(out) / "generation-attempt.json").exists())
+        with patch.object(editorial, "BUDGET", Decimal("0.001")):
+            with self.assertRaises(editorial.EditorialError):
+                editorial.check_budget(600)
+
+    def test_draft_never_gets_published_and_sources_come_from_brief(self):
+        with tempfile.TemporaryDirectory() as out:
+            client = FakeClaude()
+            doc, md = editorial.draft_once(client, brief(), out)
+            self.assertEqual(doc["status"], "draft")
+            self.assertTrue(doc["ai"]["human_review_required"])
+            self.assertEqual(doc["sources"][0]["url"], "https://example.com/news")
+            self.assertIn("Not published", md)
+            self.assertEqual([c[0] for c in client.calls], ["/messages/count_tokens", "/messages"])
+            self.assertEqual(client.calls[1][1]["max_tokens"], 2000)
+            self.assertNotIn("tools", client.calls[1][1])
+            self.assertEqual(set(p.name for p in Path(out).iterdir()), {"draft.json", "draft.md", "generation-attempt.json"})
+
+    def test_timeout_or_repeat_cannot_generate_twice(self):
+        with tempfile.TemporaryDirectory() as out:
+            client = FakeClaude(error=True)
+            with self.assertRaises(editorial.EditorialError):
+                editorial.draft_once(client, brief(), out)
+            with self.assertRaises(editorial.EditorialError):
+                editorial.draft_once(client, brief(), out)
+            self.assertEqual(sum(path == "/messages" for path, _ in client.calls), 1)
+            self.assertFalse((Path(out) / "draft.json").exists())
+
+    def test_truncated_generation_is_not_a_valid_draft(self):
+        client = FakeClaude()
+        client.response["stop_reason"] = "max_tokens"
+        with tempfile.TemporaryDirectory() as out:
+            with self.assertRaises(editorial.EditorialError):
+                editorial.draft_once(client, brief(), out)
+            record = json.loads((Path(out) / "generation-attempt.json").read_text())
+            self.assertEqual(record["output_tokens"], 120)
+            self.assertFalse((Path(out) / "draft.md").exists())
+
+    def test_untrusted_output_rejected(self):
+        for change in ("bad-evidence", "new-number", "html", "new-status", "refusal"):
+            data = response_draft()
+            if change == "bad-evidence": data["paragraphs"][0]["fact_ids"] = ["missing"]
+            if change == "new-number": data["paragraphs"][0]["text"] += " There are 99 places."
+            if change == "html": data["paragraphs"][0]["text"] += " <script>alert(1)</script>"
+            if change == "new-status": data["status"] = "published"
+            if change == "refusal": data["can_draft"] = False
+            with self.subTest(change=change), self.assertRaises(editorial.EditorialError):
+                editorial.validate_draft(data, brief())
+
+    def test_workflow_has_no_schedule_or_publish_permission(self):
+        path = editorial.ROOT / ".github/workflows/claude-draft.yml"
+        workflow = path.read_text()
+        self.assertIn("workflow_dispatch:", workflow)
+        self.assertIn("default: false", workflow)
+        self.assertIn("contents: read", workflow)
+        self.assertIn("github.run_attempt == 1", workflow)
+        self.assertNotIn("schedule:", workflow)
+        self.assertNotIn("git push", workflow)
+        self.assertNotIn("contents: write", workflow)
+
+
+if __name__ == "__main__":
+    unittest.main()
