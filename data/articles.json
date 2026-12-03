@@ -53,16 +53,21 @@
     "id": "ai-vodafone-eib-africa-20261201",
     "status": "published",
     "kind": "editorial",
-    "type": "News report",
-    "headline": "EIB and European Commission commit €433 million to Vodafone networks in five African countries",
+    "type": "Explainer",
+    "headline": "Vodafone’s €433 million network deal: where the money will go",
     "body": [
-      "The European Investment Bank (EIB) announced on 1 December 2026 a €433 million financing package for Vodafone's telecommunications networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania.",
-      "The package combines a €350 million EIB loan with an €83 million European Commission grant. The EIB project record splits the loan by country: South Africa €121 million, Egypt €100.8 million, Ethiopia €94.6 million, Mozambique €19.6 million and Tanzania €14 million. Those allocations cover the loan only, not the grant.",
-      "The mobile programme includes new sites and upgrades in Egypt, Ethiopia and South Africa. The plan also targets fibre-network access for 463,000 homes in Mozambique and Tanzania. The EIB says the rollout will use equipment and technology supplied by Ericsson and Nokia.",
-      "The EIB project summary puts the approximate total cost of the wider project at €750 million. That figure is separate from the €433 million financing package.",
-      "The grant is intended to extend service to rural and underserved communities, where limited commercial returns constrain investment, according to the EIB.",
-      "GSMA Intelligence said in its June 2026 Mobile Economy Africa report overview that 63% of Africa's population lived within mobile broadband coverage but did not use mobile internet. That is a continent-wide estimate, not a measure of the Vodafone project areas. GSMA Intelligence calls this the usage gap, and says closing it requires action on device affordability, digital skills and social barriers that infrastructure investment alone cannot resolve.",
-      "The EIB expects better connectivity for more than 65 million customers across the five countries. These are projected benefits, not completed connections.",
+      "Vodafone’s networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania are due to receive €433 million in European financing, under a package announced by the European Investment Bank (EIB) on 1 December 2026.",
+      "Part of the money is intended to reach areas where commercial investment has been harder to attract. The European Commission’s €83 million grant will support rural and underserved communities, where limited returns can discourage network spending, according to the EIB.",
+      "## Where the money will go",
+      "The EIB’s €350 million loan accounts for the rest of the package. Its project record assigns the largest share to South Africa, at €121 million, followed by Egypt at €100.8 million and Ethiopia at €94.6 million. Mozambique is allocated €19.6 million and Tanzania €14 million. These figures divide up the loan, not the grant.",
+      "The wider project has an estimated cost of €750 million, according to the EIB’s project summary. Readers should distinguish that overall estimate from the €433 million financing package.",
+      "The work also differs by market. Egypt, Ethiopia and South Africa are due to receive new mobile sites and upgrades. In Mozambique and Tanzania, the fibre rollout is intended to bring networks within reach of 463,000 homes.",
+      "Ericsson and Nokia will supply technology and equipment for the rollout, the EIB says.",
+      "## Coverage is only part of the challenge",
+      "A network can reach a community without everyone being able to use it. GSMA Intelligence’s June 2026 Mobile Economy Africa overview estimates that 63% of Africa’s population lives within mobile broadband coverage but does not use mobile internet.",
+      "GSMA calls this the usage gap. It identifies device affordability, digital skills and social barriers as problems that building infrastructure alone cannot solve. Its estimate covers the continent; it does not measure adoption in the areas covered by Vodafone’s programme.",
+      "That wider evidence suggests a distinction worth watching as the project develops: expanding access to a network and increasing its everyday use are separate measures of progress.",
+      "The EIB expects the programme to improve connectivity for more than 65 million customers across the five countries. That is an expected benefit of the rollout, not a count of people already connected.",
       "## Update",
       "Expanded on 4 December 2026. The mobile-site total in the earlier report has been removed because the EIB source documents differ."
     ],
@@ -90,7 +95,7 @@
         "url": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa",
         "date": "2026-12-01",
         "primary": "primary",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       {
         "id": "s2",
@@ -99,7 +104,7 @@
         "url": "https://www.eib.org/en/projects/all/20230985",
         "date": "2026-10-15",
         "primary": "primary",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       {
         "id": "s3",
@@ -108,7 +113,7 @@
         "url": "https://www.gsmaintelligence.com/research/the-mobile-economy-africa-2026",
         "date": "2026-06",
         "primary": "primary",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     ],
     "originStoryIds": [
@@ -116,17 +121,20 @@
     ],
     "editorial": {
       "aiAssisted": true,
-      "model": "claude-sonnet-5-5",
       "reviewType": "AI-assisted source and structure review",
       "humanReviewed": false,
-      "generatedAt": "2026-12-03T21:54:03.904355+00:00",
-      "sourceDraftId": "ai-vodafone-eib-voice-test-20261203",
-      "revisionReason": "Expanded source coverage; omitted conflicting mobile-site count.",
+      "sourceDraftId": "ai-vodafone-explainer-20261204",
+      "revisionReason": "User-approved explanatory rewrite; existing source discrepancy note preserved.",
       "approvedForPublicationByUser": true,
-      "publicationApprovalDate": "2026-12-04"
+      "publicationApprovalDate": "2026-12-04",
+      "originalDraftModel": "claude-sonnet-5-5",
+      "originalGeneratedAt": "2026-12-03T21:54:03.904355+00:00",
+      "revisionDraftingTool": "ChatGPT",
+      "style": "Explanatory business journalism",
+      "revisionDate": "2026-12-04"
     },
     "updated": "2026-12-04",
-    "updatedAt": "2026-12-04T00:02:29.352987+02:00"
+    "updatedAt": "2026-12-04T00:59:09.760002+02:00"
   },
   {
     "id": "ai-liberty-pareto-20261202",
