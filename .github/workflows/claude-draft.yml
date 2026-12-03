@@ -1,0 +1,46 @@
+name: Claude connection and draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      generate_draft:
+        description: "Generate ONE unpublished draft (up to $0.10 API usage)"
+        type: boolean
+        default: false
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: acs-claude-pilot
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check safeguards offline
+        run: python -m unittest discover -s tests -p 'test_editorial.py' -v
+      - name: Verify Claude and optionally create one draft
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ACS_GENERATE_DRAFT: ${{ inputs.generate_draft }}
+        run: python scripts/claude_editorial.py
+      - name: Save the review files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acs-editorial-review-${{ github.run_id }}
+          path: .local/editorial/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 14
