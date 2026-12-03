@@ -1,45 +1,89 @@
 {
-  "id": "sarb-policy-november-2026-pilot",
+  "id": "vodafone-eib-voice-test-20261203",
   "approved_for_drafting": true,
-  "purpose": "One manually approved integration test. This is historical coverage, not breaking news.",
-  "event_date": "2026-11-19",
+  "event_date": "2026-12-01",
   "checked_date": "2026-12-03",
-  "category": "economy",
-  "country": "South Africa",
+  "category": "infrastructure",
+  "country": "Pan-African",
   "sources": [
     {
-      "id": "sarb-november",
-      "name": "South African Reserve Bank",
-      "title": "November 2026 Monetary Policy Committee statement",
-      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november",
-      "date": "2026-11-19"
+      "id": "s1",
+      "name": "European Investment Bank",
+      "title": "EU and EIB back Vodafone with €433 million for African connectivity",
+      "url": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "s2",
+      "name": "European Investment Bank project record",
+      "title": "Africa multi-country telecom network rollout",
+      "url": "https://www.eib.org/en/projects/all/20230985",
+      "date": "2026-10-15"
+    },
+    {
+      "id": "s3",
+      "name": "GSMA Intelligence",
+      "title": "The Mobile Economy Africa 2026 — public report overview",
+      "url": "https://www.gsmaintelligence.com/research/the-mobile-economy-africa-2026",
+      "date": "2026-06"
     }
   ],
   "facts": [
     {
       "id": "f1",
-      "source_id": "sarb-november",
-      "text": "On 19 November 2026, SARB held its policy rate at 7.25%."
+      "source_id": "s1",
+      "text": "On 1 December 2026, the EIB announced a €433 million financing package for Vodafone's telecommunications networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania."
     },
     {
       "id": "f2",
-      "source_id": "sarb-november",
-      "text": "Four committee members supported a hold; three favoured a 25 basis point increase."
+      "source_id": "s1",
+      "text": "The package consists of a €350 million EIB loan and an €83 million European Commission grant."
     },
     {
       "id": "f3",
-      "source_id": "sarb-november",
-      "text": "The bank assessed inflation risks as tilted upwards."
+      "source_id": "s1",
+      "text": "The EIB announcement says the mobile programme includes new sites and upgrades in Egypt, Ethiopia and South Africa. The precise new-site count is omitted from this brief because the December announcement and October project summary differ."
     },
     {
       "id": "f4",
-      "source_id": "sarb-november",
-      "text": "Inflation above 5% was mainly attributed to fuel costs."
+      "source_id": "s1",
+      "text": "The plan also targets fibre-network access for 463,000 homes in Mozambique and Tanzania."
     },
     {
       "id": "f5",
-      "source_id": "sarb-november",
-      "text": "The next committee statement is scheduled for 28 January 2027."
+      "source_id": "s1",
+      "text": "The EIB expects better connectivity for more than 65 million customers across the five countries. These are projected benefits, not completed connections."
+    },
+    {
+      "id": "f6",
+      "source_id": "s1",
+      "text": "The grant is intended to extend service to rural and underserved communities where limited commercial returns constrain investment."
+    },
+    {
+      "id": "f7",
+      "source_id": "s1",
+      "text": "The EIB says the network rollout will use equipment and technology supplied by Ericsson and Nokia."
+    },
+    {
+      "id": "f8",
+      "source_id": "s2",
+      "text": "The EIB project record lists the country allocations of the €350 million loan as South Africa €121 million, Egypt €100.8 million, Ethiopia €94.6 million, Mozambique €19.6 million and Tanzania €14 million. These amounts refer to the loan, not the €83 million grant."
+    },
+    {
+      "id": "f9",
+      "source_id": "s2",
+      "text": "The project summary gives an approximate total project cost of €750 million. This is the wider project cost, not the value of the €433 million EU/EIB financing package."
+    },
+    {
+      "id": "f10",
+      "source_id": "s3",
+      "text": "In its June 2026 Mobile Economy Africa report overview, GSMA Intelligence said 63% of Africa's population lived within mobile broadband coverage but were not using mobile internet. This is a continent-wide estimate from that report, not a measurement of the five-country Vodafone project."
+    },
+    {
+      "id": "f11",
+      "source_id": "s3",
+      "text": "GSMA Intelligence calls the difference between coverage and actual mobile-internet adoption the usage gap. Its June 2026 report says closing this gap requires action on device affordability, digital skills and social barriers that infrastructure investment alone cannot resolve."
     }
-  ]
+  ],
+  "purpose": "One user-requested unpublished test of the updated ACS voice, using the Vodafone story. No automatic publishing or recurring generation."
 }
