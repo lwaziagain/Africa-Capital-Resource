@@ -3,7 +3,8 @@
 This update keeps the existing newspaper layout, fonts, navigation, article templates,
 advertising positions, search and responsive CSS. It replaces the reader's Claude
 database dependency with public news data, collected by a scheduled Python job.
-There are no AI calls, API keys, npm packages or database subscription requirements.
+The scheduled collector needs no AI calls, API keys, npm packages or database
+subscription. An optional, manually triggered Claude editorial pilot is described below.
 
 ## What is included
 
@@ -71,7 +72,7 @@ local illustrative photos are retained. Excerpts can be enabled per source only 
 the publisher's reuse terms have been reviewed; they are limited to 240 characters.
 RSS access and robots.txt availability do not themselves grant republication rights.
 
-No AI analysis is generated. The original full ACS article layout remains available
+The collector generates no AI analysis. The original full ACS article layout remains available
 for imported or manually written reports. Empty analysis fields are not invented.
 Country matching uses explicit names in feed metadata and falls back to Pan-African;
 topic matching is rule-based and can be wrong. Entries without a publication timestamp
@@ -171,11 +172,12 @@ Use local data URLs in assets/site-config.js for an entirely local preview.
 
 ## Costs and limitations
 
-There is no AI charge and no database account needed for this implementation.
+There is no AI charge for scheduled news collection and no database account is needed.
+The optional Claude pilot uses paid API credits only when a draft is explicitly requested.
 Standard GitHub-hosted Actions runners are free for public repositories under the current
 GitHub terms. Existing hosting/domain charges continue. Paid feeds, future private
 repositories, higher service limits or optional editorial tools can add costs.
-This implementation makes no purchase and enables no paid third-party service.
+The collector makes no purchase. Claude billing and API keys are managed separately.
 
 The public JSON approach is a practical first release. As volume, search traffic and
 editorial requirements grow, keep the same front end and move collected data to a
@@ -189,7 +191,7 @@ database/API with pagination and a stronger uptime/freshness target.
 
 ## Build verification
 
-The suite includes 28 Python tests and 27 JavaScript data/reader/render tests. The photo inventory check runs in CI with the repository image folders.
+The suite covers collection, policy rates, SEO, editorial safeguards and JavaScript data/reader/render behaviour. The photo inventory check runs in CI with the repository image folders.
 GitHub Actions runs the checks on pushes. Production collection and Vercel deployments
 have been verified; use the latest Actions run and deployment status for ongoing health.
 
@@ -209,3 +211,48 @@ have been verified; use the latest Actions run and deployment status for ongoing
 The homepage has a canonical URL, search description, WebSite/Organization structured data, Open Graph/Twitter metadata and ACS PNG icons. `/about.html` and `/editorial-standards.html` are standalone HTML pages readable without JavaScript; keep their copy aligned with the legacy in-app policy pages. `assets/publication.css` mirrors the base site styling. `/sitemap.xml` lists only these real canonical pages (never fragment routes). Submit it in Google Search Console after verifying ownership. Google chooses displayed names/snippets/icons and recrawl timing.
 
 The live news feed still uses JavaScript and hash navigation. Individual stories and categories are not represented as independently indexable URLs by this change. They require a separate server-rendered or static page publishing pipeline before adding them to a sitemap. Do not claim collected headlines are original ACS articles with NewsArticle markup. Vercel response headers keep test, status and data/config/script URLs out of search results while allowing crawlers to fetch them.
+
+## Claude editorial pilot (3 December 2026)
+
+The repository secret `ANTHROPIC_API_KEY` is used only by the manually triggered
+**Claude connection and draft** workflow. It is never placed in website JavaScript,
+data files, source control or logs. Normal collection keeps running independently.
+
+Open Actions → Claude connection and draft → Run workflow. Leave **Generate ONE
+unpublished draft** unchecked for an authenticated model-availability check only.
+Checking it makes one paid generation request from `config/editorial-brief.json`.
+The supplied pilot brief is a short factual summary of SARB's 19 November 2026
+statement, checked on 3 December. It is historical test coverage, not breaking news.
+
+Each brief must contain at least three verified, source-linked facts and explicit
+approval to draft. The pilot does not fetch publisher bodies or expand RSS headlines
+into reports. Replace the sample brief with a reviewed factual brief to cover a new
+event. Ongoing automatic writing still needs approved content inputs, a recurring
+budget, deduplication and an editorial publication process.
+
+The pilot uses Claude Sonnet 5.5, standard inference, a 2,000-output-token maximum,
+and an 8,000-input-token limit. It counts input tokens before generation and refuses
+requests above a conservative $0.10 estimate, using prices checked on 3 December.
+The estimate includes framing allowance and a 2x margin; actual billing remains
+controlled by Anthropic. Recheck pricing before changing the model or tiers.
+There are no automatic retries, triggers or scheduled paid calls. A rerun of the
+same Actions run is skipped; a newly dispatched draft is a new paid request.
+
+Review the run summary or its **acs-editorial-review** artifact. Draft JSON always
+has `status: draft`, so the existing reader and importer exclude it. This workflow
+has only Contents read permission and cannot publish a story. Output is written
+only under ignored `.local/editorial/`, never into public site data. Artifacts are
+retained for 14 days and are accessible to people who can access the repository's
+Actions artifacts; this public repository is not a confidential editorial system.
+
+Validators check output structure, evidence IDs, numbers, word limits and plain
+text. These checks do not prove factual accuracy or editorial quality: a person
+must verify every claim, attribution, date and emphasis before publication. Keep
+the AI assistance disclosure with any future approved article. No AI drafts are
+automatically added to the archive, homepage, search index or sitemap.
+
+Offline tests: `python3 -m unittest discover -s tests -p 'test_editorial.py' -v`.
+CLI (using a securely supplied environment key): `python3 scripts/claude_editorial.py`
+checks access; adding `--draft` authorizes one paid draft. Never put the key in a
+command argument or commit it. To prevent accidental local recharges, the script
+refuses another generation in an output folder with an existing attempt record.
