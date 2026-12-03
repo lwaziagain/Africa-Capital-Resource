@@ -1276,7 +1276,7 @@
     "feed-3c1811ecb7cfb0a5dfc351ce": "rejected",
     "feed-d585a09a6123bd6b54933c08": "rejected",
     "feed-fa1332a925c23b6c4d40dcb3": "rejected",
-    "feed-8294e189b70a7dc734068f57": "attempted"
+    "feed-8294e189b70a7dc734068f57": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2631,8 +2631,8 @@
     "feed-8294e189b70a7dc734068f57": {
       "started_at": "2026-12-03T23:43:20.256341+00:00",
       "source_id": "businesspost-ng",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.032718",
       "actual_usd": "0.032718",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -2649,7 +2649,8 @@
           "output_tokens": 838
         }
       },
-      "ambiguous_charge": false
+      "ambiguous_charge": false,
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-03T23:39:19.105031+00:00",
