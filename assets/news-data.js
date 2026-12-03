@@ -25,7 +25,8 @@
     a.region ||= "Pan-African";
     a.category = categories.has(v.category) ? v.category : "companies";
     a.kind = v.kind === "syndicated" ? "syndicated" : "editorial";
-    a.autoPublished = a.kind === "editorial" && v.editorial?.automatedChecksPassed === true && v.editorial?.humanReviewed === false;
+    a.autoPublished = a.kind === "editorial" && (v.autoPublished === true ||
+      (v.editorial?.automatedChecksPassed === true && v.editorial?.humanReviewed === false));
     a.historical = v.historical === true;
     a.opinion = v.opinion === true;
     for (const key of ["acsDate", "eventDate", "updated"]) a[key] = date(v[key]);
