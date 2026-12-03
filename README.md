@@ -4,7 +4,8 @@ This update keeps the existing newspaper layout, fonts, navigation, article temp
 advertising positions, search and responsive CSS. It replaces the reader's Claude
 database dependency with public news data, collected by a scheduled Python job.
 The scheduled collector needs no AI calls, API keys, npm packages or database
-subscription. An optional, manually triggered Claude editorial pilot is described below.
+subscription. A separate Claude workflow now writes selected future articles within
+the approved budget; the manual pilot remains available separately.
 
 ## What is included
 
@@ -173,7 +174,8 @@ Use local data URLs in assets/site-config.js for an entirely local preview.
 ## Costs and limitations
 
 There is no AI charge for scheduled news collection and no database account is needed.
-The optional Claude pilot uses paid API credits only when a draft is explicitly requested.
+The separate automatic writer uses paid Claude credits within the limits below.
+The manual Claude pilot also uses paid credits when a draft is explicitly requested.
 Standard GitHub-hosted Actions runners are free for public repositories under the current
 GitHub terms. Existing hosting/domain charges continue. Paid feeds, future private
 repositories, higher service limits or optional editorial tools can add costs.
@@ -214,8 +216,8 @@ The live news feed still uses JavaScript and hash navigation. Individual stories
 
 ## Claude editorial pilot (3 December 2026)
 
-The repository secret `ANTHROPIC_API_KEY` is used only by the manually triggered
-**Claude connection and draft** workflow. It is never placed in website JavaScript,
+The repository secret `ANTHROPIC_API_KEY` is used by the Claude writing workflows,
+including the manual **Claude connection and draft** pilot. It is never placed in website JavaScript,
 data files, source control or logs. Normal collection keeps running independently.
 
 Open Actions → Claude connection and draft → Run workflow. Leave **Generate ONE
