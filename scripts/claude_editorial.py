@@ -8,7 +8,7 @@ import os
 import re
 import sys
 from datetime import date, datetime, timezone
-from decimal import Decimal
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
@@ -84,6 +84,8 @@ Keep paragraphs in this order. Omit unsupported optional sections completely;
 never add placeholders or pad an article to fill them. Paragraph section labels
 are metadata, not headings to repeat in the text. The application appends source
 links and an AI-assistance disclosure from the approved source records.
+Before returning, check that section labels never move backwards: lead, details,
+context, impact, next_steps. Put all supporting background before impact paragraphs.
 Each paragraph must cite its supporting fact_ids. Short briefs
 still require a lead and details, but do not require context, impact or next steps.
 If evidence is insufficient, return can_draft=false with an empty headline and
@@ -214,12 +216,14 @@ def estimate_cost(input_tokens, output_tokens):
     return (Decimal(input_tokens) * INPUT_PRICE + Decimal(output_tokens) * OUTPUT_PRICE) / Decimal(1_000_000)
 
 
-def check_budget(input_tokens):
+def check_budget(input_tokens, previous_cost=Decimal("0")):
     if type(input_tokens) is not int or not 0 < input_tokens <= MAX_INPUT:
         raise EditorialError("Input exceeds the approved token limit.")
+    if not isinstance(previous_cost, Decimal) or not previous_cost.is_finite() or previous_cost < 0:
+        raise EditorialError("Invalid previous-attempt cost.")
     # Extra allowance for framing changes and a conservative price margin.
     maximum = estimate_cost(input_tokens + 1024, MAX_OUTPUT) * Decimal("2")
-    if maximum > BUDGET:
+    if maximum + previous_cost > BUDGET:
         raise EditorialError("Estimated maximum cost exceeds the $0.10 pilot limit.")
     return maximum
 
@@ -270,6 +274,10 @@ def write_json(path, value):
 
 
 def draft_once(client, brief, output):
+    try:
+        previous_cost = Decimal(str(brief.get("previous_attempt_cost_usd", "0")))
+    except (AttributeError, InvalidOperation, ValueError):
+        raise EditorialError("Invalid previous-attempt cost.") from None
     brief = validate_brief(brief)
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -279,10 +287,12 @@ def draft_once(client, brief, output):
     body = {"model": MODEL, "system": SYSTEM,
             "messages": [{"role": "user", "content": json.dumps(brief, ensure_ascii=False)}]}
     count = client.request("/messages/count_tokens", body)
-    maximum = check_budget(count.get("input_tokens"))
+    maximum = check_budget(count.get("input_tokens"), previous_cost)
     marker_data = {"started_at": utc_now(), "brief_id": brief["id"],
                    "brief_sha256": hashlib.sha256(json.dumps(brief, sort_keys=True).encode()).hexdigest(),
                    "model": MODEL, "maximum_estimated_usd": str(maximum),
+                   "previous_usage_usd": str(previous_cost),
+                   "maximum_total_estimated_usd": str(maximum + previous_cost),
                    "approved_limit_usd": str(BUDGET), "status": "attempted"}
     # Create exclusively before the only billable call. Timeout/errors never retry.
     with marker.open("x", encoding="utf-8") as file:
@@ -291,12 +301,16 @@ def draft_once(client, brief, output):
                               "output_config": {"effort": "low", "format": {
                                   "type": "json_schema", "schema": OUTPUT_SCHEMA}},
                               "service_tier": "standard_only"})
+    # Retain only the API response, never request headers or credentials. This
+    # untrusted JSON is for manual recovery; it is not a publishable draft.
+    write_json(output / "response-unreviewed.json", response)
     usage = response.get("usage", {})
     if not isinstance(usage, dict):
         raise EditorialError("Claude did not return token usage.")
     cost = estimate_cost(usage.get("input_tokens"), usage.get("output_tokens"))
     marker_data.update({"status": "response_received", "input_tokens": usage["input_tokens"],
                         "output_tokens": usage["output_tokens"], "estimated_usage_usd": str(cost),
+                        "total_estimated_usage_usd": str(previous_cost + cost),
                         "pricing_reference": PRICING_URL, "stop_reason": response.get("stop_reason")})
     write_json(marker, marker_data)
     if response.get("stop_reason") != "end_turn":
