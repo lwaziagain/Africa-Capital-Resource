@@ -227,15 +227,15 @@ statement, checked on 3 December. It is historical test coverage, not breaking n
 Each brief must contain at least three verified, source-linked facts and explicit
 approval to draft. The pilot does not fetch publisher bodies or expand RSS headlines
 into reports. Replace the sample brief with a reviewed factual brief to cover a new
-event. Ongoing automatic writing still needs approved content inputs, a recurring
-budget, deduplication and an editorial publication process.
+event. The separate future-story workflow described below now implements the
+approved recurring budget, evidence checks and automatic publication process.
 
 The pilot uses Claude Sonnet 5.5, standard inference, a 2,000-output-token maximum,
 and an 8,000-input-token limit. It counts input tokens before generation and refuses
 requests above a conservative $0.10 estimate, using prices checked on 3 December.
 The estimate includes framing allowance and a 2x margin; actual billing remains
 controlled by Anthropic. Recheck pricing before changing the model or tiers.
-There are no automatic retries, triggers or scheduled paid calls. A rerun of the
+This manual pilot has no automatic retries or scheduled paid calls. A rerun of the
 same Actions run is skipped; a newly dispatched draft is a new paid request.
 
 Review the run summary or its **acs-editorial-review** artifact. Draft JSON always
@@ -281,9 +281,69 @@ API token and spending limits remain operational safeguards. They are not articl
 length targets: output stopped by the API limit is rejected as incomplete, never
 silently published as a shortened article. Changing that allowance requires a
 separate budget decision. This editorial update does not generate or republish
-articles, or enable recurring paid calls.
+articles. Recurring calls use the separate future-story workflow below.
 
 CLI (using a securely supplied environment key): `python3 scripts/claude_editorial.py`
 checks access; adding `--draft` authorizes one paid draft. Never put the key in a
 command argument or commit it. To prevent accidental local recharges, the script
 refuses another generation in an output folder with an existing attempt record.
+
+## Automatic future reports (approved 4 December 2026)
+
+`Write future ACS articles` runs after a successful `Collect news` run, with the
+same concurrency lock. It considers future arrivals only, up to **10 paid story
+attempts per South African calendar day**, at most two per run. Rejected drafts
+count toward this ceiling; therefore publication volume can be lower. Publishers
+rotate where evidence is available. The existing article archive is not rewritten.
+
+The approved monthly target is **R500**. Because Claude bills in dollars, the
+workflow uses a conservative **USD20 monthly usage ceiling**, leaving room for
+exchange-rate movement and taxes. The actual rand invoice depends on the bank,
+exchange rate and applicable tax. This is an application-level limit for this
+workflow, not an Anthropic account-wide spending limit; manual tests or other
+clients are separate. Prices are pinned to Sonnet 5.5 standard inference at
+$2/million input and $10/million output tokens, checked 4 December 2026. Recheck
+these prices before changing model, service tier or limits.
+
+Setup: dispatch the workflow once with **Initialize future-only baseline** checked.
+It creates `acs-data/data/editorial-state.json` and marks every existing record
+and URL as already seen, without making a Claude call. Then ordinary collection
+completions trigger writing. A missing/corrupt ledger fails closed; initialization
+cannot overwrite an existing ledger. Never delete it to restart the workflow.
+
+For each eligible source, the writer checks public addresses, publisher domain,
+robots rules, access restrictions and sufficient article evidence. Every redirect
+is checked before following. Paused sources and the two headline-only feeds
+(Bizcommunity/CNBC Africa) remain excluded from article extraction. No cookies,
+credentials, paywall bypass or publisher images are used. The source must be fresh
+and contain a supported event date; inaccessible or ambiguous entries remain links.
+Public accessibility and robots permission do not grant republication rights;
+ACS produces original factual reporting with attribution, never full source copies.
+
+The three Claude stages extract facts with matching evidence passages, write in
+the agreed ACS explanatory voice, and assess every paragraph/headline against the
+source. Plain-text, numeric, chronology, paragraph order, originality and review
+checks must pass. Checks are automated and do not guarantee factual accuracy;
+the reader explicitly says these reports have not been human-reviewed. There is
+no editorial word limit. Operational token ceilings are 22,000 input per stage,
+with 2,500/5,000/1,800 output tokens for facts/draft/review. Truncated output is
+rejected. No repair loop or automatic paid retry is permitted.
+
+Before a paid call, the script commits and pushes a worst-case cost reservation
+to `acs-data`; an unsuccessful push stops generation. Actual usage replaces the
+reservation only when known. An interrupted or timed-out call keeps the conservative
+reservation and the story's attempted marker, so reruns cannot charge it again.
+All attempts, including failures, count toward monthly usage. Limits reset by
+Africa/Johannesburg calendar month; unused stories remain linked. Old pending
+stories expire after 48 hours instead of being backfilled next month.
+
+Successful reports replace their source card at the same article ID/link and remain
+in the archive. Source text and private API data are not committed. The public
+ledger contains IDs, timestamps, cost estimates and outcome codes only. The Actions
+summary shows published count and budget use; individual rejections are recorded
+in the ledger. To pause, set `enabled` to false in `config/auto-editorial.json` or
+disable **Write future ACS articles** in Actions. Feed collection continues.
+
+Tests: `python3 -m unittest discover -s tests -p 'test_*.py' -v` and
+`node --test tests/news-data.test.cjs`. Tests use simulated Claude responses and
+never spend API credits.
