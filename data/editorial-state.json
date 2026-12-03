@@ -2641,9 +2641,12 @@
           "cost_usd": "0.018186",
           "input_tokens": 2918,
           "output_tokens": 1235
+        },
+        "draft": {
+          "status": "reserved"
         }
       },
-      "ambiguous_charge": false
+      "ambiguous_charge": true
     }
   },
   "last_run": "2026-12-03T23:39:19.105031+00:00",
