@@ -29,8 +29,10 @@ def brief():
 def response_draft():
     return {"can_draft": True, "headline": "Organisation announces adult training programme",
             "paragraphs": [
-                {"text": "An organisation has announced a new training programme, according to its announcement. The programme is open to adults. The organisation says applications can be made at its office. These application arrangements and eligibility details were included in the announcement about the programme.",
-                 "fact_ids": ["f1", "f2", "f3"]}], "review_notes": []}
+                {"section": "lead", "text": "An organisation has announced a new training programme for adults, according to its announcement. The organisation outlined eligibility and application arrangements in the statement about the programme.",
+                 "fact_ids": ["f1", "f2"]},
+                {"section": "details", "text": "Adults can apply at the organisation's office, according to the announcement. The programme is open to adult applicants.",
+                 "fact_ids": ["f2", "f3"]}], "review_notes": []}
 
 
 class FakeClaude:
@@ -91,11 +93,15 @@ class EditorialTests(unittest.TestCase):
             doc, md = editorial.draft_once(client, brief(), out)
             self.assertEqual(doc["status"], "draft")
             self.assertTrue(doc["ai"]["human_review_required"])
+            self.assertEqual(doc["ai"]["paragraph_sections"], ["lead", "details"])
+            self.assertEqual(doc["body"], [p["text"] for p in response_draft()["paragraphs"]])
             self.assertEqual(doc["sources"][0]["url"], "https://example.com/news")
             self.assertIn("Not published", md)
             self.assertEqual([c[0] for c in client.calls], ["/messages/count_tokens", "/messages"])
             self.assertEqual(client.calls[1][1]["max_tokens"], 2000)
             self.assertNotIn("tools", client.calls[1][1])
+            self.assertEqual(client.calls[0][1]["system"], client.calls[1][1]["system"])
+            self.assertIn("Clear business newsroom", client.calls[1][1]["system"])
             self.assertEqual(set(p.name for p in Path(out).iterdir()), {"draft.json", "draft.md", "generation-attempt.json"})
 
     def test_timeout_or_repeat_cannot_generate_twice(self):
@@ -128,6 +134,45 @@ class EditorialTests(unittest.TestCase):
             if change == "refusal": data["can_draft"] = False
             with self.subTest(change=change), self.assertRaises(editorial.EditorialError):
                 editorial.validate_draft(data, brief())
+
+    def test_article_structure_rejects_missing_repeated_or_misordered_sections(self):
+        for sections in (["details", "lead"], ["lead", "lead"],
+                         ["lead", "context"], ["lead", "details", "next_steps", "context"],
+                         ["lead", "details", "conclusion"], ["lead", "details", None]):
+            data = response_draft()
+            detail = copy.deepcopy(data["paragraphs"][1])
+            data["paragraphs"] += [copy.deepcopy(detail) for _ in sections[2:]]
+            for para, section in zip(data["paragraphs"], sections):
+                para["section"] = section
+            with self.subTest(sections=sections), self.assertRaises(editorial.EditorialError):
+                editorial.validate_draft(data, brief())
+        data = response_draft()
+        del data["paragraphs"][0]["section"]
+        with self.assertRaises(editorial.EditorialError):
+            editorial.validate_draft(data, brief())
+
+    def test_optional_sections_can_be_omitted_or_added_in_order(self):
+        data = response_draft()
+        self.assertEqual(editorial.validate_draft(data, brief()), data)
+        data["paragraphs"].append({"section": "next_steps",
+                                   "text": "Applications can be made at the organisation's office.",
+                                   "fact_ids": ["f3"]})
+        self.assertEqual(editorial.validate_draft(data, brief()), data)
+        data["paragraphs"][2]["fact_ids"] = []
+        with self.assertRaises(editorial.EditorialError):
+            editorial.validate_draft(data, brief())
+
+    def test_bad_structure_is_not_saved_or_retried(self):
+        data = response_draft()
+        data["paragraphs"].reverse()
+        client = FakeClaude()
+        client.response["content"][0]["text"] = json.dumps(data)
+        with tempfile.TemporaryDirectory() as out:
+            with self.assertRaises(editorial.EditorialError):
+                editorial.draft_once(client, brief(), out)
+            self.assertFalse((Path(out) / "draft.json").exists())
+            self.assertTrue((Path(out) / "generation-attempt.json").exists())
+            self.assertEqual(sum(path == "/messages" for path, _ in client.calls), 1)
 
     def test_workflow_has_no_schedule_or_publish_permission(self):
         path = editorial.ROOT / ".github/workflows/claude-draft.yml"
