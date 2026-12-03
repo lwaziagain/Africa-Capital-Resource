@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "monthly_budget_zar": 500,
+  "monthly_limit_usd": "20.00",
+  "daily_attempt_limit": 10,
+  "per_run_limit": 2,
+  "max_candidate_age_hours": 48,
+  "excluded_source_ids": ["miningweekly-com", "engineeringnews-co-za", "techweez-com", "bizcommunity-com", "cnbcafrica-com"],
+  "budget_note": "USD 20 is a conservative operational ceiling within the R500 target, leaving room for exchange-rate changes and taxes. It covers this workflow only, not other API clients."
+}
