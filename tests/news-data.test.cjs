@@ -117,6 +117,7 @@ test("automatically published reports disclose automated checks and no human rev
   assert.match(page.html(), /checked automatically against the linked source/);
   assert.match(page.html(), /has not been reviewed by a human editor/);
   assert.equal(ACS.article({...report,editorial:{humanReviewed:true,automatedChecksPassed:true}}).autoPublished, false);
+  assert.equal(ACS.article(ACS.article(report)).autoPublished, true);
 });
 
 test("ACS reports sort by publication time and display their body and source credits", async () => {
