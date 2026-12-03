@@ -1,0 +1,42 @@
+name: One-off five ACS drafts
+on:
+  workflow_dispatch:
+    inputs:
+      generate_five:
+        description: "Generate FIVE review drafts, total API limit $0.125"
+        type: boolean
+        default: false
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: acs-claude-pilot
+  cancel-in-progress: false
+jobs:
+  draft:
+    if: inputs.generate_five && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check safeguards offline
+        run: python -m unittest discover -s tests -p 'test_editorial*.py' -v
+      - name: Generate the approved one-off batch
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ACS_GENERATE_FIVE: ${{ inputs.generate_five }}
+        run: python scripts/claude_batch.py
+      - name: Save drafts and attempt records
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acs-five-review-${{ github.run_id }}
+          path: .local/editorial-five/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 14
