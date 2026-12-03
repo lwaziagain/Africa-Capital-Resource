@@ -1274,7 +1274,7 @@
     "feed-d79a9a43ec181333edfdb962": "baseline",
     "feed-8284142ce4d30ae94376c3c4": "baseline",
     "feed-3c1811ecb7cfb0a5dfc351ce": "rejected",
-    "feed-d585a09a6123bd6b54933c08": "attempted"
+    "feed-d585a09a6123bd6b54933c08": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2573,8 +2573,8 @@
     "feed-d585a09a6123bd6b54933c08": {
       "started_at": "2026-12-03T23:38:44.226446+00:00",
       "source_id": "businessday-ng",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.023416",
       "actual_usd": "0.023416",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -2591,7 +2591,8 @@
           "output_tokens": 630
         }
       },
-      "ambiguous_charge": false
+      "ambiguous_charge": false,
+      "reason": "Draft contains numbers missing from the approved facts."
     }
   },
   "last_run": "2026-12-03T23:36:12.356434+00:00",
