@@ -19,34 +19,38 @@ def request_body(brief):
             'messages': [{'role': 'user', 'content': json.dumps(brief, ensure_ascii=False)}]}
 
 
-def preflight(client, briefs):
+def preflight(client, briefs, completed=(), prior_spend=Decimal('0')):
     if not isinstance(briefs, list) or len(briefs) != 5:
         raise editorial.EditorialError('This one-off batch requires exactly five approved briefs.')
     clean = [editorial.validate_brief(b) for b in briefs]
     if len({b['id'] for b in clean}) != 5:
         raise editorial.EditorialError('Duplicate story in batch.')
+    if not set(completed).issubset({b['id'] for b in clean}) or not Decimal('0') <= prior_spend <= LIMIT:
+        raise editorial.EditorialError('Invalid batch progress record.')
     costs = []
     for b in clean:
+        if b['id'] in completed:
+            continue
         count = client.request('/messages/count_tokens', request_body(b)).get('input_tokens')
         if type(count) is not int or not 0 < count <= editorial.MAX_INPUT:
             raise editorial.EditorialError('Invalid or excessive input token count.')
         # Account for structured-output framing and a 25% pricing allowance.
         costs.append(editorial.estimate_cost(count + 1024, OUTPUT_TOKENS) * Decimal('1.25'))
-    if sum(costs) > LIMIT:
+    if prior_spend + sum(costs) > LIMIT:
         raise editorial.EditorialError('Five-draft maximum exceeds $0.125; no generation started.')
     return costs
 
 
 class BoundedClient:
-    def __init__(self, client, costs, out):
+    def __init__(self, client, costs, out, prior_spend=Decimal('0')):
         self.client, self.costs, self.out = client, costs, Path(out)
         self.calls = 0
-        self.actual = Decimal('0')
+        self.actual = prior_spend
 
     def request(self, path, body=None):
         if path != '/messages':
             return self.client.request(path, body)
-        if self.calls >= 5 or body.get('max_tokens') != OUTPUT_TOKENS:
+        if self.calls >= len(self.costs) or body.get('max_tokens') != OUTPUT_TOKENS:
             raise editorial.EditorialError('Batch call or output limit reached.')
         if self.actual + sum(self.costs[self.calls:]) > LIMIT:
             raise editorial.EditorialError('Remaining batch would exceed the approved limit.')
@@ -63,29 +67,31 @@ class BoundedClient:
         return response
 
 
-def run_batch(client, briefs, out):
+def run_batch(client, briefs, out, completed=(), prior_spend=Decimal('0')):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     marker = out / 'batch-attempt.json'
     if marker.exists():
         raise editorial.EditorialError('Batch already attempted here; refusing duplicate charges.')
-    costs = preflight(client, briefs)  # Check ALL five before any billable call.
+    costs = preflight(client, briefs, completed, prior_spend)
     with marker.open('x', encoding='utf-8') as f:
-        json.dump({'started_at': editorial.utc_now(), 'maximum_estimated_usd': str(sum(costs)),
+        json.dump({'started_at': editorial.utc_now(), 'maximum_estimated_usd': str(prior_spend + sum(costs)),
                    'approved_limit_usd': str(LIMIT), 'story_ids': [b['id'] for b in briefs]}, f)
-    bounded = BoundedClient(client, costs, out)
+    bounded = BoundedClient(client, costs, out, prior_spend)
     original_output = editorial.MAX_OUTPUT
     documents, summaries = [], []
     try:
         editorial.MAX_OUTPUT = OUTPUT_TOKENS
         for b in briefs:
+            if b['id'] in completed:
+                continue
             doc, md = editorial.draft_once(bounded, b, out / b['id'])
             documents.append(doc)
             summaries.append(md)
     finally:
         editorial.MAX_OUTPUT = original_output
     editorial.write_json(out / 'drafts.json', documents)
-    summary = '# Five unpublished ACS drafts\n\nEstimated API usage: $' + str(bounded.actual) + '\n\n'
+    summary = '# ACS batch review\n\nEstimated total API usage including previous attempts: $' + str(bounded.actual) + '\n\n'
     summary += '\n\n'.join(summaries)
     (out / 'review.md').write_text(summary, encoding='utf-8')
     return summary
@@ -101,10 +107,13 @@ def main():
             raise editorial.EditorialError('This batch already has published articles; no repeat generation.')
         client = editorial.Claude(os.environ.get('ANTHROPIC_API_KEY'))
         client.verify()
-        summary = run_batch(client, briefs, OUT)
+        progress_file = editorial.ROOT / 'config/editorial-five-progress.json'
+        progress = json.loads(progress_file.read_text()) if progress_file.exists() else {}
+        summary = run_batch(client, briefs, OUT, progress.get('completed_ids', []),
+                            Decimal(progress.get('estimated_usage_usd', '0')))
         if os.environ.get('GITHUB_STEP_SUMMARY'):
             Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(summary, encoding='utf-8')
-        print('Five unpublished drafts saved. No website changes or scheduled generation.')
+        print('Remaining unpublished drafts saved. Previous attempts were not repeated. No website changes.')
     except Exception as exc:
         print(str(exc) if isinstance(exc, editorial.EditorialError) else
               'Batch stopped. Review saved response and usage records; no automatic retry.', file=sys.stderr)
