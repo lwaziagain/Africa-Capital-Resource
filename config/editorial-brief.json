@@ -1,6 +1,6 @@
 {
   "id": "vodafone-eib-voice-test-20261203",
-  "approved_for_drafting": true,
+  "approved_for_drafting": false,
   "event_date": "2026-12-01",
   "checked_date": "2026-12-03",
   "category": "infrastructure",
@@ -85,7 +85,8 @@
       "text": "GSMA Intelligence calls the difference between coverage and actual mobile-internet adoption the usage gap. Its June 2026 report says closing this gap requires action on device affordability, digital skills and social barriers that infrastructure investment alone cannot resolve."
     }
   ],
-  "purpose": "One user-requested unpublished test of the updated ACS voice, using the Vodafone story. No automatic publishing or recurring generation.",
-  "previous_attempt_cost_usd": "0.01572",
-  "previous_attempt_run": "https://github.com/lwaziagain/Africa-Capital-Resource/actions/runs/47210557247"
+  "purpose": "Completed user-approved ACS voice test. Draft saved for review; no further generation or publication authorised by this brief.",
+  "previous_attempt_cost_usd": "0.030938",
+  "previous_attempt_run": "https://github.com/lwaziagain/Africa-Capital-Resource/actions/runs/47210557247",
+  "completed_test_run": "https://github.com/lwaziagain/Africa-Capital-Resource/actions/runs/47211530241"
 }
