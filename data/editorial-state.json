@@ -2601,7 +2601,7 @@
       "source_id": "nairametrics-com",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.022852",
+      "actual_usd": "0.037818",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -2611,10 +2611,13 @@
           "output_tokens": 1703
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.014966",
+          "input_tokens": 3138,
+          "output_tokens": 869
         }
       },
-      "ambiguous_charge": true
+      "ambiguous_charge": false
     }
   },
   "last_run": "2026-12-03T23:39:19.105031+00:00",
