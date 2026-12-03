@@ -109,6 +109,16 @@ test("source story headline HTML is escaped in the article template", async () =
   assert.doesNotMatch(page.html(), /<script>Test headline/);
 });
 
+test("automatically published reports disclose automated checks and no human review", async () => {
+  const report = {...story(), kind:'editorial', body:['Opening.','Details.'],
+    editorial:{automatedChecksPassed:true,humanReviewed:false}};
+  const page = await renderContext([report]);
+  vm.runInContext('location.hash="#a-feed-test";route()', page.context);
+  assert.match(page.html(), /checked automatically against the linked source/);
+  assert.match(page.html(), /has not been reviewed by a human editor/);
+  assert.equal(ACS.article({...report,editorial:{humanReviewed:true,automatedChecksPassed:true}}).autoPublished, false);
+});
+
 test("ACS reports sort by publication time and display their body and source credits", async () => {
   const report = {...story(), id:'ai-report', kind:'editorial', headline:'Verified report',
     publishedAt:'2026-12-03T20:00:00Z', acsDate:'2026-12-03', eventDate:'2026-12-01',
