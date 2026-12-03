@@ -1,0 +1,26 @@
+{
+  "id": "sarb-policy-november-2026-pilot",
+  "approved_for_drafting": true,
+  "purpose": "One manually approved integration test. This is historical coverage, not breaking news.",
+  "event_date": "2026-11-19",
+  "checked_date": "2026-12-03",
+  "category": "economy",
+  "country": "South Africa",
+  "max_words": 130,
+  "sources": [
+    {
+      "id": "sarb-november",
+      "name": "South African Reserve Bank",
+      "title": "November 2026 Monetary Policy Committee statement",
+      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november",
+      "date": "2026-11-19"
+    }
+  ],
+  "facts": [
+    {"id": "f1", "source_id": "sarb-november", "text": "On 19 November 2026, SARB held its policy rate at 7.25%."},
+    {"id": "f2", "source_id": "sarb-november", "text": "Four committee members supported a hold; three favoured a 25 basis point increase."},
+    {"id": "f3", "source_id": "sarb-november", "text": "The bank assessed inflation risks as tilted upwards."},
+    {"id": "f4", "source_id": "sarb-november", "text": "Inflation above 5% was mainly attributed to fuel costs."},
+    {"id": "f5", "source_id": "sarb-november", "text": "The next committee statement is scheduled for 28 January 2027."}
+  ]
+}
