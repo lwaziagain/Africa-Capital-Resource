@@ -2595,6 +2595,9 @@
       "reason": "Draft contains numbers missing from the approved facts."
     }
   },
-  "last_run": "2026-12-03T23:36:12.356434+00:00",
-  "status": "initialised_future_only"
+  "last_run": "2026-12-03T23:39:19.105031+00:00",
+  "status": "ready",
+  "last_published": 0,
+  "month_accounted_usd": "0.027798",
+  "daily_attempts": 2
 }
