@@ -109,6 +109,21 @@ test("source story headline HTML is escaped in the article template", async () =
   assert.doesNotMatch(page.html(), /<script>Test headline/);
 });
 
+test("ACS reports sort by publication time and display their body and source credits", async () => {
+  const report = {...story(), id:'ai-report', kind:'editorial', headline:'Verified report',
+    publishedAt:'2026-12-03T20:00:00Z', acsDate:'2026-12-03', eventDate:'2026-12-01',
+    body:['A verified opening paragraph.','The confirmed details follow.'],
+    summary:'Confirmed development', standfirst:'Details from the announcement'};
+  const page = await renderContext([report, {...story(), publishedAt:'2026-12-03T19:00:00Z'}]);
+  assert.equal(vm.runInContext('sorted(ARTICLES)[0].id', page.context), 'ai-report');
+  vm.runInContext('location.hash="#a-ai-report";route()', page.context);
+  assert.match(page.html(), /ACS report/);
+  assert.match(page.html(), /AI-assisted editorial system/);
+  assert.match(page.html(), /A verified opening paragraph/);
+  assert.match(page.html(), /Original sources and further reading/);
+  assert.doesNotMatch(page.html(), /not an independently verified ACS report/);
+});
+
 test("empty and future-only archives do not crash the homepage", async () => {
   const empty = await renderContext([]);
   assert.match(empty.html(), /News updates are being prepared/);
