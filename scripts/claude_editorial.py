@@ -170,7 +170,11 @@ def validate_brief(brief):
         plain(source.get("name"), 200)
         plain(source.get("title"), 300)
         parsed = urlsplit(source.get("url", ""))
-        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
+        # SENS announcements use public document identifiers in their query.
+        sens_query = (parsed.hostname in ("www.sharenet.co.za", "dn.sharenet.co.za")
+                      and parsed.path == "/v3/sens_display.php"
+                      and re.fullmatch(r"scode=[A-Z0-9]*&seq=\d{1,5}&tdate=\d{14}", parsed.query))
+        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or (parsed.query and not sens_query) or parsed.fragment:
             raise EditorialError("Sources must use clean public HTTPS URLs.")
     if not isinstance(facts, list) or not 3 <= len(facts) <= 20:
         raise EditorialError("Supply at least three verified facts; a headline alone is insufficient.")
