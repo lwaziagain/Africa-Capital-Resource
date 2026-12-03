@@ -169,6 +169,14 @@ class PipelineTests(unittest.TestCase):
         self.assertFalse(result)
         self.assertEqual(client.paid, 1)
 
+    def test_supported_event_date_is_allowed_but_new_numbers_are_rejected(self):
+        draft = response_draft()
+        draft["paragraphs"][0]["text"] += " The announcement was made on 1 January 2026."
+        auto.validate_draft(draft, brief())
+        draft["paragraphs"][0]["text"] += " There were 999 participants."
+        with self.assertRaises(auto.EditorialError):
+            auto.validate_draft(draft, brief())
+
     def test_partial_review_or_long_copy_is_rejected(self):
         bad = review()
         bad["paragraphs"] = bad["paragraphs"][:1]
