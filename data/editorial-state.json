@@ -1275,7 +1275,7 @@
     "feed-8284142ce4d30ae94376c3c4": "baseline",
     "feed-3c1811ecb7cfb0a5dfc351ce": "rejected",
     "feed-d585a09a6123bd6b54933c08": "rejected",
-    "feed-fa1332a925c23b6c4d40dcb3": "attempted"
+    "feed-fa1332a925c23b6c4d40dcb3": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2599,8 +2599,8 @@
     "feed-fa1332a925c23b6c4d40dcb3": {
       "started_at": "2026-12-03T23:43:20.256341+00:00",
       "source_id": "nairametrics-com",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.054120",
       "actual_usd": "0.054120",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -2623,7 +2623,8 @@
           "output_tokens": 632
         }
       },
-      "ambiguous_charge": false
+      "ambiguous_charge": false,
+      "reason": "Draft failed automated factual/editorial review."
     }
   },
   "last_run": "2026-12-03T23:39:19.105031+00:00",
