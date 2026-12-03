@@ -952,7 +952,7 @@ const catOf=id=>id==="protection"?"learn":id;
 const catName=id=>(CATS.find(c=>c.id===catOf(id))||{}).name||id;
 const FINTECH_RE=/fintech|payment|wallet|mobile money|m-pesa|lend|loan|card|remittance|bank|neobank|stablecoin|money transfer|pay\b/i;
 const inCat=(a,c)=>{if(c==="latest")return true;const t=[a.category,...(a.also||[])].map(catOf);if(t.includes(catOf(c)))return true;if(catOf(c)==="banking"&&t.includes("tech")&&FINTECH_RE.test((a.headline||"")+" "+(a.companies||[]).join(" ")))return true;return false};
-const pubKey=a=>a.kind==="syndicated"?(a.publishedAt||a.collectedAt||a.acsDate||""):a.historical?(a.eventDate||""):(a.acsDate||a.eventDate||"");
+const pubKey=a=>a.kind==="syndicated"?(a.publishedAt||a.collectedAt||a.acsDate||""):a.historical?(a.eventDate||""):(a.publishedAt||a.acsDate||a.eventDate||"");
 const sorted=list=>[...list].sort((a,b)=>pubKey(b).localeCompare(pubKey(a))||(b.eventDate||"").localeCompare(a.eventDate||""));
 
 $("#today").textContent=new Date().toLocaleDateString("en-ZA",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Africa/Johannesburg"});
@@ -1679,7 +1679,7 @@ function mountMarketWidgets(){
 }
 
 const editorialKick=kick;
-kick=function(a){return editorialKick(a)+(a.kind==="syndicated"?`<span class="flag">Source story</span>`:"")};
+kick=function(a){return editorialKick(a)+(a.kind==="syndicated"?`<span class="flag">Source story</span>`:`<span class="flag">ACS report</span>`)};
 const editorialArticle=viewArticle;
 viewArticle=function(id){
   const a=ARTICLES.find(x=>x.id===id);
