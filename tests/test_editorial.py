@@ -16,7 +16,7 @@ def brief():
     return {
         "id": "test-brief", "approved_for_drafting": True,
         "event_date": "2026-01-01", "checked_date": "2026-01-02",
-        "category": "companies", "country": "South Africa", "max_words": 130,
+        "category": "companies", "country": "South Africa",
         "sources": [{"id": "s1", "name": "Example organisation",
                      "title": "Test announcement", "url": "https://example.com/news",
                      "date": "2026-01-01"}],
@@ -63,6 +63,27 @@ class EditorialTests(unittest.TestCase):
             with self.assertRaises(editorial.EditorialError):
                 editorial.Claude(None)
             opener.assert_not_called()
+
+    def test_old_word_limits_are_not_sent_to_the_writer(self):
+        data = {**brief(), 'max_words': 150}
+        client = FakeClaude()
+        with tempfile.TemporaryDirectory() as out:
+            editorial.draft_once(client, data, out)
+        for _, request in client.calls:
+            self.assertNotIn('max_words', json.loads(request['messages'][0]['content']))
+
+    def test_article_length_follows_evidence_not_word_or_paragraph_count(self):
+        data = response_draft()
+        data['paragraphs'] += [copy.deepcopy(data['paragraphs'][1]) for _ in range(30)]
+        self.assertGreater(len(' '.join(p['text'] for p in data['paragraphs']).split()), 500)
+        self.assertEqual(editorial.validate_draft(data, brief()), data)
+        data['paragraphs'] = [
+            {'section': 'lead', 'text': 'An organisation announced adult training.', 'fact_ids': ['f1', 'f2']},
+            {'section': 'details', 'text': 'Applications open at its office.', 'fact_ids': ['f3']}]
+        self.assertEqual(editorial.validate_draft(data, brief()), data)
+        data['paragraphs'][1]['text'] = 'Applications open at 99 offices.'
+        with self.assertRaises(editorial.EditorialError):
+            editorial.validate_draft(data, brief())
 
     def test_source_links_and_evidence_must_be_valid(self):
         for url in ("javascript:alert(1)", "https://user:password@example.com", "https://example.com?key=secret"):
