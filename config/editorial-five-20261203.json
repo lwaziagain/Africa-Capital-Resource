@@ -1,0 +1,242 @@
+[
+  {
+    "id": "nse-circle-20261203",
+    "approved_for_drafting": true,
+    "event_date": "2026-12-03",
+    "checked_date": "2026-12-03",
+    "category": "markets",
+    "country": "Kenya",
+    "max_words": 150,
+    "sources": [
+      {
+        "id": "s1",
+        "name": "Circle",
+        "title": "NSE and Circle explore blockchain infrastructure for Kenyan capital markets",
+        "url": "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya",
+        "date": "2026-12-03"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "source_id": "s1",
+        "text": "On 3 December 2026, Nairobi Securities Exchange and Circle announced a memorandum of understanding to explore using USDC and Arc in Kenya's capital markets."
+      },
+      {
+        "id": "f2",
+        "source_id": "s1",
+        "text": "The parties will explore cross-border investment funding, settlement, and distribution of dividends and other proceeds to eligible international investors."
+      },
+      {
+        "id": "f3",
+        "source_id": "s1",
+        "text": "Circle describes USDC as a fully reserved payment stablecoin redeemable 1:1 for US dollars; Arc is its Layer-1 blockchain."
+      },
+      {
+        "id": "f4",
+        "source_id": "s1",
+        "text": "Circle says specific initiatives need further evaluation, agreement and applicable regulatory compliance. The announcement gives no product launch or commercial deployment timetable."
+      }
+    ]
+  },
+  {
+    "id": "vodafone-eib-africa-20261201",
+    "approved_for_drafting": true,
+    "event_date": "2026-12-01",
+    "checked_date": "2026-12-03",
+    "category": "infrastructure",
+    "country": "Pan-African",
+    "max_words": 150,
+    "sources": [
+      {
+        "id": "s1",
+        "name": "European Investment Bank",
+        "title": "EU and EIB back Vodafone with €433 million for African connectivity",
+        "url": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa",
+        "date": "2026-12-01"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "source_id": "s1",
+        "text": "On 1 December 2026, the EIB announced a €433 million financing package for Vodafone's telecommunications networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania."
+      },
+      {
+        "id": "f2",
+        "source_id": "s1",
+        "text": "The package consists of a €350 million EIB loan and an €83 million European Commission grant."
+      },
+      {
+        "id": "f3",
+        "source_id": "s1",
+        "text": "The EIB says Vodafone, through Vodacom, plans around 5,500 mobile sites in Egypt, Ethiopia and South Africa and upgrades to existing sites."
+      },
+      {
+        "id": "f4",
+        "source_id": "s1",
+        "text": "The plan also targets fibre-network access for 463,000 homes in Mozambique and Tanzania."
+      },
+      {
+        "id": "f5",
+        "source_id": "s1",
+        "text": "The EIB expects better connectivity for more than 65 million customers across the five countries. These are projected benefits, not completed connections."
+      },
+      {
+        "id": "f6",
+        "source_id": "s1",
+        "text": "The grant is intended to extend service to rural and underserved communities where limited commercial returns constrain investment."
+      }
+    ]
+  },
+  {
+    "id": "liberty-pareto-20261202",
+    "approved_for_drafting": true,
+    "event_date": "2026-12-02",
+    "checked_date": "2026-12-03",
+    "category": "companies",
+    "country": "South Africa",
+    "max_words": 150,
+    "sources": [
+      {
+        "id": "s1",
+        "name": "Liberty Group / JSE SENS via Sharenet",
+        "title": "Liberty announces disposal of interests in its direct property portfolio",
+        "url": "https://dn.sharenet.co.za/v3/sens_display.php?scode=&seq=4&tdate=20261203071000",
+        "date": "2026-12-03"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "source_id": "s1",
+        "text": "Liberty Group signed a sale agreement with Pareto on 2 December 2026 for R14.34 billion, disclosed in its 3 December 2026 SENS announcement."
+      },
+      {
+        "id": "f2",
+        "source_id": "s1",
+        "text": "The agreement covers Liberty's interests in Sandton City, Sandton Sun Hotel, Nelson Mandela Square and Liberty Promenade Shopping Centre. It is an agreed disposal, not a completed sale."
+      },
+      {
+        "id": "f3",
+        "source_id": "s1",
+        "text": "The consideration is payable in cash when implemented."
+      },
+      {
+        "id": "f4",
+        "source_id": "s1",
+        "text": "Liberty says it aims to reduce concentration in illiquid property holdings and improve capital efficiency."
+      },
+      {
+        "id": "f5",
+        "source_id": "s1",
+        "text": "Completion needs conditions including competition and financial regulatory approvals and financing conditions."
+      },
+      {
+        "id": "f6",
+        "source_id": "s1",
+        "text": "Subject to those conditions, property title transfers are expected before 30 June 2027."
+      }
+    ]
+  },
+  {
+    "id": "endeavour-kawsara-20261202",
+    "approved_for_drafting": true,
+    "event_date": "2026-12-02",
+    "checked_date": "2026-12-03",
+    "category": "companies",
+    "country": "Senegal",
+    "max_words": 150,
+    "sources": [
+      {
+        "id": "s1",
+        "name": "Endeavour Mining",
+        "title": "Kawsara discovery at Sabodala-Massawa in Senegal",
+        "url": "https://www.endeavourmining.com/news-and-media/news/endeavour-announces-major-kawsara-discovery-sabodala-massawa-mine-senegal-20-moz-m-and-i-resource/",
+        "date": "2026-12-02"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "source_id": "s1",
+        "text": "On 2 December 2026, Endeavour Mining announced a resource estimate at Kawsara Main near its Sabodala-Massawa gold mine in Senegal."
+      },
+      {
+        "id": "f2",
+        "source_id": "s1",
+        "text": "The company reported an indicated resource of 2.01 million ounces at 1.15 grams of gold per tonne and an inferred resource of 0.31 million ounces at 1.69 grams per tonne."
+      },
+      {
+        "id": "f3",
+        "source_id": "s1",
+        "text": "The estimate follows 140,000 metres of drilling. Kawsara Main is about 32 kilometres south-southeast of the processing plant."
+      },
+      {
+        "id": "f4",
+        "source_id": "s1",
+        "text": "Endeavour plans 86,000 metres of drilling in 2027 and expects initial resources at Kawsara North and South in the second half of 2027."
+      },
+      {
+        "id": "f5",
+        "source_id": "s1",
+        "text": "The company expects an updated mine plan, initial reserves and a pre-feasibility study for Kawsara Main in the second half of 2027."
+      },
+      {
+        "id": "f6",
+        "source_id": "s1",
+        "text": "Resources are not reserves and do not establish economic viability. Development remains subject to further technical and environmental studies and regulatory authorisations and permits."
+      }
+    ]
+  },
+  {
+    "id": "infracredit-solar-nigeria-20261120",
+    "approved_for_drafting": true,
+    "event_date": "2026-11-20",
+    "checked_date": "2026-12-03",
+    "category": "infrastructure",
+    "country": "Nigeria",
+    "max_words": 150,
+    "sources": [
+      {
+        "id": "s1",
+        "name": "InfraCredit",
+        "title": "Financing for Magnificent's off-grid energy expansion in Nigeria",
+        "url": "https://infracredit.ng/infracredit-guarantee-catalyses-local-debt-financing-for-magnificent-catalytic-inclusions-limiteds-off-grid-energy-expansion-in-nigeria/",
+        "date": "2026-11-20"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "source_id": "s1",
+        "text": "In a statement published on 20 November 2026, InfraCredit said the UK-backed Climate Finance Blending Facility had facilitated approximately ₦27 billion in financing across its supported projects, including its latest Magnificent transaction."
+      },
+      {
+        "id": "f2",
+        "source_id": "s1",
+        "text": "InfraCredit provided a guarantee enabling Magnificent Catalytic Inclusions Limited to raise local-currency funding for four solar mini-grids in Benue and Kogi states, Nigeria."
+      },
+      {
+        "id": "f3",
+        "source_id": "s1",
+        "text": "The proposed mini-grids combine solar generation and battery storage; InfraCredit expects them to serve about 7,032 homes and small businesses."
+      },
+      {
+        "id": "f4",
+        "source_id": "s1",
+        "text": "InfraCredit manages the facility, which uses concessional funding from the UK Foreign, Commonwealth and Development Office and British International Investment alongside guarantees to attract domestic capital."
+      },
+      {
+        "id": "f5",
+        "source_id": "s1",
+        "text": "InfraCredit expects the facility's supported projects collectively to deliver more than 51,000 electricity connections. These are expected outcomes, not completed installations."
+      },
+      {
+        "id": "f6",
+        "source_id": "s1",
+        "text": "The ₦27 billion figure covers the facility's supported projects collectively and is not the amount assigned to the four Magnificent mini-grids."
+      }
+    ]
+  }
+]
