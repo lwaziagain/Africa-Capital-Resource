@@ -43,6 +43,15 @@ Use ONLY supplied facts. Do not add quotes, financial advice, market reactions,
 causes, forecasts, personal opinions or background that the facts do not support.
 
 VOICE: Clear business newsroom: professional, balanced and easy to understand.
+ACS's distinctive voice is curious, commercially informed and grounded in the
+African countries involved. Make the reporting interesting through specific facts,
+clear explanations and the decisions behind a development, where those are sourced.
+Open with the strongest verified development, not a generic introduction. Help the
+reader follow the money, the business decision and its supported consequences.
+Use varied sentence rhythms and natural transitions; do not turn every story into
+the same template. Write independently in ACS's own voice, without imitating a
+publisher's wording or sequence. Never invent scenes, motives, reactions, urgency
+or dramatic tension to make a story more engaging. Accuracy takes precedence.
 Write for business owners, professionals, investors and interested readers.
 Use British/South African English, active verbs and short paragraphs of one to
 three sentences. Explain unfamiliar terms only when supplied evidence supports
@@ -52,8 +61,14 @@ filler. Preserve uncertainty, currencies, reporting periods and the distinction
 between proposed, agreed, approved and completed transactions. State the actual
 event date; do not present an older announcement as breaking news or today's news.
 
-STRUCTURE: Use the following sequence, with 2 to 8 paragraphs in total:
-- headline: A specific factual headline, normally 8 to 14 words. Do not promise
+LENGTH: There is no editorial word-count target, minimum or maximum. Let the
+verified evidence and the reader's needs determine the length. Develop material
+facts, useful context, conditions and uncertainties fully when supported. Do not
+omit essential qualifications to keep an article short, and do not repeat facts
+or invent background to make it longer. Finish when the story is fully explained.
+
+STRUCTURE: Use the following sequence, with as many paragraphs as needed:
+- headline: A specific, engaging factual headline. Do not promise
   an outcome or imply a cause that the supplied evidence does not establish.
 - lead: Exactly one opening paragraph. State who did what, where and when, using
   supplied facts. Include the main verified figure where relevant.
@@ -69,8 +84,7 @@ Keep paragraphs in this order. Omit unsupported optional sections completely;
 never add placeholders or pad an article to fill them. Paragraph section labels
 are metadata, not headings to repeat in the text. The application appends source
 links and an AI-assistance disclosure from the approved source records.
-Respect max_words for headline and body combined, even when it is shorter than
-a normal report. Each paragraph must cite its supporting fact_ids. Short briefs
+Each paragraph must cite its supporting fact_ids. Short briefs
 still require a lead and details, but do not require context, impact or next steps.
 If evidence is insufficient, return can_draft=false with an empty headline and
 paragraphs and explain why in review_notes. Otherwise set can_draft=true.
@@ -151,8 +165,6 @@ def validate_brief(brief):
             raise ValueError()
     except (KeyError, ValueError, TypeError):
         raise EditorialError("Invalid editorial dates.") from None
-    if type(brief.get("max_words")) is not int or not 80 <= brief["max_words"] <= 500:
-        raise EditorialError("Invalid draft word limit.")
     for field in ("category", "country"):
         plain(brief.get(field), 80)
     sources = brief.get("sources")
@@ -188,7 +200,7 @@ def validate_brief(brief):
         seen.add(fid)
         plain(fact.get("text"), 1500)
     # Only these fields, not arbitrary extra JSON or publisher text, reach Claude.
-    clean = {k: brief[k] for k in ("id", "event_date", "checked_date", "category", "country", "max_words")}
+    clean = {k: brief[k] for k in ("id", "event_date", "checked_date", "category", "country")}
     clean["sources"] = [{k: s[k] for k in ("id", "name", "title", "url", "date")} for s in sources]
     clean["facts"] = [{k: f[k] for k in ("id", "source_id", "text")} for f in facts]
     if len(json.dumps(clean).encode()) > 20_000:
@@ -219,7 +231,7 @@ def validate_draft(result, brief):
         raise EditorialError("Claude declined to draft from the supplied evidence. Review the factual brief.")
     plain(result.get("headline"), 180)
     paras = result.get("paragraphs")
-    if not isinstance(paras, list) or not 2 <= len(paras) <= 8:
+    if not isinstance(paras, list) or len(paras) < 2:
         raise EditorialError("Draft paragraphs are missing or invalid.")
     known = {f["id"] for f in brief["facts"]}
     sections = []
@@ -246,8 +258,6 @@ def validate_draft(result, brief):
     for note in notes:
         plain(note, 500)
     text = " ".join([result["headline"]] + [p["text"] for p in paras])
-    if not 40 <= len(text.split()) <= brief["max_words"]:
-        raise EditorialError("Draft length is outside the permitted range; no automatic retry was made.")
     evidence = " ".join(f["text"] for f in brief["facts"])
     numbers = set(re.findall(r"\d+(?:\.\d+)?", evidence))
     if set(re.findall(r"\d+(?:\.\d+)?", text)) - numbers:
