@@ -53,13 +53,18 @@
     "id": "ai-vodafone-eib-africa-20261201",
     "status": "published",
     "kind": "editorial",
-    "type": "News brief",
-    "headline": "EIB announces €433 million financing for Vodafone networks in five African countries",
+    "type": "News report",
+    "headline": "EIB and European Commission commit €433 million to Vodafone networks in five African countries",
     "body": [
       "The European Investment Bank (EIB) announced on 1 December 2026 a €433 million financing package for Vodafone's telecommunications networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania.",
-      "The package comprises a €350 million EIB loan and an €83 million European Commission grant. The EIB says Vodafone, through Vodacom, plans around 5,500 mobile sites in Egypt, Ethiopia and South Africa, plus upgrades to existing sites.",
-      "The plan also targets fibre-network access for 463,000 homes in Mozambique and Tanzania. The grant is intended to extend service to rural and underserved communities where limited commercial returns constrain investment.",
-      "The EIB expects better connectivity for more than 65 million customers across the five countries. These are projected benefits, not completed connections."
+      "The package combines a €350 million EIB loan with an €83 million European Commission grant. The EIB project record splits the loan by country: South Africa €121 million, Egypt €100.8 million, Ethiopia €94.6 million, Mozambique €19.6 million and Tanzania €14 million. Those allocations cover the loan only, not the grant.",
+      "The mobile programme includes new sites and upgrades in Egypt, Ethiopia and South Africa. The plan also targets fibre-network access for 463,000 homes in Mozambique and Tanzania. The EIB says the rollout will use equipment and technology supplied by Ericsson and Nokia.",
+      "The EIB project summary puts the approximate total cost of the wider project at €750 million. That figure is separate from the €433 million financing package.",
+      "The grant is intended to extend service to rural and underserved communities, where limited commercial returns constrain investment, according to the EIB.",
+      "GSMA Intelligence said in its June 2026 Mobile Economy Africa report overview that 63% of Africa's population lived within mobile broadband coverage but did not use mobile internet. That is a continent-wide estimate, not a measure of the Vodafone project areas. GSMA Intelligence calls this the usage gap, and says closing it requires action on device affordability, digital skills and social barriers that infrastructure investment alone cannot resolve.",
+      "The EIB expects better connectivity for more than 65 million customers across the five countries. These are projected benefits, not completed connections.",
+      "## Update",
+      "Expanded on 4 December 2026. The mobile-site total in the earlier report has been removed because the EIB source documents differ."
     ],
     "summary": "A loan and grant package will fund mobile and fibre-network expansion across five African countries.",
     "standfirst": "The EIB expects more than 65 million customers to benefit from the proposed programme.",
@@ -86,6 +91,24 @@
         "date": "2026-12-01",
         "primary": "primary",
         "checked": "2026-12-03"
+      },
+      {
+        "id": "s2",
+        "name": "European Investment Bank project record",
+        "title": "Africa multi-country telecom network rollout",
+        "url": "https://www.eib.org/en/projects/all/20230985",
+        "date": "2026-10-15",
+        "primary": "primary",
+        "checked": "2026-12-03"
+      },
+      {
+        "id": "s3",
+        "name": "GSMA Intelligence",
+        "title": "The Mobile Economy Africa 2026 — June 2026 public report overview",
+        "url": "https://www.gsmaintelligence.com/research/the-mobile-economy-africa-2026",
+        "date": "2026-06",
+        "primary": "primary",
+        "checked": "2026-12-03"
       }
     ],
     "originStoryIds": [
@@ -95,8 +118,15 @@
       "aiAssisted": true,
       "model": "claude-sonnet-5-5",
       "reviewType": "AI-assisted source and structure review",
-      "humanReviewed": false
-    }
+      "humanReviewed": false,
+      "generatedAt": "2026-12-03T21:54:03.904355+00:00",
+      "sourceDraftId": "ai-vodafone-eib-voice-test-20261203",
+      "revisionReason": "Expanded source coverage; omitted conflicting mobile-site count.",
+      "approvedForPublicationByUser": true,
+      "publicationApprovalDate": "2026-12-04"
+    },
+    "updated": "2026-12-04",
+    "updatedAt": "2026-12-04T00:02:29.352987+02:00"
   },
   {
     "id": "ai-liberty-pareto-20261202",
