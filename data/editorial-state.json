@@ -2575,7 +2575,7 @@
       "source_id": "businessday-ng",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.011466",
+      "actual_usd": "0.023416",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -2585,10 +2585,13 @@
           "output_tokens": 837
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.01195",
+          "input_tokens": 2825,
+          "output_tokens": 630
         }
       },
-      "ambiguous_charge": true
+      "ambiguous_charge": false
     }
   },
   "last_run": "2026-12-03T23:36:12.356434+00:00",
