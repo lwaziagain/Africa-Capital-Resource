@@ -245,7 +245,7 @@ only under ignored `.local/editorial/`, never into public site data. Artifacts a
 retained for 14 days and are accessible to people who can access the repository's
 Actions artifacts; this public repository is not a confidential editorial system.
 
-Validators check output structure, evidence IDs, numbers, word limits and plain
+Validators check output structure, evidence IDs, numbers and plain
 text. These checks do not prove factual accuracy or editorial quality: a person
 must verify every claim, attribution, date and emphasis before publication. Keep
 the AI assistance disclosure with any future approved article. No AI drafts are
@@ -259,7 +259,18 @@ opening paragraph and at least one details paragraph. Unsupported optional secti
 are omitted. Each paragraph has a validated section label and evidence IDs; labels
 are saved in `ai.paragraph_sections`, while `body` remains a list of plain strings
 for reader compatibility. These checks enforce structure, not factual accuracy.
-The pilot's 130-word brief and existing token/spending limits are unchanged.
+ACS has no editorial word-count target, minimum or maximum. Legacy `max_words`
+fields are ignored and are not sent to Claude. The writer uses as many paragraphs
+as the evidence warrants, with a lead and details followed by supported context,
+impact and next steps. Its voice is curious, commercially informed and specific
+to the African countries involved: strong factual openings, useful explanations,
+varied prose, clear attribution and no invented drama, hype or filler.
+
+API token and spending limits remain operational safeguards. They are not article
+length targets: output stopped by the API limit is rejected as incomplete, never
+silently published as a shortened article. Changing that allowance requires a
+separate budget decision. This editorial update does not generate or republish
+articles, or enable recurring paid calls.
 
 CLI (using a securely supplied environment key): `python3 scripts/claude_editorial.py`
 checks access; adding `--draft` authorizes one paid draft. Never put the key in a
