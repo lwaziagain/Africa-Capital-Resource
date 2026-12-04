@@ -50,6 +50,12 @@ jobs:
         id: rates
         continue-on-error: true
         run: python scripts/collect_rates.py --output ../acs-news-data/data
+      - name: Refresh publisher popularity lists
+        # Popularity lists are optional; their absence must not stop collection.
+        # Refresh happens before publishing so the following writer sees them.
+        # No AI calls are made by this collector.
+        run: python scripts/collect_popularity.py --output ../acs-news-data/data
+        continue-on-error: true
       - name: Publish data and collection status
         shell: bash
         run: |
