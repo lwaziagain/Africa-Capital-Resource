@@ -2884,11 +2884,11 @@
       "reason": "Draft contains numbers missing from the approved facts."
     }
   },
-  "last_run": "2026-12-04T09:00:45.584523+00:00",
+  "last_run": "2026-12-04T17:54:10.270313+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "0.133086",
-  "daily_attempts": 8,
+  "month_accounted_usd": "0.196492",
+  "daily_attempts": 10,
   "selection_preview": [
     {
       "id": "feed-ebab32cd344df973c7726a93",
