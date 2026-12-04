@@ -210,6 +210,17 @@ class PipelineTests(unittest.TestCase):
         existing = {**row("prior"), "kind": "editorial", "generatedAt": NOW.isoformat()}
         self.assertTrue(auto.near_duplicate(row(), [existing], NOW))
 
+    def test_selection_is_ranked_and_reason_is_checkpointed_before_spending(self):
+        routine = row("routine")
+        impact = {**row("impact"), "headline": "South Africa reserve bank cuts repo rate"}
+        s = state()
+        queue, _ = auto.candidates([routine, impact], s, {"sources": [SOURCE]}, CONFIG, NOW)
+        self.assertEqual(queue[0]["id"], "impact")
+        saved = []
+        auto.reserve(s, queue[0], CONFIG, NOW, lambda: saved.append(copy.deepcopy(s)))
+        self.assertEqual(saved[0]["attempts"]["impact"]["selection"]["version"], "interest-v1")
+        self.assertGreater(saved[0]["attempts"]["impact"]["selection"]["score"], 0)
+
 
 class SourceTests(unittest.TestCase):
     def test_extracts_body_ignores_navigation_and_scripts(self):
