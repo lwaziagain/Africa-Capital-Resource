@@ -1286,7 +1286,8 @@
     "feed-20d57c5337eaff7cff3652e3": "source_ineligible",
     "feed-973f274cd5528a5eedfd2ff3": "source_ineligible",
     "feed-bcddc69e69fa1ffdf29a106f": "source_ineligible",
-    "feed-ddbfcfb3e1fe9f700fa04949": "source_unavailable_or_insufficient"
+    "feed-ddbfcfb3e1fe9f700fa04949": "source_unavailable_or_insufficient",
+    "feed-7b3125ec50254a46b8e42f29": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2565,7 +2566,8 @@
     "fa1332a925c23b6c4d40dcb360a8d7d016c401241c5252b828ca966b5bf9aa50",
     "8294e189b70a7dc734068f57aad03730b5a40c943d51fb32c2d908eab1418464",
     "d0d2b327c10433f80eecc85b870f966d2911f15a8d94459b23436f6eef264f74",
-    "e8b279494c27ccb6f2c7911b6270fe529396996f8ba6245eb8f96f2c923065ae"
+    "e8b279494c27ccb6f2c7911b6270fe529396996f8ba6245eb8f96f2c923065ae",
+    "7b3125ec50254a46b8e42f29a0a748f4d29510871268716eeb3c53f14b774d45"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -2728,6 +2730,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-7b3125ec50254a46b8e42f29": {
+      "started_at": "2026-12-04T09:00:24.448570+00:00",
+      "source_id": "techcentral-co-za",
+      "category": "tech",
+      "country": "South Africa",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-7b3125ec50254a46b8e42f29",
+        "version": "interest-popularity-v2",
+        "score": 31.99,
+        "signals": {
+          "Jobs, losses or service disruption": 20,
+          "Freshness": 11.99
+        }
+      }
     }
   },
   "last_run": "2026-12-04T00:34:55.628380+00:00",
@@ -2736,16 +2759,6 @@
   "month_accounted_usd": "0.121948",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-ddbfcfb3e1fe9f700fa04949",
-      "version": "interest-popularity-v2",
-      "score": 47.59,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 11.59
-      }
-    },
     {
       "id": "feed-7b3125ec50254a46b8e42f29",
       "version": "interest-popularity-v2",
@@ -2787,6 +2800,18 @@
         "Tentative development or forecast": -8,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-d762bb8c8b7cdff1702df2a7",
+      "version": "interest-popularity-v2",
+      "score": 19.65,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Explicit African relevance": 18,
+        "Freshness": 9.65,
+        "Tentative development or forecast": -8,
+        "Publisher already attempted today": -12
       }
     }
   ]
