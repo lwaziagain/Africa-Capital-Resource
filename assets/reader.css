@@ -114,3 +114,52 @@ input, textarea, select { max-width: 100%; }
 .publication-page a{text-decoration:underline;color:var(--link)}
 .publication-nav{display:flex;flex-wrap:wrap;gap:12px 24px;padding:16px 0;border-block:1px solid var(--hair)}
 .publication-nav a{padding:8px 0;font-weight:600}
+
+/* Story destinations are explicit in lists and full article headers. */
+.story-kind { display: inline-flex; align-items: center; gap: 6px; width: fit-content; max-width: 100%; padding: 3px 8px; margin: 5px 0 7px; border: 1px solid transparent; border-radius: 4px; font-family: var(--f-sans); font-size: 11px; line-height: 1.5; font-weight: 650; letter-spacing: .01em; vertical-align: middle; }
+.story-kind.source-link { background: #f0f1f5; border-color: #dfe1e8; color: #434959; }
+.story-kind.acs-written { background: #eeebff; border-color: #d9d1ff; color: #382592; }
+.art > .story-kind { margin-block: 10px 12px; }
+.diary .story-kind, .rel .story-kind { font-size: 10px; padding: 2px 6px; }
+
+/* Footer: brand, useful navigation, and contact without a disabled signup form. */
+footer.site.acs-footer { background: #100e2b; color: #c9c7db; border-top: 4px solid #7661dc; margin-top: 48px; }
+footer.site.acs-footer .wrap { display: block; padding-block: 42px 24px; }
+.footer-main { display: grid; grid-template-columns: 1.3fr 1.8fr 1fr 1.05fr; gap: 28px; align-items: start; }
+.footer-main > * { min-width: 0; }
+.acs-footer .footer-wordmark { display: inline-block; font-family: var(--f-head); font-size: clamp(26px,2.5vw,35px); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; color: #fff; }
+.footer-wordmark span { color: #ac9bff; }
+.footer-brand > p { max-width: 32ch; margin: 16px 0 12px; font-size: 14px; line-height: 1.65; }
+.acs-footer h2 { margin: 0 0 12px; color: #fff; font-family: var(--f-sans); font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: .06em; text-transform: uppercase; }
+.acs-footer ul { margin: 0; padding: 0; list-style: none; }
+.acs-footer li { margin: 0; padding: 0; }
+.acs-footer nav a, .footer-contact > a { display: flex; align-items: center; min-height: 40px; padding: 6px 0; font-size: 13px; line-height: 1.4; text-decoration: none; }
+.acs-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.acs-footer a:focus-visible { outline-color: #c2b6ff; outline-offset: 4px; }
+.footer-sections ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 18px; }
+.acs-footer .footer-browse { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; font-size: 13px; font-weight: 600; color: #ddd5ff; }
+.footer-brand .footer-briefing { font-size: 12px; color: #aaa6c2; margin-top: 12px; }
+.footer-briefing span { display: inline-block; font-size: 10px; margin-left: 5px; padding: 2px 6px; border: 1px solid #4d456f; border-radius: 3px; color: #d3cdea; }
+.footer-contact p { margin: 0 0 10px; font-size: 13px; line-height: 1.6; }
+.footer-contact > a { gap: 8px; color: #e5dfff; font-weight: 600; }
+.footer-bottom { border-top: 1px solid #36304e; margin-top: 32px; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap; }
+.footer-bottom p { margin: 0; font-size: 12px; }
+.footer-bottom nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer-bottom nav a { font-size: 12px; min-height: 32px; }
+.footer-disclaimer { margin: 12px 0 0; max-width: 95ch; font-size: 11px; line-height: 1.6; color: #aaa6c2; }
+@media (max-width: 1100px) { .footer-main { grid-template-columns: 1.1fr 1.5fr 1fr; } .footer-contact { grid-column: 1 / -1; display: flex; align-items: center; flex-wrap: wrap; gap: 6px 24px; border-top: 1px solid #36304e; padding-top: 18px; } .footer-contact h2, .footer-contact p { margin: 0; } }
+@media (max-width: 700px) {
+  footer.site.acs-footer .wrap { padding-block: 28px 20px; }
+  .footer-main { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 18px; }
+  .footer-brand, .footer-sections { grid-column: 1 / -1; }
+  .footer-brand > p { max-width: 46ch; margin-block: 12px 4px; }
+  .footer-brand .footer-briefing { margin-top: 4px; }
+  .footer-contact { grid-column: auto; display: block; border: 0; padding: 0; }
+  .footer-contact h2 { margin-bottom: 12px; }
+  .footer-contact p { margin-bottom: 8px; }
+  .acs-footer nav a, .footer-contact > a { min-height: 44px; }
+  .footer-sections ul { column-gap: 18px; }
+  .footer-bottom { margin-top: 24px; gap: 8px; }
+  .footer-bottom nav { gap: 16px; }
+  .footer-bottom nav a { font-size: 11px; }
+}
