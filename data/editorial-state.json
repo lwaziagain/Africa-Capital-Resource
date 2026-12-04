@@ -1298,7 +1298,8 @@
     "feed-8aca5d7b9ef9fa1ffedd4042": "source_ineligible",
     "feed-b24a99ae58a0a71869e6fcfd": "source_ineligible",
     "feed-6022ed3a3accad37b1dcd667": "rejected",
-    "feed-1f302dd34af5016b8afe425e": "source_unavailable_or_insufficient"
+    "feed-1f302dd34af5016b8afe425e": "source_unavailable_or_insufficient",
+    "feed-ebab32cd344df973c7726a93": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2580,7 +2581,8 @@
     "e8b279494c27ccb6f2c7911b6270fe529396996f8ba6245eb8f96f2c923065ae",
     "7b3125ec50254a46b8e42f29a0a748f4d29510871268716eeb3c53f14b774d45",
     "51ba9f0b2293725c8ebf39d5c40088b55a7242664bf8f06c12c8457dd8fd108a",
-    "6022ed3a3accad37b1dcd6678260498240cc0d517de7c3ac25cc0b5d7d829c3f"
+    "6022ed3a3accad37b1dcd6678260498240cc0d517de7c3ac25cc0b5d7d829c3f",
+    "ebab32cd344df973c7726a93060ddeaf3f742a74d3cf7e0b6615b5889eba7434"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -2840,6 +2842,32 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-ebab32cd344df973c7726a93": {
+      "started_at": "2026-12-04T17:53:16.287416+00:00",
+      "source_id": "nairametrics-com",
+      "category": "banking",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-ebab32cd344df973c7726a93",
+        "version": "interest-popularity-v2",
+        "score": 43.97,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Quantified financial development": 5,
+          "Freshness": 10.97,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-04T09:00:45.584523+00:00",
@@ -2848,18 +2876,6 @@
   "month_accounted_usd": "0.133086",
   "daily_attempts": 8,
   "selection_preview": [
-    {
-      "id": "feed-1f302dd34af5016b8afe425e",
-      "version": "interest-popularity-v2",
-      "score": 47.11,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Quantified financial development": 5,
-        "Freshness": 10.11,
-        "Topic already attempted today": -4
-      }
-    },
     {
       "id": "feed-ebab32cd344df973c7726a93",
       "version": "interest-popularity-v2",
@@ -2908,6 +2924,19 @@
         "Freshness": 10.51,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-7cf7d097f12e321920269fda",
+      "version": "interest-popularity-v2",
+      "score": 36.77,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Essential services or productive capacity": 18,
+        "Freshness": 10.77,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4,
+        "Country already attempted today": -2
       }
     }
   ]
