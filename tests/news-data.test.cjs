@@ -128,7 +128,7 @@ test("ACS reports sort by publication time and display their body and source cre
   const page = await renderContext([report, {...story(), publishedAt:'2026-12-03T19:00:00Z'}]);
   assert.equal(vm.runInContext('sorted(ARTICLES)[0].id', page.context), 'ai-report');
   vm.runInContext('location.hash="#a-ai-report";route()', page.context);
-  assert.match(page.html(), /ACS report/);
+  assert.match(page.html(), /ACS-written article/);
   assert.match(page.html(), /AI-assisted editorial system/);
   assert.match(page.html(), /A verified opening paragraph/);
   assert.match(page.html(), /Original sources and further reading/);

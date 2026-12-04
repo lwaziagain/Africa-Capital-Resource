@@ -218,7 +218,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(queue[0]["id"], "impact")
         saved = []
         auto.reserve(s, queue[0], CONFIG, NOW, lambda: saved.append(copy.deepcopy(s)))
-        self.assertEqual(saved[0]["attempts"]["impact"]["selection"]["version"], "interest-v1")
+        self.assertEqual(saved[0]["attempts"]["impact"]["selection"]["version"], "interest-popularity-v2")
         self.assertGreater(saved[0]["attempts"]["impact"]["selection"]["score"], 0)
 
 
