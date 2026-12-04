@@ -6,7 +6,7 @@ import json
 import os
 import re
 import subprocess
-from collections import Counter
+from editorial_ranking import rank_candidates
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from pathlib import Path
@@ -146,8 +146,12 @@ def reserve(state, row, config, now, checkpoint):
     if monthly_total(state, now) + RESERVE > money(config["monthly_limit_usd"]):
         return None
     attempt = {"started_at": now.isoformat(), "source_id": row.get("sourceId", ""),
+               "category": row.get("category", ""), "country": row.get("country", ""),
                "status": "reserved", "accounted_usd": str(RESERVE), "actual_usd": "0",
                "model": MODEL, "stages": {}, "ambiguous_charge": False}
+    selection = next((s for s in state.get("selection_preview", []) if s["id"] == row["id"]), None)
+    if selection:
+        attempt["selection"] = selection
     state["attempts"][row["id"]] = attempt
     state["seen"][row["id"]] = "attempted"
     state["seen_urls"].append(url_key(row))
@@ -267,8 +271,6 @@ def near_duplicate(row, rows, now):
 
 def candidates(rows, state, source_config, config, now):
     allowed = {s["id"]: s for s in source_config["sources"] if s.get("enabled") and s["id"] not in config["excluded_source_ids"]}
-    used = Counter(a.get("source_id") for a in state["attempts"].values()
-                   if timestamp(a["started_at"]).astimezone(SAST).date() == now.astimezone(SAST).date())
     eligible = []
     seen_urls = set(state["seen_urls"])
     for row in rows:
@@ -293,9 +295,8 @@ def candidates(rows, state, source_config, config, now):
             state["seen"][row["id"]] = reason
             continue
         eligible.append(row)
-    # Rotate through publishers; the daily ceiling is on attempts, including
-    # rejected paid drafts, so a problematic source cannot trigger unlimited work.
-    eligible.sort(key=lambda r: (used[r["sourceId"]], -(timestamp(r.get("publishedAt") or r["collectedAt"]).timestamp())))
+    eligible, scores = rank_candidates(eligible, rows, state["attempts"], now)
+    state["selection_preview"] = [{"id": r["id"], **scores[r["id"]]} for r in eligible[:5]]
     return eligible, allowed
 
 
