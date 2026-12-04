@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-04T00:29:52.683034+00:00",
+  "sources": [
+    {
+      "id": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "status": "ok",
+      "entries": 3
+    },
+    {
+      "id": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "status": "ok",
+      "entries": 6
+    }
+  ],
+  "articles": {
+    "https://techmoran.com/2013/10/10/it-guru-attempts-to-crack-secret-safaricom-scratch-card-code/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://techmoran.com/2026/12/03/nairobi-securities-exchange-partners-with-circle-to-explore-stablecoin-powered-capital-markets/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://techmoran.com/2026/12/03/loftyinc-closes-fund-above-60-million-to-back-africas-next-growth-companies/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/02/samcrete-to-turn-egypts-former-trade-ministry-headquarters-into-iconia-nile/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/02/ramadan-2027-female-stars-face-fierce-competition-amid-comebacks-notable-absences/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/02/fra-approves-first-charitable-investment-fund-to-support-distressed-microfinance-borrowers/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/01/savills-to-run-and-lease-imkan-misrs-alburouj-business-park/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/01/global-shifts-fuel-uncertainty-disrupt-value-chains-and-raise-financing-costs-planning-minister/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/01/egypt-considers-ai-powered-platform-to-protect-children-online/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-04T00:29:52.683034+00:00"
+    }
+  }
+}
