@@ -1278,7 +1278,15 @@
     "feed-fa1332a925c23b6c4d40dcb3": "rejected",
     "feed-8294e189b70a7dc734068f57": "rejected",
     "feed-d0d2b327c10433f80eecc85b": "rejected",
-    "feed-e8b279494c27ccb6f2c7911b": "rejected"
+    "feed-e8b279494c27ccb6f2c7911b": "rejected",
+    "feed-fed240519fe72beee9b82fec": "outside_freshness_window",
+    "feed-0ea5b3a6f7d6bb338d9c8a74": "source_ineligible",
+    "feed-c017b730d900ee907b75c9d0": "source_ineligible",
+    "feed-5b77d5d1276fd84322b3d533": "source_ineligible",
+    "feed-20d57c5337eaff7cff3652e3": "source_ineligible",
+    "feed-973f274cd5528a5eedfd2ff3": "source_ineligible",
+    "feed-bcddc69e69fa1ffdf29a106f": "source_ineligible",
+    "feed-ddbfcfb3e1fe9f700fa04949": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2729,59 +2737,56 @@
   "daily_attempts": 6,
   "selection_preview": [
     {
-      "id": "feed-e8b279494c27ccb6f2c7911b",
+      "id": "feed-ddbfcfb3e1fe9f700fa04949",
       "version": "interest-popularity-v2",
-      "score": 34.76,
+      "score": 47.59,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 11.76,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -2
+        "Explicit African relevance": 18,
+        "Freshness": 11.59
       }
     },
     {
-      "id": "feed-d762bb8c8b7cdff1702df2a7",
+      "id": "feed-7b3125ec50254a46b8e42f29",
       "version": "interest-popularity-v2",
-      "score": 25.76,
+      "score": 31.99,
       "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 11.76,
-        "Tentative development or forecast": -8,
-        "Publisher already attempted today": -8
+        "Jobs, losses or service disruption": 20,
+        "Freshness": 11.99
       }
     },
     {
       "id": "feed-51ba9f0b2293725c8ebf39d5",
       "version": "interest-popularity-v2",
-      "score": 25.38,
+      "score": 23.27,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 11.38,
+        "Freshness": 9.27,
         "Publisher already attempted today": -4
       }
     },
     {
-      "id": "feed-18628c1cd11c5731f67554f2",
+      "id": "feed-cab8a0a34cf074f05203205d",
       "version": "interest-popularity-v2",
-      "score": 21.76,
+      "score": 21.89,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Freshness": 11.89,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-9e0cdb349b935e59aad4ac11",
+      "version": "interest-popularity-v2",
+      "score": 20.77,
       "signals": {
         "Jobs, losses or service disruption": 20,
-        "Freshness": 11.76,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-dd5f322d12f0a9e72746e632",
-      "version": "interest-popularity-v2",
-      "score": -7.62,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.38,
-        "Publisher already attempted today": -4
+        "Quantified financial development": 5,
+        "Freshness": 11.77,
+        "Tentative development or forecast": -8,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4
       }
     }
   ]
