@@ -1771,18 +1771,20 @@ function filterValues(cat=""){
   const p=new URLSearchParams((location.hash.split('?')[1]||''));
   return {query:p.get('query')||'',country:p.get('country')||'',topic:cat||p.get('topic')||'',publisher:p.get('publisher')||'',date:p.get('date')||''};
 }
+let filtersExpanded=false;
 function filterControls(f,cat=""){
   const countries=[...new Set([...ARTICLES.map(a=>a.country),f.country].filter(Boolean))].sort();
   const publishers=[...new Set([...ARTICLES.flatMap(a=>(a.sources||[]).map(s=>s.name)),f.publisher].filter(Boolean))].sort();
   const select=(key,label,options,disabled=false)=>`<label>${label}<select name="${key}" ${disabled?'disabled':''}><option value="">All ${label.toLowerCase()}</option>${options.map(([value,label])=>`<option value="${esc(value)}"${f[key]===value?' selected':''}>${esc(label)}</option>`).join('')}</select></label>`;
-  return `<form class="reader-filters" id="reader-filters" role="search" aria-label="Filter news"><div class="filter-grid"><label class="query">Search stories<input name="query" type="search" value="${esc(f.query)}" placeholder="Company, headline or keyword"></label>${select('country','Countries',countries.map(c=>[c,c==='Pan-African'?'Across Africa / unspecified':c]))}${select('topic','Topics',CATS.map(c=>[c.id,NAV[c.id]||c.name]),Boolean(cat))}${select('publisher','Publishers',publishers.map(p=>[p,p]))}${select('date','Dates',[['today','Today'],['week','This week'],['month','This month']])}</div><div class="filter-buttons"><button class="btn" type="submit">Apply filters</button><button class="filter-reset" type="button" data-clear-filters>Clear filters</button></div></form>`;
+  const active=[f.country,cat?'':NAV[f.topic]||f.topic,f.publisher,{today:'Today',week:'This week',month:'This month'}[f.date]].filter(Boolean);
+  return `<form class="reader-filters" id="reader-filters" role="search" aria-label="Filter news"><div class="search-row"><label class="query"><span class="filter-label">Search stories</span><input name="query" type="search" value="${esc(f.query)}" placeholder="Search stories…"></label><button class="btn" type="submit">Search</button><button class="filter-toggle" type="button" data-toggle-filters aria-expanded="${filtersExpanded}" aria-controls="filter-panel">Filters${active.length?` (${active.length})`:''}<span aria-hidden="true">⌄</span></button></div>${active.length?`<p class="active-filters">${active.map(esc).join(' · ')}</p>`:''}<div class="filter-panel" id="filter-panel"${filtersExpanded?'':' hidden'}><div class="filter-grid">${select('country','Countries',countries.map(c=>[c,c==='Pan-African'?'Across Africa / unspecified':c]))}${cat?'':select('topic','Topics',CATS.map(c=>[c.id,NAV[c.id]||c.name]))}${select('publisher','Publishers',publishers.map(p=>[p,p]))}${select('date','Dates',[['today','Today'],['week','This week'],['month','This month']])}</div><div class="filter-buttons"><button class="btn" type="submit">Apply filters</button><button class="filter-reset" type="button" data-clear-filters>Clear filters</button></div></div></form>`;
 }
 viewList=function(title,desc,list,extra="",cat=""){
   IMGS=new Set();const f=filterValues(cat), matched=coverageList(sorted(ACSReader.filter(list,f)));
-  const html=`<div class="grid"><div style="min-width:0"><div class="page-h"><h1>${esc(title)}</h1>${desc?`<p>${esc(desc)}</p>`:''}</div>${filterControls(f,cat)}<p class="filter-count" role="status">${matched.length} ${matched.length===1?'story':'stories'}${matched.length!==list.length?' matching your selection':''}. Related reports are grouped.</p>${extra}${matched.length?paged(matched):!LOADED?loadingOrEmpty():emptyState('No stories match these filters. Try another selection or clear the filters.')}</div>${rail()}</div>`;
+  const html=`<div class="grid"><div style="min-width:0"><div class="page-h reader-heading"><h1>${esc(title)}</h1>${desc?`<p>${esc(desc)}</p>`:''}</div>${filterControls(f,cat)}<p class="filter-count" role="status">${matched.length} ${matched.length===1?'story':'stories'}${matched.length!==list.length?' matching your selection':''}. Related reports are grouped.</p>${extra}${matched.length?paged(matched):!LOADED?loadingOrEmpty():emptyState('No stories match these filters. Try another selection or clear the filters.')}</div>${rail()}</div>`;
   IMGS=null;return html;
 };
-viewSearch=function(){return viewList('Find news','Browse by country, topic, publisher and date.',ARTICLES)};
+viewSearch=function(){return viewList('Find news','',ARTICLES)};
 function viewSaved(){
   const list=SAVED.list().map(a=>ARTICLES.find(x=>x.id===a.id)||{...a,category:ACSReader.category(a)});
   if(!list.length)return `<div class="page-h"><h1>Saved stories</h1><p>Keep stories to read later. Saved only in this browser on this device.</p></div><div class="empty"><p>No saved stories yet. Choose “Save story” beside a headline.</p><a class="btn" href="#cat-latest">Browse latest news</a></div>`;
@@ -1809,6 +1811,11 @@ function updateSectionNav(){
   if(!nav||!button)return;button.disabled=nav.scrollWidth<=nav.clientWidth+2;
 }
 document.addEventListener('click',e=>{
+  const toggle=e.target.closest('[data-toggle-filters]');
+  if(toggle){
+    filtersExpanded=!filtersExpanded;toggle.setAttribute('aria-expanded',String(filtersExpanded));
+    document.getElementById('filter-panel').hidden=!filtersExpanded;return;
+  }
   const save=e.target.closest('[data-save-story]');
   if(save){
     const a=ARTICLES.find(a=>a.id===save.dataset.saveStory)||SAVED.list().find(a=>a.id===save.dataset.saveStory);if(!a)return;
@@ -1816,7 +1823,7 @@ document.addEventListener('click',e=>{
     if(location.hash.split('?')[0]==='#saved')route();readerFeedback(result.message);return;
   }
   if(e.target.closest('[data-clear-filters]')){
-    pageNo=1;searchQ='';const hash=location.hash.split('?')[0];if(hash===location.hash){document.getElementById('reader-filters').reset();route()}else location.hash=hash;
+    pageNo=1;searchQ='';filtersExpanded=false;const hash=location.hash.split('?')[0];if(hash===location.hash){document.getElementById('reader-filters').reset();route()}else location.hash=hash;
   }
   if(e.target.closest('.nav-next')){
     const nav=document.getElementById('secnav');
@@ -1826,7 +1833,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('submit',e=>{
   if(e.target.id!=='reader-filters')return;e.preventDefault();
   const p=new URLSearchParams();for(const [key,value] of new FormData(e.target))if(String(value).trim())p.set(key,String(value).trim());
-  pageNo=1;const dest=location.hash.split('?')[0]+(p.size?'?'+p.toString():'');
+  pageNo=1;filtersExpanded=false;const dest=location.hash.split('?')[0]+(p.size?'?'+p.toString():'');
   if(dest===location.hash)route();else location.hash=dest;
 });
 window.addEventListener('storage',e=>{if(e.key==='acs.saved-stories.v1'||e.key===null){SAVED.read();updateSavedButtons();if(location.hash.startsWith('#saved'))route()}});

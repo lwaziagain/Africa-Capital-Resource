@@ -295,8 +295,24 @@ refuses another generation in an output folder with an existing attempt record.
 `Write future ACS articles` runs after a successful `Collect news` run, with the
 same concurrency lock. It considers future arrivals only, up to **10 paid story
 attempts per South African calendar day**, at most two per run. Rejected drafts
-count toward this ceiling; therefore publication volume can be lower. Publishers
-rotate where evidence is available. The existing article archive is not rewritten.
+count toward this ceiling; therefore publication volume can be lower. The existing
+article archive is not rewritten.
+
+Eligible stories are ranked by `scripts/editorial_ranking.py` before paid calls.
+It estimates reader interest from headline signals: household/economic impact,
+rules, investment, essential services, jobs, company performance, explicit African
+relevance, concrete developments, freshness and similar coverage by distinct
+publisher domains. Speculation, promotional formats and clickbait lose points.
+Publisher, topic and country repetition receive small, capped penalties so variety
+cannot outweigh a clearly more significant development. Monetary amounts get a
+small fixed bonus, never a cross-currency size comparison. The highest remaining
+score is recalculated after each attempt. Existing eligibility, evidence and budget
+checks still apply; ranking cannot grant permission or establish accuracy.
+
+This is an explainable editorial-interest estimate, not measured popularity,
+personalisation or independent corroboration. It uses no extra AI calls or visitor
+tracking. `selection_preview` stores the top five candidate IDs and score signals;
+each attempted story retains its selection breakdown in the spending ledger.
 
 The approved monthly target is **R500**. Because Claude bills in dollars, the
 workflow uses a conservative **USD20 monthly usage ceiling**, leaving room for
@@ -341,7 +357,8 @@ stories expire after 48 hours instead of being backfilled next month.
 
 Successful reports replace their source card at the same article ID/link and remain
 in the archive. Source text and private API data are not committed. The public
-ledger contains IDs, timestamps, cost estimates and outcome codes only. The Actions
+ledger contains IDs, selection signals, topic/country, timestamps, cost estimates
+and outcome codes. The Actions
 summary shows published count and budget use; individual rejections are recorded
 in the ledger. To pause, set `enabled` to false in `config/auto-editorial.json` or
 disable **Write future ACS articles** in Actions. Feed collection continues.
