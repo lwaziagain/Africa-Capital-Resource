@@ -1297,7 +1297,8 @@
     "feed-ddc0e392c26bba140c557273": "source_ineligible",
     "feed-8aca5d7b9ef9fa1ffedd4042": "source_ineligible",
     "feed-b24a99ae58a0a71869e6fcfd": "source_ineligible",
-    "feed-6022ed3a3accad37b1dcd667": "rejected"
+    "feed-6022ed3a3accad37b1dcd667": "rejected",
+    "feed-1f302dd34af5016b8afe425e": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2848,27 +2849,15 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-6022ed3a3accad37b1dcd667",
-      "version": "interest-popularity-v2",
-      "score": 49.15,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Essential services or productive capacity": 18,
-        "Quantified financial development": 5,
-        "Freshness": 10.15,
-        "Topic already attempted today": -2
-      }
-    },
-    {
       "id": "feed-1f302dd34af5016b8afe425e",
       "version": "interest-popularity-v2",
-      "score": 49.11,
+      "score": 47.11,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
         "Quantified financial development": 5,
         "Freshness": 10.11,
-        "Topic already attempted today": -2
+        "Topic already attempted today": -4
       }
     },
     {
@@ -2888,12 +2877,12 @@
     {
       "id": "feed-eab80409c3748db65722caac",
       "version": "interest-popularity-v2",
-      "score": 41.87,
+      "score": 39.87,
       "signals": {
         "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
         "Freshness": 9.87,
-        "Topic already attempted today": -2,
+        "Topic already attempted today": -4,
         "Country already attempted today": -2
       }
     },
@@ -2905,6 +2894,18 @@
         "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
         "Freshness": 10.98,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-bb5570ca50a2a00288349de1",
+      "version": "interest-popularity-v2",
+      "score": 38.51,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 10.51,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -4
       }
