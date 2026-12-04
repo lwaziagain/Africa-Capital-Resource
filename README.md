@@ -309,10 +309,23 @@ small fixed bonus, never a cross-currency size comparison. The highest remaining
 score is recalculated after each attempt. Existing eligibility, evidence and budget
 checks still apply; ranking cannot grant permission or establish accuracy.
 
-This is an explainable editorial-interest estimate, not measured popularity,
-personalisation or independent corroboration. It uses no extra AI calls or visitor
-tracking. `selection_preview` stores the top five candidate IDs and score signals;
-each attempted story retains its selection breakdown in the spending ledger.
+The collector also checks TechMoran's **Most Popular** and Daily News Egypt's
+**Most Popular in This Month** lists. Exact article matches receive an 18-point
+bonus when observed within 12 hours. `scripts/collect_popularity.py` stores public
+list membership and provenance in `data/popularity.json`; it checks robots rules
+and fails closed when a list is missing or changes. A failed refresh removes that
+publisher's signals. Monthly list membership never bypasses the 48-hour story
+eligibility window. Other publishers continue to use the editorial-interest score.
+
+Publisher list membership is a limited popularity signal: their methodologies may
+differ, and ACS does not infer page views, shares or a web-wide popularity rank.
+Selection uses no extra AI calls or visitor tracking. `selection_preview` stores
+the top five candidate IDs and score signals; each attempted story retains its
+selection breakdown and any popularity provenance in the spending ledger.
+
+Story cards and article headers distinguish **Source link ↗** from
+**ACS-written article**. The responsive footer groups topic navigation, publication
+information and contact links; the unconfigured newsletter is labelled Coming soon.
 
 The approved monthly target is **R500**. Because Claude bills in dollars, the
 workflow uses a conservative **USD20 monthly usage ceiling**, leaving room for

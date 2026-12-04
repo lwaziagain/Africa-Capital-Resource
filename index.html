@@ -883,7 +883,7 @@ footer.site .nl label{gap:8px}
 .adu.prop .ad-note{color:var(--muted)}
 </style>
 
-<link rel="stylesheet" href="assets/reader.css?v=20261126-seo">
+<link rel="stylesheet" href="assets/reader.css?v=20261204-footer">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
@@ -897,19 +897,21 @@ footer.site .nl label{gap:8px}
   <main id="main" tabindex="-1"><section class="site-intro"><h1>African business and markets news</h1><p>Follow African business, markets, banking, technology and startup funding news. Explore stories from across the continent, with links to original publishers.</p></section><p>Loading the latest stories…</p><noscript><p>Enable JavaScript to browse the live news feed and filters. You can still read <a href="/about.html">about ACS</a> and our <a href="/editorial-standards.html">editorial standards</a>.</p></noscript></main>
   <div class="ad wide" data-slot="footer"></div>
 </div>
-<footer class="site"><div class="wrap">
-  <div class="fhead"><strong>African Capital Source</strong></div><p class="site-bio">Follow African business, markets, banking, technology and startup funding news. Explore stories from across the continent, with links to original publishers.</p>
-  <div class="fcols">
-    <div><h3>Sections</h3><ul id="fsec"></ul></div>
-    <div><h3>Standards</h3><ul>
-      <li><a href="/editorial-standards.html">Editorial standards</a></li><li><a href="#p-sponsored">Sponsored content policy</a></li><li><a href="#p-disclaimer">Financial disclaimer</a></li></ul></div>
-    <div><h3>Company</h3><ul>
-      <li><a href="/about.html">About</a></li><li><a href="#p-contact">Contact</a></li><li><a href="#p-advertise">Advertise</a></li><li><a href="#p-privacy">Privacy</a></li><li><a href="#p-terms">Terms</a></li></ul></div>
+<footer class="site acs-footer"><div class="wrap">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a class="footer-wordmark" href="#home">African<br>Capital Source<span aria-hidden="true">.</span></a>
+      <p>Business, markets and technology from across Africa. Source stories and ACS-written reports, in one place.</p>
+      <a class="footer-browse" href="#cat-latest">Explore the latest news <span aria-hidden="true">↗</span></a>
+      <p class="footer-briefing">The ACS briefing <span>Coming soon</span></p>
+    </div>
+    <nav class="footer-sections" aria-labelledby="footer-sections-title"><h2 id="footer-sections-title">Explore</h2><ul id="fsec"></ul></nav>
+    <nav class="footer-publication" aria-labelledby="footer-publication-title"><h2 id="footer-publication-title">Publication</h2><ul>
+      <li><a href="/about.html">About ACS</a></li><li><a href="/editorial-standards.html">Editorial standards</a></li><li><a href="#p-sponsored">Sponsored content</a></li><li><a href="/source-status.html">Source status</a></li><li><a href="#saved">Saved stories</a></li></ul></nav>
+    <div class="footer-contact"><h2>Get in touch</h2><p>Have a story, a correction or a business enquiry?</p><a href="#p-contact">Contact the team <span aria-hidden="true">↗</span></a><a href="#p-advertise">Advertise with ACS <span aria-hidden="true">↗</span></a></div>
   </div>
-  <div class="nlband">
-    <form class="nl" id="nl-form"><label for="nl-email">The ACS weekday briefing<input type="email" id="nl-email" required placeholder="you@company.com"></label><button class="btn" type="submit">Subscribe</button><span id="nl-msg" role="status"></span></form>
-    <p style="margin:0;font-size:12.5px">ACS publishes general financial information, not personal financial advice, and is not an authorised financial services provider.</p>
-  </div>
+  <div class="footer-bottom"><p>© <span id="footer-year">2026</span> African Capital Source</p><nav aria-label="Legal"><a href="#p-privacy">Privacy</a><a href="#p-terms">Terms</a><a href="#p-disclaimer">Financial disclaimer</a></nav></div>
+  <p class="footer-disclaimer">ACS publishes general financial information, not personal financial advice, and is not an authorised financial services provider.</p>
 </div></footer>
 
 <script src="assets/site-config.js"></script>
@@ -958,6 +960,7 @@ const sorted=list=>[...list].sort((a,b)=>pubKey(b).localeCompare(pubKey(a))||(b.
 $("#today").textContent=new Date().toLocaleDateString("en-ZA",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Africa/Johannesburg"});
 $("#secnav").innerHTML=`<li><a href="#cat-latest" data-cat="latest">Latest</a></li>`+NAVCATS.map(c=>`<li><a href="#cat-${c.id}" data-cat="${c.id}">${esc(NAV[c.id])}</a></li>`).join("");
 $("#fsec").innerHTML=NAVCATS.map(c=>`<li><a href="#cat-${c.id}">${esc(c.name)}</a></li>`).join("");
+$("#footer-year").textContent=new Date().getFullYear();
 
 function kick(a){
   let t=`<a class="kick" href="#cat-${esc(catOf(a.category))}">${esc(NAV[a.category]||catName(a.category))}</a>`;
@@ -970,7 +973,8 @@ function kick(a){
 const ctry=a=>a.country==="Pan-African"||!a.country?"Africa":a.country;
 const DEMO={"South Africa":"South African",Nigeria:"Nigerian",Kenya:"Kenyan",Egypt:"Egyptian",Ghana:"Ghanaian",Morocco:"Moroccan",Zambia:"Zambian",Uganda:"Ugandan",Tanzania:"Tanzanian",Rwanda:"Rwandan",Ethiopia:"Ethiopian",Mozambique:"Mozambican",Namibia:"Namibian",Zimbabwe:"Zimbabwean",Senegal:"Senegalese",Tunisia:"Tunisian",Algeria:"Algerian",Angola:"Angolan",Cameroon:"Cameroonian",Gabon:"Gabonese",Mauritius:"Mauritian","Côte d'Ivoire":"Ivorian",Malawi:"Malawian",Togo:"Togolese",Mali:"Malian",Chad:"Chadian","Cape Verde":"Cape Verdean",Niger:"Nigerien",Libya:"Libyan",Sudan:"Sudanese",Botswana:"Botswana",Benin:"Beninese",Liberia:"Liberian","Sierra Leone":"Sierra Leonean"};
 const HL=a=>{const c=ctry(a),h=a.headline||"";if(a.kind==="syndicated")return h;if(c==="Africa")return h;const n=[c,DEMO[c]].filter(Boolean).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));if(new RegExp("\\b("+n.join("|")+")","i").test(h))return h;return `${c}: ${h}`};
-const hd=(a,tag="h3")=>`<${tag} class="hd"><a href="#a-${esc(a.id)}">${esc(HL(a))}</a></${tag}>`;
+function storyKind(a){return a.kind==="syndicated"?`<span class="story-kind source-link" title="Follow the publisher link for the full original article.">Source link <span aria-hidden="true">↗</span></span>`:`<span class="story-kind acs-written" title="A full ACS-written report, based on the credited sources. Read it here.">ACS-written article</span>`}
+const hd=(a,tag="h3")=>`${storyKind(a)}<${tag} class="hd"><a href="#a-${esc(a.id)}">${esc(HL(a))}</a></${tag}>`;
 /* illustrative photos (Pexels licence), chosen by section, then country */
 const IMG_CAT={crypto:"crypto",startups:"startup",banking:"payments","personal-finance":"payments",learn:"cardphone",protection:"cardphone",markets:"exchange",etfs:"charts",tech:"charts",infrastructure:"solar"};
 const IMG_CTRY={"South Africa":"johannesburg",Nigeria:"lagos",Kenya:"nairobi",Egypt:"cairo",Ghana:"accra",Morocco:"casablanca"};
@@ -1007,8 +1011,8 @@ function rail(exclude,sec){
   const top=sorted(ARTICLES).filter(a=>a.id!==exclude).slice(0,6);
   const more=sec?sorted(ARTICLES.filter(a=>a.id!==exclude&&inCat(a,sec))).slice(0,5):[];
   const countries=[...new Set(ARTICLES.map(a=>a.country))].sort();
-  return `<aside class="rail">${more.length?`<section class="mod secmore"><div class="colh">More in ${esc(NAV[catOf(sec)]||catName(sec))}</div>${more.map(a=>`<div class="item">${pic(a)}<a class="t" href="#a-${esc(a.id)}">${esc(HL(a))}</a></div>`).join("")}</section>`:""}${mktMod()}${ratesTable(false)}
-  <section class="mod"><div class="colh">Most recent</div>${top.length?`<ol>${top.map(a=>`<li><a href="#a-${esc(a.id)}">${esc(HL(a))}</a></li>`).join("")}</ol>`:'<p class="src-meta">No reports yet.</p>'}</section>
+  return `<aside class="rail">${more.length?`<section class="mod secmore"><div class="colh">More in ${esc(NAV[catOf(sec)]||catName(sec))}</div>${more.map(a=>`<div class="item">${pic(a)}${storyKind(a)}<a class="t" href="#a-${esc(a.id)}">${esc(HL(a))}</a></div>`).join("")}</section>`:""}${mktMod()}${ratesTable(false)}
+  <section class="mod"><div class="colh">Most recent</div>${top.length?`<ol>${top.map(a=>`<li>${storyKind(a)}<a href="#a-${esc(a.id)}">${esc(HL(a))}</a></li>`).join("")}</ol>`:'<p class="src-meta">No reports yet.</p>'}</section>
   <div class="ad rect" data-slot="sidebar"${CURCAT?` data-cat="${CURCAT}"`:""}></div>
   <section class="mod"><div class="colh">Countries</div><div class="links">${countries.map(c=>`<a href="#country-${slug(c)}">${esc(c)}</a>`).join("")}</div></section>
   ${archiveMod()}</aside>`;
@@ -1059,7 +1063,7 @@ function viewHome(){
   <div class="grid"><div style="min-width:0">${["companies","markets","economy","banking"].map(id=>block(id,used)).join("")}
    <div class="mid-band">
     <section class="mod opn"><h2 class="colh"><a href="#cat-opinion">Opinion and Analysis</a><a class="more" href="#cat-opinion" style="font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--link)">More ›</a></h2><ul>${opn.map(a=>`<li><span class="av" aria-hidden="true">ACS</span><div style="min-width:0">${hd(a,"h4")}<div class="src-meta">${fmtS(a.acsDate)}</div></div></li>`).join("")}</ul></section>
-    <section class="mod"><h2 class="colh"><a href="#cat-learn">Investor Education</a></h2><ol>${edu.map(a=>`<li><a href="#a-${esc(a.id)}">${esc(HL(a))}</a></li>`).join("")}</ol></section>
+    <section class="mod"><h2 class="colh"><a href="#cat-learn">Investor Education</a></h2><ol>${edu.map(a=>`<li>${storyKind(a)}<a href="#a-${esc(a.id)}">${esc(HL(a))}</a></li>`).join("")}</ol></section>
    </div>
    <div class="ad wide" data-slot="mid"></div>
    ${["startups","tech"].map(id=>block(id,used)).join("")}
@@ -1103,7 +1107,7 @@ function viewArticle(id){
   const sec=(h,t)=>t?`<h2>${h}</h2><p>${esc(t)}</p>`:"";
   const cos=(a.companies||[]).map(c=>`<a href="#co-${slug(c)}">${esc(c)}</a>`).join("");
   return `<div class="grid"><article class="art">
-   ${kick(a)}<h1>${esc(HL(a))}</h1><p class="dek">${esc(a.standfirst)}</p>
+   ${kick(a)}${storyKind(a)}<h1>${esc(HL(a))}</h1><p class="dek">${esc(a.standfirst)}</p>
    <div class="author"><div class="meta"><strong>African Capital Source AI-assisted editorial system</strong><span>${esc(ctry(a))}</span><span>Event ${fmt(a.eventDate)}</span><span>Published by ACS ${fmt(a.acsDate)}</span>${a.updated?`<span>Updated ${fmt(a.updated)}</span>`:""}</div><div class="rt">${readMins(a)} minute read</div></div>
    ${shareRow(a)}
    ${storyHero(a)}
@@ -1459,17 +1463,17 @@ function viewHome(){
   const side=[...pool].filter(a=>!used.has(a.id)&&catOf(a.category)!==catOf(lead.category)).sort((a,b)=>newsScore(b)-newsScore(a)).filter((a,i,arr)=>arr.findIndex(x=>catOf(x.category)===catOf(a.category))===i).slice(0,2);
   side.forEach(a=>(COVERAGE.byId.get(a.id)||[a]).forEach(x=>used.add(x.id)));
   const rel=ACSReader.balanced(fresh.filter(a=>a.id!==lead.id&&!side.includes(a)&&(catOf(a.category)===catOf(lead.category)||a.country===lead.country)),3,[lead,...side]);rel.forEach(a=>used.add(a.id));
-  const leadH=`${pic(lead,"pic",false)}${kick(lead)}${hd(lead,"h2")}<p class="dek">${esc(lead.standfirst)}</p>${whenL(lead)}${rel.length?`<ul class="rel">${rel.map(a=>`<li><a href="#a-${esc(a.id)}">${esc(HL(a))}</a></li>`).join("")}</ul>`:""}`;
+  const leadH=`${pic(lead,"pic",false)}${kick(lead)}${hd(lead,"h2")}<p class="dek">${esc(lead.standfirst)}</p>${whenL(lead)}${rel.length?`<ul class="rel">${rel.map(a=>`<li>${storyKind(a)}<a href="#a-${esc(a.id)}">${esc(HL(a))}</a></li>`).join("")}</ul>`:""}`;
   const sideH=side.map(a=>`<article>${pic(a)}${kick(a)}${hd(a)}<p class="dek">${esc(a.standfirst)}</p>${whenL(a)}</article>`).join("");
   const days=[...new Set(fresh.map(newsDate))].sort().reverse().slice(0,4);
   const diary=days.map(d=>{const l=fresh.filter(a=>newsDate(a)===d);const show=ACSReader.balanced(l.filter(a=>!used.has(a.id)),4);show.forEach(a=>used.add(a.id));
-    return `<div class="day"><div class="dn"><span class="num">${+d.slice(8)}</span><span><b>${d===today?"Today":dayName(d)}</b>${dayMon(d)}</span></div><ol>${show.map((a,i)=>`<li class="${i===0?"f":""}">${i===0?pic(a):""}<div style="min-width:0"><span class="sec">${esc(NAV[catOf(a.category)]||"")}</span><a class="t" href="#a-${esc(a.id)}">${esc(HL(a))}</a></div></li>`).join("")}</ol><a class="cnt" href="#day-${d}">All news from ${dayLong(d)}</a></div>`}).join("");
+    return `<div class="day"><div class="dn"><span class="num">${+d.slice(8)}</span><span><b>${d===today?"Today":dayName(d)}</b>${dayMon(d)}</span></div><ol>${show.map((a,i)=>`<li class="${i===0?"f":""}">${i===0?pic(a):""}<div style="min-width:0"><span class="sec">${esc(NAV[catOf(a.category)]||"")}</span>${storyKind(a)}<a class="t" href="#a-${esc(a.id)}">${esc(HL(a))}</a></div></li>`).join("")}</ol><a class="cnt" href="#day-${d}">All news from ${dayLong(d)}</a></div>`}).join("");
   const co=take("companies",used,5); const [cf,...cr]=co;
   const coH=cf?`<section class="blk4"><div class="sh"><h2><a href="#cat-companies">Companies</a></h2><a class="more" href="#cat-companies">More company news</a></div>
      <div class="feat"><div class="main">${pic(cf)}${hd(cf)}<p class="dek">${esc(cf.standfirst)}</p>${whenL(cf)}</div><div class="list">${cr.map(a=>`<article>${pic(a)}<div style="min-width:0">${kick(a)}${hd(a,"h4")}${whenL(a)}</div></article>`).join("")}</div></div></section>`:"";
   const mkEc=`<div class="duo blk4">${duoSec("markets",used)}${duoSec("economy",used)}</div>`;
   const deals=coverageList(sorted(ARTICLES.filter(a=>RECENT(a)&&DEAL_RE.test(a.headline||"")&&!NOT_DEAL.test(a.headline||"")&&keyAmt(a)))).slice(0,6); deals.forEach(a=>(COVERAGE.byId.get(a.id)||[a]).forEach(x=>used.add(x.id)));
-  const dealsH=deals.length?`<section class="blk4 ledger"><div class="sh"><h2>Deals and funding</h2><a class="more" href="#cat-startups">More start-up news</a></div><table><tbody>${deals.map(a=>`<tr><td class="th">${pic(a)}</td><td class="amt num">${esc(keyAmt(a))}<small>${dealType(a.headline)}</small></td><td><span class="c">${esc(ctry(a))}</span><a class="t" href="#a-${esc(a.id)}">${esc(HL(a))}</a>${storyActions(a)}${coverageLinks(a)}</td><td class="w">${fmtS(newsDate(a))}</td></tr>`).join("")}</tbody></table></section>`:"";
+  const dealsH=deals.length?`<section class="blk4 ledger"><div class="sh"><h2>Deals and funding</h2><a class="more" href="#cat-startups">More start-up news</a></div><table><tbody>${deals.map(a=>`<tr><td class="th">${pic(a)}</td><td class="amt num">${esc(keyAmt(a))}<small>${dealType(a.headline)}</small></td><td><span class="c">${esc(ctry(a))}</span>${storyKind(a)}<a class="t" href="#a-${esc(a.id)}">${esc(HL(a))}</a>${storyActions(a)}${coverageLinks(a)}</td><td class="w">${fmtS(newsDate(a))}</td></tr>`).join("")}</tbody></table></section>`:"";
   const guides=sorted(ARTICLES.filter(a=>inCat(a,"learn")&&(a.type==="Explainer"||/how |what is|explained|guide|check/i.test(a.headline||"")))).slice(0,4);
   const guidesH=guides.length?`<section class="blk4 guides"><div class="sh minor"><h2><a href="#cat-learn">Investor education</a></h2><a class="more" href="#cat-learn">All investor guides</a></div><div class="g n${guides.length}">${guides.map(a=>`<article>${pic(a)}${hd(a,"h3")}</article>`).join("")}</div></section>`:"";
   const anl=sorted(ARTICLES.filter(a=>!used.has(a.id)&&(inCat(a,"opinion")||a.type==="Analysis"))).slice(0,3); anl.forEach(a=>used.add(a.id));
@@ -1678,8 +1682,6 @@ function mountMarketWidgets(){
   hosts.forEach(host=>{if(!host.dataset.mounted)marketObserver.observe(host)});
 }
 
-const editorialKick=kick;
-kick=function(a){return editorialKick(a)+(a.kind==="syndicated"?`<span class="flag">Source story</span>`:`<span class="flag">ACS report</span>`)};
 const editorialArticle=viewArticle;
 viewArticle=function(id){
   const a=ARTICLES.find(x=>x.id===id);
@@ -1688,7 +1690,7 @@ viewArticle=function(id){
   const published=a.publishedAt?new Date(a.publishedAt).toLocaleString("en-ZA",{timeZone:"Africa/Johannesburg",dateStyle:"medium",timeStyle:"short"})+" SAST":"Publication time not supplied";
   const collected=a.collectedAt?new Date(a.collectedAt).toLocaleString("en-ZA",{timeZone:"Africa/Johannesburg",dateStyle:"medium",timeStyle:"short"})+" SAST":"";
   return `<div class="grid"><article class="art">
-    ${kick(a)}<h1>${esc(a.headline)}</h1>
+    ${kick(a)}${storyKind(a)}<h1>${esc(a.headline)}</h1>
     <div class="author"><div class="meta"><strong>${esc(source.name)}</strong><span>${esc(published)}</span></div></div>
     ${shareRow(a)}${storyActions(a)}${coverageLinks(a)}
     ${storyHero(a)}
