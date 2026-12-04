@@ -269,7 +269,7 @@ def near_duplicate(row, rows, now):
     return False
 
 
-def candidates(rows, state, source_config, config, now):
+def candidates(rows, state, source_config, config, now, popularity=None):
     allowed = {s["id"]: s for s in source_config["sources"] if s.get("enabled") and s["id"] not in config["excluded_source_ids"]}
     eligible = []
     seen_urls = set(state["seen_urls"])
@@ -295,7 +295,7 @@ def candidates(rows, state, source_config, config, now):
             state["seen"][row["id"]] = reason
             continue
         eligible.append(row)
-    eligible, scores = rank_candidates(eligible, rows, state["attempts"], now)
+    eligible, scores = rank_candidates(eligible, rows, state["attempts"], now, popularity)
     state["selection_preview"] = [{"id": r["id"], **scores[r["id"]]} for r in eligible[:5]]
     return eligible, allowed
 
@@ -379,6 +379,7 @@ def main():
     client.verify()
     store = Store(args.output, state, rows)
     source_config = read_json(Path("config/sources.json"))
+    popularity = read_json(args.output / "popularity.json", {})
     paid = published = examined = 0
     while paid < config["per_run_limit"] and examined < 12:
         current = datetime.now(timezone.utc)
@@ -390,7 +391,7 @@ def main():
             break
         if daily_attempts(state, now) >= config["daily_attempt_limit"] or monthly_total(state, now) + RESERVE > money(config["monthly_limit_usd"]):
             break
-        queue, allowed = candidates(rows, state, source_config, config, now)
+        queue, allowed = candidates(rows, state, source_config, config, now, popularity)
         if not queue:
             break
         row = queue[0]

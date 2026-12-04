@@ -8,9 +8,11 @@ from collections import Counter
 from datetime import timedelta
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
+from collect import canonical_url
+from collect_popularity import LISTS
 
 SAST = ZoneInfo("Africa/Johannesburg")
-VERSION = "interest-v1"
+VERSION = "interest-popularity-v2"
 STOP = set("the a an and or for of to in on as at by with from after over across "
            "africa african south north east west new says said announces announced "
            "report reports company companies its this that into million billion".split())
@@ -76,7 +78,27 @@ def same_event(a, b):
     return len(shared) >= 5 and len(shared) / max(1, len(x | y)) >= .65
 
 
-def rank_candidates(candidates, rows, attempts, now):
+def popularity_signal(row, popularity, now):
+    if not isinstance(popularity, dict) or popularity.get("version") != 1:
+        return None
+    entries = popularity.get("articles", {})
+    if not isinstance(entries, dict):
+        return None
+    spec = LISTS.get(row.get("sourceId"))
+    if not spec:
+        return None
+    for source in row.get("sources", []):
+        signal = entries.get(canonical_url(source.get("url", "")))
+        if (not isinstance(signal, dict) or signal.get("sourceId") != row.get("sourceId")
+                or signal.get("listUrl") != spec["url"] or signal.get("label") != spec["label"]):
+            continue
+        observed = stamp({"publishedAt": signal.get("observedAt")})
+        if observed and timedelta(0) <= now - observed <= timedelta(hours=12):
+            return signal
+    return None
+
+
+def rank_candidates(candidates, rows, attempts, now, popularity=None):
     """Return rows and auditable score breakdowns in estimated-interest order."""
     today = now.astimezone(SAST).date()
     used = [a for a in attempts.values() if stamp({"publishedAt": a.get("started_at")})
@@ -112,6 +134,8 @@ def rank_candidates(candidates, rows, attempts, now):
         add("Freshness", round(max(0, 12 * (1 - age / 48)), 2))
         hosts = {publisher(r) for r in recent if same_event(row, r)} - {""}
         add("Coverage by multiple publishers", min(12, max(0, len(hosts) - 1) * 6))
+        popular = popularity_signal(row, popularity, now)
+        add("Listed as popular by the publisher", 18 if popular else 0)
         add("Tentative development or forecast", -8 if TENTATIVE.search(headline) else 0)
         add("Commentary, promotion or general-interest format", -30 if COMMENTARY.search(headline) else 0)
         add("Clickbait or investment-pick wording", -35 if HYPE.search(headline) else 0)
@@ -120,5 +144,7 @@ def rank_candidates(candidates, rows, attempts, now):
         if row.get("country") not in (None, "", "Pan-African", "Africa"):
             add("Country already attempted today", -min(4, countries[row["country"]] * 2))
         scores[row["id"]] = {"version": VERSION, "score": round(sum(signals.values()), 2), "signals": signals}
+        if popular:
+            scores[row["id"]]["popularity"] = popular
     ordered = sorted(candidates, key=lambda r: (-scores[r["id"]]["score"], -stamp(r).timestamp(), r["id"]))
     return ordered, scores
