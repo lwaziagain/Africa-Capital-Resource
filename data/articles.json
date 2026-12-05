@@ -1,5 +1,266 @@
 [
   {
+    "id": "feed-0b4e5c34de22bbd7ab9c6ebf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Miners killed as Pakistani forces end siege at Barrick project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Miners killed as Pakistani forces end siege at Barrick project",
+        "url": "https://miningmx.com/2026-12-05-miners-killed-as-pakistani-forces-end-siege-at-barrick-s-reko-diq",
+        "date": "",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-c6e46634bf8cc1066098b524",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SDP presidential candidate warns Nigerians against collecting rice, cash from politicians",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T21:05:02+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "SDP presidential candidate warns Nigerians against collecting rice, cash from politicians",
+        "url": "https://businessday.ng/uncategorized/article/sdp-presidential-candidate-warns-nigerians-against-collecting-rice-cash-from-politicians/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-09331903ff47b125fe6af2ce",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Court sacks Ashiru, Miqati extends olive branch, calls for united ADC front in Kaduna",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T20:50:43+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Court sacks Ashiru, Miqati extends olive branch, calls for united ADC front in Kaduna",
+        "url": "https://businessday.ng/politics/article/court-sacks-ashiru-miqati-extends-olive-branch-calls-for-united-adc-front-in-kaduna/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-59a2d6bf0834cc9792356139",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu promises speedy revival of Delta seaports if re-elected President",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T20:43:11+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Tinubu promises speedy revival of Delta seaports if re-elected President",
+        "url": "https://businessday.ng/politics/article/tinubu-promises-speedy-revival-of-delta-seaports-if-re-elected-president/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-1d9a89fe36b4807340d086b2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ADC queries INEC over alleged secret distribution of sensitive election materials",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T20:29:51+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "ADC queries INEC over alleged secret distribution of sensitive election materials",
+        "url": "https://businessday.ng/politics/article/adc-queries-inec-over-alleged-secret-distribution-of-sensitive-election-materials/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-87c1367f335253e5e6e8437a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Death toll from Plateau attacks rises to 62 as four security operatives die",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T19:47:36+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Death toll from Plateau attacks rises to 62 as four security operatives die",
+        "url": "https://businessday.ng/news/article/death-toll-from-plateau-attacks-rises-to-62-as-four-security-operatives-die/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-3026ad53480b6c682043ba2d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, Libya seek to deepen cooperation in financial, tax and customs systems: Kouchouk",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T18:07:37+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, Libya seek to deepen cooperation in financial, tax and customs systems: Kouchouk",
+        "url": "https://dailynewsegypt.com/2026/12/05/egypt-libya-seek-to-deepen-cooperation-in-financial-tax-and-customs-systems-kouchouk/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-bbc2d0fbb75ec7e59edc2ea3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Planning minister discusses cooperation with GGGI on green finance, investment",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:55:23+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Planning minister discusses cooperation with GGGI on green finance, investment",
+        "url": "https://dailynewsegypt.com/2026/12/05/planning-minister-discusses-cooperation-with-gggi-on-green-finance-investment/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-3e2cfd79d969b577661640de",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AI use at work remains below 10% despite global adoption surge – OECD",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:54:45+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "AI use at work remains below 10% despite global adoption surge – OECD",
+        "url": "https://nairametrics.com/2026/12/05/ai-use-at-work-remains-below-10-despite-global-adoption-surge-oecd/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "feed-38f3439a9c3602a38592558a",
     "kind": "syndicated",
     "status": "published",
@@ -24,6 +285,180 @@
         "title": "Militants seize hostages at Barrick's Pakistan project",
         "url": "https://miningmx.com/2026-12-05-militants-seize-hostages-at-barrick-s-pakistan-project",
         "date": "",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-dfb1c9bc3c5629d55f2b90cf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al- Sisi and Ireland’s Martin discuss recruiting trained Egyptian workers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:47:55+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al- Sisi and Ireland’s Martin discuss recruiting trained Egyptian workers",
+        "url": "https://dailynewsegypt.com/2026/12/05/al-sisi-and-irelands-martin-discuss-recruiting-trained-egyptian-workers/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-fa96aa6770fcc04676bc02a6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s FM urges resumption of US-Iran talks, warns against Red Sea militarisation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:42:28+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s FM urges resumption of US-Iran talks, warns against Red Sea militarisation",
+        "url": "https://dailynewsegypt.com/2026/12/05/egypts-fm-urges-resumption-of-us-iran-talks-warns-against-red-sea-militarisation/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-a989d0d89d5c893cc809724e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MI6 chief warns of difficult times ahead as AI speeds up conflict",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:32:09+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "MI6 chief warns of difficult times ahead as AI speeds up conflict",
+        "url": "https://dailynewsegypt.com/2026/12/05/mi6-chief-warns-of-difficult-times-ahead-as-ai-speeds-up-conflict/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-b9906e03f2cd52d82b3fb4fd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lavrov tells Doha Forum Russia will never allow Ukraine to join NATO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:22:38+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Lavrov tells Doha Forum Russia will never allow Ukraine to join NATO",
+        "url": "https://dailynewsegypt.com/2026/12/05/lavrov-tells-doha-forum-russia-will-never-allow-ukraine-to-join-nato/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-baeb949fd6ec87e85bf6abee",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mona Essam appointed Acting Executive Director of National Institute for Governance",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:17:24+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Mona Essam appointed Acting Executive Director of National Institute for Governance",
+        "url": "https://dailynewsegypt.com/2026/12/05/mona-essam-appointed-acting-executive-director-of-national-institute-for-governance/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-03fdf3dc0f50209f6e3f216d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gold prices in Egypt rise by EGP 70 per gram in one week",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:11:58+00:00",
+    "collectedAt": "2026-12-05T23:57:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Gold prices in Egypt rise by EGP 70 per gram in one week",
+        "url": "https://dailynewsegypt.com/2026/12/05/gold-prices-in-egypt-rise-by-egp-70-per-gram-in-one-week/",
+        "date": "2026-12-05",
         "checked": "2026-12-05"
       }
     ]
