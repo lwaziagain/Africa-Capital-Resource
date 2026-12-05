@@ -1326,7 +1326,7 @@
     "feed-a2f8a10f1bc84b4433b43dd5": "outside_freshness_window",
     "feed-a07a4ede66a6bb12a431c298": "outside_freshness_window",
     "feed-eaf83d1f038bb662438d97c5": "outside_freshness_window",
-    "feed-a84f240b531e396e5fad58dd": "attempted"
+    "feed-a84f240b531e396e5fad58dd": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3134,8 +3134,8 @@
       "source_id": "businessday-ng",
       "category": "economy",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.005016",
       "actual_usd": "0.005016",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3156,7 +3156,8 @@
           "Investment, funding or ownership change": 16,
           "Freshness": 10.14
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-05T17:54:46.750422+00:00",
