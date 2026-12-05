@@ -3011,14 +3011,17 @@
       "country": "Zimbabwe",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.003452",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.003452",
+          "input_tokens": 1606,
+          "output_tokens": 24
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-262da54110f3b03549364e2b",
         "version": "interest-popularity-v2",
