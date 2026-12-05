@@ -1303,7 +1303,8 @@
     "feed-83944af5c8719ab321646882": "rejected",
     "feed-eab80409c3748db65722caac": "source_unavailable_or_insufficient",
     "feed-7cf7d097f12e321920269fda": "rejected",
-    "feed-fd1e367eb654368ae35c67b4": "source_unavailable_or_insufficient"
+    "feed-fd1e367eb654368ae35c67b4": "source_unavailable_or_insufficient",
+    "feed-bb5570ca50a2a00288349de1": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2588,7 +2589,8 @@
     "6022ed3a3accad37b1dcd6678260498240cc0d517de7c3ac25cc0b5d7d829c3f",
     "ebab32cd344df973c7726a93060ddeaf3f742a74d3cf7e0b6615b5889eba7434",
     "83944af5c8719ab3216468822b7cdc258108b6280ee29269656b3314e948dabf",
-    "7cf7d097f12e321920269fdac7ccff8c0bce26ea49739c803a453960ac46b418"
+    "7cf7d097f12e321920269fdac7ccff8c0bce26ea49739c803a453960ac46b418",
+    "bb5570ca50a2a00288349de12f94ece7e6befa1d3bc4971426bf282be21b65fe"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -2961,6 +2963,30 @@
         }
       },
       "reason": "Draft failed automated factual/editorial review."
+    },
+    "feed-bb5570ca50a2a00288349de1": {
+      "started_at": "2026-12-05T08:57:03.182679+00:00",
+      "source_id": "nairametrics-com",
+      "category": "companies",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-bb5570ca50a2a00288349de1",
+        "version": "interest-popularity-v2",
+        "score": 34.75,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 6.75,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-05T00:52:40.688116+00:00",
@@ -2969,17 +2995,6 @@
   "month_accounted_usd": "0.256830",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-fd1e367eb654368ae35c67b4",
-      "version": "interest-popularity-v2",
-      "score": 36.48,
-      "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Explicit African relevance": 18,
-        "Freshness": 6.48,
-        "Tentative development or forecast": -8
-      }
-    },
     {
       "id": "feed-bb5570ca50a2a00288349de1",
       "version": "interest-popularity-v2",
@@ -3025,6 +3040,15 @@
         "Freshness": 6.1,
         "Publisher already attempted today": -4,
         "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-8a6228a1ad7a43302e1f8b53",
+      "version": "interest-popularity-v2",
+      "score": 26.54,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Freshness": 6.54
       }
     }
   ]
