@@ -1,5 +1,469 @@
 [
   {
+    "id": "feed-01a0a056c3cf9afd77ec2f38",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Weak US Jobs Data, Rising Inventories Pull Oil Prices Lower",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T08:49:33+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Weak US Jobs Data, Rising Inventories Pull Oil Prices Lower",
+        "url": "https://businesspost.ng/economy/weak-us-jobs-data-rising-inventories-pull-oil-prices-lower/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-b32323cab45ea9e698be3228",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lottura Brings a Verifiable On-Chain Lottery to Nigerian Players",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T08:45:50+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Lottura Brings a Verifiable On-Chain Lottery to Nigerian Players",
+        "url": "https://businesspost.ng/sports/lottura-brings-a-verifiable-on-chain-lottery-to-nigerian-players/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-9e5e8e9459b018a34ba4bf69",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "OECD warns El Niño could drive global food prices up for two years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T08:34:47+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "OECD warns El Niño could drive global food prices up for two years",
+        "url": "https://nairametrics.com/2026/12/05/oecd-warns-el-nino-could-drive-global-food-prices-up-for-two-years/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-ee86bee66ceb88badf79036a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos tenants are now spending up to 70% of income on rent – Zylus GCEO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:50:24+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lagos tenants are now spending up to 70% of income on rent – Zylus GCEO",
+        "url": "https://nairametrics.com/2026/12/05/lagos-tenants-are-now-spending-up-to-70-of-income-on-rent-zylus-ceo/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-d6f0e98deb76258104068049",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Grandpa’s Shoes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:40:22+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Grandpa’s Shoes",
+        "url": "https://businessday.ng/bd-weekender/article/grandpas-shoes/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-8cddee1e6960325328616846",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Meta removes 1.8 million suspected sextortion accounts in Nigeria, Côte d’Ivoire",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:40:11+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Meta removes 1.8 million suspected sextortion accounts in Nigeria, Côte d’Ivoire",
+        "url": "https://nairametrics.com/2026/12/05/meta-removes-1-8-million-suspected-sextortion-accounts-in-nigeria-cote-divoire/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-4958425d622462a3de6f94a8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Police re-arrest former female fintech employee who fled over alleged N4 billion fraud",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:31:52+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Police re-arrest former female fintech employee who fled over alleged N4 billion fraud",
+        "url": "https://nairametrics.com/2026/12/05/police-re-arrest-former-female-fintech-employee-who-fled-over-alleged-n4-billion-fraud/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-a1bdbb16bea2fd2680863b07",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nairametrics set to host The Money Fair W.I.S.E. 2.0",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:23:27+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nairametrics set to host The Money Fair W.I.S.E. 2.0",
+        "url": "https://nairametrics.com/2026/12/05/nairametrics-set-to-host-the-money-fair-w-i-s-e-2-0/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-abd3b14b65c829e301307761",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "C&I Leasing offers 21.5% on N25 billion commercial paper",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:22:09+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "C&I Leasing offers 21.5% on N25 billion commercial paper",
+        "url": "https://nairametrics.com/2026/12/05/ci-leasing-offers-21-5-on-n25-billion-commercial-paper/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-a52fb7ffe85907b64d4accaf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Netflix Reviews: A Dog’s Perfect Christmas",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:20:45+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Netflix Reviews: A Dog’s Perfect Christmas",
+        "url": "https://businessday.ng/bd-weekender/article/netflix-reviews-a-dogs-perfect-christmas/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-44194de3dce10663b81bca26",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rising cancer, heart disease threatening Africa’s productive workforce, AMCE chief warns",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:17:07+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Rising cancer, heart disease threatening Africa’s productive workforce, AMCE chief warns",
+        "url": "https://businessday.ng/health/article/rising-cancer-heart-disease-threatening-africas-productive-workforce-amce-chief-warns/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-524cee50033973585a047326",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "10 key takeaways from Obasanjo’s address on 2027 election",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:11:18+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "10 key takeaways from Obasanjo’s address on 2027 election",
+        "url": "https://businessday.ng/politics/article/10-key-takeaways-from-obasanjos-2027-address/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-8d1c12a7776d2e80a1278148",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FMCGs in 2026: Who has more cash left for dividends and expansion?",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:06:02+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FMCGs in 2026: Who has more cash left for dividends and expansion?",
+        "url": "https://nairametrics.com/2026/12/05/fmcgs-in-2026-who-has-more-cash-left-for-dividends-and-expansion/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-6d1803a2d1d7444e516fe7ad",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Integrating personal branding into corporate branding",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:00:41+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Integrating personal branding into corporate branding",
+        "url": "https://businessday.ng/bd-weekender/article/integrating-personal-branding-into-corporate-branding/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-4e287fe3c9679eaff45c101b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NNPC signs fresh deal with Chinese consortium to revive Warri, Port Harcourt refineries",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T06:46:56+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NNPC signs fresh deal with Chinese consortium to revive Warri, Port Harcourt refineries",
+        "url": "https://nairametrics.com/2026/12/05/nnpc-signs-fresh-deal-with-chinese-consortium-to-revive-warri-port-harcourt-refineries/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-b580210f26f214ca94faf95b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dar es Salaam Stock Exchange Week 49 of 2026: Equity Turnover Surges +62.91% to TZS 34.67 Billion as DCB (+11.43%) Leads as Best Stock Performer",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T05:44:50+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Dar es Salaam Stock Exchange Week 49 of 2026: Equity Turnover Surges +62.91% to TZS 34.67 Billion as DCB (+11.43%) Leads as Best Stock Performer",
+        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-49-2026",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "feed-9bde9b3818f08b33690e9e6a",
     "kind": "syndicated",
     "status": "published",
@@ -551,6 +1015,35 @@
     ]
   },
   {
+    "id": "feed-6621557bf9c09887170051a3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "VinFuture 2026 Honors Four Groundbreaking Scientific Achievements for Humanity’s Prosperous Future",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T16:28:00+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "VinFuture 2026 Honors Four Groundbreaking Scientific Achievements for Humanity’s Prosperous Future",
+        "url": "https://businesspost.ng/media-outreach/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "feed-a417832eb96821fd24a00073",
     "kind": "syndicated",
     "status": "published",
@@ -721,6 +1214,35 @@
         "url": "https://businessday.ng/companies/article/parthian-bank-gets-cbn-approval-to-commence-commercial-banking/",
         "date": "2026-12-04",
         "checked": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "feed-add912f1dcf4344adb442c61",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Fuzhou hosts 4th Overseas Chinese Talent Conference for Development",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T14:50:00+00:00",
+    "collectedAt": "2026-12-05T08:56:08+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Fuzhou hosts 4th Overseas Chinese Talent Conference for Development",
+        "url": "https://businesspost.ng/media-outreach/fuzhou-hosts-4th-overseas-chinese-talent-conference-for-development/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
       }
     ]
   },
