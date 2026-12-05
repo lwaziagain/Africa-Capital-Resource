@@ -3036,11 +3036,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-05T00:52:40.688116+00:00",
+  "last_run": "2026-12-05T08:57:36.562735+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "0.256830",
-  "daily_attempts": 2,
+  "month_accounted_usd": "0.293660",
+  "daily_attempts": 4,
   "selection_preview": [
     {
       "id": "feed-262da54110f3b03549364e2b",
