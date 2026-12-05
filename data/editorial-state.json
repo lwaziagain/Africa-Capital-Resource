@@ -1315,7 +1315,8 @@
     "feed-95d92926d980ca3c5d531389": "outside_freshness_window",
     "feed-5396c372600364b123ef6155": "outside_freshness_window",
     "feed-f9686184bdfcd1bc78814876": "outside_freshness_window",
-    "feed-7e08f21f88678eb256a966ab": "rejected"
+    "feed-7e08f21f88678eb256a966ab": "rejected",
+    "feed-dfec48f3392cbea2e7ecfc81": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2603,7 +2604,8 @@
     "7cf7d097f12e321920269fdac7ccff8c0bce26ea49739c803a453960ac46b418",
     "bb5570ca50a2a00288349de12f94ece7e6befa1d3bc4971426bf282be21b65fe",
     "262da54110f3b03549364e2b6887fac95b380a80da8577a9be61d7de12381065",
-    "7e08f21f88678eb256a966ab14211bf3711d9e2ec9afe93a676907e9f1c8c749"
+    "7e08f21f88678eb256a966ab14211bf3711d9e2ec9afe93a676907e9f1c8c749",
+    "dfec48f3392cbea2e7ecfc81eafaa17b1c03fd4729b5d85dc8a50c3bb8247ff9"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -3077,6 +3079,36 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-dfec48f3392cbea2e7ecfc81": {
+      "started_at": "2026-12-05T17:54:19.688643+00:00",
+      "source_id": "techmoran-com",
+      "category": "companies",
+      "country": "Kenya",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-dfec48f3392cbea2e7ecfc81",
+        "version": "interest-popularity-v2",
+        "score": 53.38,
+        "signals": {
+          "Company performance or market movement": 12,
+          "Explicit African relevance": 18,
+          "Freshness": 11.38,
+          "Listed as popular by the publisher": 18,
+          "Topic already attempted today": -6
+        },
+        "popularity": {
+          "sourceId": "techmoran-com",
+          "listUrl": "https://techmoran.com/",
+          "label": "Most Popular",
+          "observedAt": "2026-12-05T17:54:04.107425+00:00"
+        }
+      }
     }
   },
   "last_run": "2026-12-05T08:57:36.562735+00:00",
@@ -3085,18 +3117,6 @@
   "month_accounted_usd": "0.293660",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-7e08f21f88678eb256a966ab",
-      "version": "interest-popularity-v2",
-      "score": 55.76,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Freshness": 11.76,
-        "Country already attempted today": -2
-      }
-    },
     {
       "id": "feed-dfec48f3392cbea2e7ecfc81",
       "version": "interest-popularity-v2",
@@ -3149,6 +3169,15 @@
         "Publisher already attempted today": -8,
         "Topic already attempted today": -6,
         "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-afb54de8abba062f971aca18",
+      "version": "interest-popularity-v2",
+      "score": 29.19,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Freshness": 11.19
       }
     }
   ]
