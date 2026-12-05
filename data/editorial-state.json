@@ -1302,7 +1302,7 @@
     "feed-ebab32cd344df973c7726a93": "rejected",
     "feed-83944af5c8719ab321646882": "rejected",
     "feed-eab80409c3748db65722caac": "source_unavailable_or_insufficient",
-    "feed-7cf7d097f12e321920269fda": "attempted"
+    "feed-7cf7d097f12e321920269fda": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2923,8 +2923,8 @@
       "source_id": "nairametrics-com",
       "category": "companies",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.055990",
       "actual_usd": "0.055990",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -2958,7 +2958,8 @@
           "Freshness": 9.02,
           "Topic already attempted today": -2
         }
-      }
+      },
+      "reason": "Draft failed automated factual/editorial review."
     }
   },
   "last_run": "2026-12-04T17:54:10.270313+00:00",
