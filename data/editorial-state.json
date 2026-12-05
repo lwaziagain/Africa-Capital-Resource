@@ -1305,7 +1305,7 @@
     "feed-7cf7d097f12e321920269fda": "rejected",
     "feed-fd1e367eb654368ae35c67b4": "source_unavailable_or_insufficient",
     "feed-bb5570ca50a2a00288349de1": "rejected",
-    "feed-262da54110f3b03549364e2b": "attempted"
+    "feed-262da54110f3b03549364e2b": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3009,8 +3009,8 @@
       "source_id": "miningmx-com",
       "category": "markets",
       "country": "Zimbabwe",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.003452",
       "actual_usd": "0.003452",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3032,7 +3032,8 @@
           "Freshness": 8.23,
           "Tentative development or forecast": -8
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-05T00:52:40.688116+00:00",
