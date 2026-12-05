@@ -1316,7 +1316,7 @@
     "feed-5396c372600364b123ef6155": "outside_freshness_window",
     "feed-f9686184bdfcd1bc78814876": "outside_freshness_window",
     "feed-7e08f21f88678eb256a966ab": "rejected",
-    "feed-dfec48f3392cbea2e7ecfc81": "attempted"
+    "feed-dfec48f3392cbea2e7ecfc81": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3085,8 +3085,8 @@
       "source_id": "techmoran-com",
       "category": "companies",
       "country": "Kenya",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.016394",
       "actual_usd": "0.016394",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3115,7 +3115,8 @@
           "label": "Most Popular",
           "observedAt": "2026-12-05T17:54:04.107425+00:00"
         }
-      }
+      },
+      "reason": "Event date is future or too old for automatic reporting."
     }
   },
   "last_run": "2026-12-05T08:57:36.562735+00:00",
