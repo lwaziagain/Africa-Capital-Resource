@@ -2962,11 +2962,11 @@
       "reason": "Draft failed automated factual/editorial review."
     }
   },
-  "last_run": "2026-12-04T17:54:10.270313+00:00",
+  "last_run": "2026-12-05T00:52:40.688116+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "0.196492",
-  "daily_attempts": 10,
+  "month_accounted_usd": "0.256830",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-7cf7d097f12e321920269fda",
