@@ -1301,7 +1301,8 @@
     "feed-1f302dd34af5016b8afe425e": "source_unavailable_or_insufficient",
     "feed-ebab32cd344df973c7726a93": "rejected",
     "feed-83944af5c8719ab321646882": "rejected",
-    "feed-eab80409c3748db65722caac": "source_unavailable_or_insufficient"
+    "feed-eab80409c3748db65722caac": "source_unavailable_or_insufficient",
+    "feed-7cf7d097f12e321920269fda": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2585,7 +2586,8 @@
     "51ba9f0b2293725c8ebf39d5c40088b55a7242664bf8f06c12c8457dd8fd108a",
     "6022ed3a3accad37b1dcd6678260498240cc0d517de7c3ac25cc0b5d7d829c3f",
     "ebab32cd344df973c7726a93060ddeaf3f742a74d3cf7e0b6615b5889eba7434",
-    "83944af5c8719ab3216468822b7cdc258108b6280ee29269656b3314e948dabf"
+    "83944af5c8719ab3216468822b7cdc258108b6280ee29269656b3314e948dabf",
+    "7cf7d097f12e321920269fdac7ccff8c0bce26ea49739c803a453960ac46b418"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -2915,6 +2917,29 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-7cf7d097f12e321920269fda": {
+      "started_at": "2026-12-05T00:51:55.468267+00:00",
+      "source_id": "nairametrics-com",
+      "category": "companies",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-7cf7d097f12e321920269fda",
+        "version": "interest-popularity-v2",
+        "score": 43.02,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Essential services or productive capacity": 18,
+          "Freshness": 9.02,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-04T17:54:10.270313+00:00",
@@ -2923,16 +2948,6 @@
   "month_accounted_usd": "0.196492",
   "daily_attempts": 10,
   "selection_preview": [
-    {
-      "id": "feed-eab80409c3748db65722caac",
-      "version": "interest-popularity-v2",
-      "score": 44.13,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 8.13
-      }
-    },
     {
       "id": "feed-7cf7d097f12e321920269fda",
       "version": "interest-popularity-v2",
@@ -2974,6 +2989,17 @@
         "Essential services or productive capacity": 18,
         "Reported concrete development": 10,
         "Freshness": 8.12
+      }
+    },
+    {
+      "id": "feed-262da54110f3b03549364e2b",
+      "version": "interest-popularity-v2",
+      "score": 32.25,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Explicit African relevance": 18,
+        "Freshness": 10.25,
+        "Tentative development or forecast": -8
       }
     }
   ]
