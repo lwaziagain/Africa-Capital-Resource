@@ -3193,11 +3193,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-05T17:54:46.750422+00:00",
+  "last_run": "2026-12-05T23:58:54.219758+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "0.315222",
-  "daily_attempts": 6,
+  "month_accounted_usd": "0.325066",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-479800772466a5cc9de1866c",
