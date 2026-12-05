@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-9bde9b3818f08b33690e9e6a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2030 World Cup: Morocco eyes semi-final and final in Tangier, Casablanca",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Morocco",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T21:49:41+00:00",
+    "collectedAt": "2026-12-05T00:50:49+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2030 World Cup: Morocco eyes semi-final and final in Tangier, Casablanca",
+        "url": "https://businessday.ng/sports/article/2030-world-cup-morocco-eyes-semi-final-and-final-in-tangier-casablanca/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-35e57271f7575b9500754531",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Super Falcons fall 3–1 to Algeria’s Fennecs in second friendly",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T21:13:04+00:00",
+    "collectedAt": "2026-12-05T00:50:49+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Super Falcons fall 3–1 to Algeria’s Fennecs in second friendly",
+        "url": "https://businessday.ng/sports/article/super-falcons-fall-3-1-to-algerias-fennecs-in-second-friendly/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-a003883be8374b02c1c5b362",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Senegal FA challenges CAF president over bias at 2026 CAF Awards",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Senegal",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T20:55:28+00:00",
+    "collectedAt": "2026-12-05T00:50:49+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Senegal FA challenges CAF president over bias at 2026 CAF Awards",
+        "url": "https://businessday.ng/sports/article/senegal-fa-challenges-caf-president-over-bias-at-2026-caf-awards/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-f0e93d099ec980380638db60",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Aiyedatiwa pledges sustained growth for Ondo tertiary institutions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T19:59:55+00:00",
+    "collectedAt": "2026-12-05T00:50:49+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Aiyedatiwa pledges sustained growth for Ondo tertiary institutions",
+        "url": "https://businessday.ng/news/article/aiyedatiwa-pledges-sustained-growth-for-ondo-tertiary-institutions/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-048c0e512e094a9b800252a8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Wema Bank powers corporate esports innovation with ALAT Boardroom Cup 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T19:07:00+00:00",
+    "collectedAt": "2026-12-05T00:50:49+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Wema Bank powers corporate esports innovation with ALAT Boardroom Cup 2026",
+        "url": "https://businessday.ng/sports/article/wema-bank-powers-corporate-esports-innovation-with-alat-boardroom-cup-2026/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-c49b399b1be70a194035b56e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Digital Jewels Africa’s 18th Anniversary Conference Explores the Future of Trust, AI and Technology in Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-04T18:58:20+00:00",
+    "collectedAt": "2026-12-05T00:50:49+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Digital Jewels Africa’s 18th Anniversary Conference Explores the Future of Trust, AI and Technology in Africa",
+        "url": "https://nairametrics.com/2026/12/04/digital-jewels-africas-18th-anniversary-conference-explores-the-future-of-trust-ai-and-technology-in-africa/",
+        "date": "2026-12-04",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "feed-f53a9ae6d6c99b9af4b5883a",
     "kind": "syndicated",
     "status": "published",
