@@ -1,5 +1,904 @@
 [
   {
+    "id": "feed-38f3439a9c3602a38592558a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Militants seize hostages at Barrick's Pakistan project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Militants seize hostages at Barrick's Pakistan project",
+        "url": "https://miningmx.com/2026-12-05-militants-seize-hostages-at-barrick-s-pakistan-project",
+        "date": "",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-02963473d3648a01ec6fe068",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, Ireland discuss expanding healthcare cooperation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:08:00+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, Ireland discuss expanding healthcare cooperation",
+        "url": "https://dailynewsegypt.com/2026/12/05/egypt-ireland-discuss-expanding-healthcare-cooperation/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-31cd5f108a2eef6940e87927",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Africa’s AMCOW adopts 2026-2033 plan to advance continental water vision",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T17:01:16+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Africa’s AMCOW adopts 2026-2033 plan to advance continental water vision",
+        "url": "https://dailynewsegypt.com/2026/12/05/africas-amcow-adopts-2026-2033-plan-to-advance-continental-water-vision/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-7e08f21f88678eb256a966ab",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt launches 1,000-MW solar initiative targeting 7,000 factories",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T16:56:40+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt launches 1,000-MW solar initiative targeting 7,000 factories",
+        "url": "https://dailynewsegypt.com/2026/12/05/egypt-launches-1000-mw-solar-initiative-targeting-7000-factories/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-fdd3b2523d20e48a85c2b9b5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Man United Premier League match delayed after fan protest",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T16:53:09+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Man United Premier League match delayed after fan protest",
+        "url": "https://businessday.ng/sports/article/man-united-premier-league-match-delayed-after-fan-protest/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-1bd05598044bf53fdef80bb0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s external debt rises to $164.8bn in March 2026: CBE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T16:51:19+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s external debt rises to $164.8bn in March 2026: CBE",
+        "url": "https://dailynewsegypt.com/2026/12/05/egypts-external-debt-rises-to-164-8bn-in-march-2026-cbe/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-a84f240b531e396e5fad58dd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG reviews auto tariffs to attract local assembly investment",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T16:31:59+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG reviews auto tariffs to attract local assembly investment",
+        "url": "https://businessday.ng/transport/article/fg-reviews-auto-tariffs-to-attract-local-assembly-investment/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-6cdc568bc60e4e06bf4d4a74",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How FilmOne is building the infrastructure to take Nollywood global, Kene Okwuosa tells Screen Daily",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T15:28:18+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "How FilmOne is building the infrastructure to take Nollywood global, Kene Okwuosa tells Screen Daily",
+        "url": "https://businessday.ng/sponsored/article/how-filmone-is-building-the-infrastructure-to-take-nollywood-global-kene-okwuosa-tells-screen-daily/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-dfec48f3392cbea2e7ecfc81",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenya Power Targets Tourism Sector as EV Charging Revenue Hits Sh185 Million",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T15:25:08+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Kenya Power Targets Tourism Sector as EV Charging Revenue Hits Sh185 Million",
+        "url": "https://techmoran.com/2026/12/05/kenya-power-targets-tourism-sector-as-ev-charging-revenue-hits-sh185-million/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-bf82b75b806b4a5cd377bf4b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Absa Next Helps Kenyans Manage Personal and Business Money",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T15:13:36+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "How Absa Next Helps Kenyans Manage Personal and Business Money",
+        "url": "https://techmoran.com/2026/12/05/how-absa-next-helps-kenyans-manage-personal-and-business-money/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-85f7aaeef59cff887716b8eb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Yale library worker who saved her wages to back African founders",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T14:51:44+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The Yale library worker who saved her wages to back African founders",
+        "url": "https://techcabal.com/2026/12/05/jemimah-orevaoghene-morgan-stanley/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-afb54de8abba062f971aca18",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Safaricom Targets Rift Valley Enterprises With Fibre, Digital Payments and ICT Solutions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T14:39:29+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Safaricom Targets Rift Valley Enterprises With Fibre, Digital Payments and ICT Solutions",
+        "url": "https://techmoran.com/2026/12/05/safaricom-targets-rift-valley-enterprises-with-fibre-digital-payments-and-ict-solutions/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-8c0564b113a93621424ed7b3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FilmOne’s ‘The Four’ becomes its widest UK release yet after sold-out London premiere, Screen Daily reports",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T14:23:34+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FilmOne’s ‘The Four’ becomes its widest UK release yet after sold-out London premiere, Screen Daily reports",
+        "url": "https://nairametrics.com/2026/12/05/filmones-the-four-becomes-its-widest-uk-release-yet-after-sold-out-london-premiere-screen-daily-reports/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-54ff616b80231b2555902b6c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Best performing African currencies in November 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T14:19:14+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Best performing African currencies in November 2026",
+        "url": "https://nairametrics.com/2026/12/05/best-performing-african-currencies-in-november-2026/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-4ce691455087c4dab19ac345",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lottura Launches a Lottery Nigerians Can Check for Themselves: Every Draw Recorded On-Chain, Every Prize Claimed Straight to Your Wallet",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T12:54:01+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lottura Launches a Lottery Nigerians Can Check for Themselves: Every Draw Recorded On-Chain, Every Prize Claimed Straight to Your Wallet",
+        "url": "https://nairametrics.com/2026/12/05/lottura-launches-a-lottery-nigerians-can-check-for-themselves-every-draw-recorded-on-chain-every-prize-claimed-straight-to-your-wallet/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-aec3ecbd9e31784f9c2694e8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Safaricom Expands Family Share Fibre Plans to Thika, Starting at KSh 3,749",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T12:43:06+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Safaricom Expands Family Share Fibre Plans to Thika, Starting at KSh 3,749",
+        "url": "https://techmoran.com/2026/12/05/safaricom-expands-family-share-fibre-plans-to-thika-starting-at-ksh-3749/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-bd4b9f2c460cf20c9e369869",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Binance commits $10 million to crypto security as bitcoin falls below $42,000 on AI fears",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "crypto",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T12:37:58+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Binance commits $10 million to crypto security as bitcoin falls below $42,000 on AI fears",
+        "url": "https://nairametrics.com/2026/12/05/binance-commits-10-million-to-crypto-security-as-bitcoin-falls-below-42000-on-ai-fears/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-ec57df0059ddeea0d9bed3ad",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Dangote’s IPO compares to Nigeria’s historic listing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T12:36:48+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "How Dangote’s IPO compares to Nigeria’s historic listing",
+        "url": "https://businessday.ng/business-economy/article/how-dangotes-ipo-compares-to-nigerias-historic-listing/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-cf7c511b0ead1de32123e979",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote, Ovia lead losses as billionaires’ equities holdings fall N87.8 billion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T12:23:08+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Dangote, Ovia lead losses as billionaires’ equities holdings fall N87.8 billion",
+        "url": "https://nairametrics.com/2026/12/05/dangote-ovia-lead-losses-as-billionaires-equities-holdings-fall-n87-8-billion/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-622a539c72d5b764efe2fdfe",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CAF Awards 2026: Full voting results across men’s and women’s categories",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T11:57:08+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "CAF Awards 2026: Full voting results across men’s and women’s categories",
+        "url": "https://businessday.ng/sports/article/caf-awards-2026-full-voting-results-across-mens-and-womens-categories/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-479800772466a5cc9de1866c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why Dangote wanted 10 million shareholders in Refinery IPO – Expert",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T11:48:27+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Why Dangote wanted 10 million shareholders in Refinery IPO – Expert",
+        "url": "https://nairametrics.com/2026/12/05/why-dangote-wanted-10-million-shareholders-in-refinery-ipo-expert/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-73e19d6ef741dbf7d66065d6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oando N203.8bn Rights Issue Opens December 7",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T11:40:04+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Oando N203.8bn Rights Issue Opens December 7",
+        "url": "https://businesspost.ng/economy/oando-n203-8bn-rights-issue-opens-december-7/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-0977e75e14caaf20322e31fb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s CETA Bill is a misplaced legislative priority",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T11:26:00+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s CETA Bill is a misplaced legislative priority",
+        "url": "https://nairametrics.com/2026/12/05/nigerias-ceta-bill-is-a-misplaced-legislative-priority/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-35d8c1bfb17ac2c20d9c465a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AYI Nation, Dullar Continua Initiative Collaborate for JAPADA Conference 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T11:15:52+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "AYI Nation, Dullar Continua Initiative Collaborate for JAPADA Conference 2026",
+        "url": "https://businesspost.ng/general/ayi-nation-dullar-continua-initiative-collaborate-for-japada-conference-2026/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-3a21fd5b2b300a48cc9f1643",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NASD Bourse Gains 0.17% as Three Securities Close Higher",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T10:52:44+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NASD Bourse Gains 0.17% as Three Securities Close Higher",
+        "url": "https://businesspost.ng/economy/nasd-bourse-gains-0-17-as-three-securities-close-higher/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-f2e5c3027c558be99a1b4dd9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX All-Share Index Chalks up 1.85% as 28 Stocks Gain Weight",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T10:45:40+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NGX All-Share Index Chalks up 1.85% as 28 Stocks Gain Weight",
+        "url": "https://businesspost.ng/economy/ngx-all-share-index-chalks-up-1-85-as-28-stocks-gain-weight/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-c426f0621865b9d0421359b2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black Market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T10:40:27+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black Market",
+        "url": "https://businesspost.ng/economy/naira-depreciates-to-n1385-1-at-official-market-n1440-1-at-black-market/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-6281d852202c268294d03c71",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oborevwori signs N1.27 trillion 2027 Delta budget into law",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T09:39:14+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Oborevwori signs N1.27 trillion 2027 Delta budget into law",
+        "url": "https://nairametrics.com/2026/12/05/oborevwori-signs-n1-27-trillion-2027-delta-budget-into-law/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-d88ce098be709089a8778fe7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote Refinery Constitutes 10-Man Board",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T09:29:40+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Dangote Refinery Constitutes 10-Man Board",
+        "url": "https://businesspost.ng/jobs/dangote-refinery-constitutes-10-man-board/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-2c575461143112d365d9c2a7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Best-performing Nigerian stocks for the week ended December 4, 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T09:23:32+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Best-performing Nigerian stocks for the week ended December 4, 2026",
+        "url": "https://nairametrics.com/2026/12/05/best-performing-nigerian-stocks-for-the-week-ended-december-4-2026/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-43b6db2cdac66753dbe62568",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Prof Uchenna Uzo to Succeed Prof Okonedo as Pan-Atlantic University VC",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T09:11:13+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Prof Uchenna Uzo to Succeed Prof Okonedo as Pan-Atlantic University VC",
+        "url": "https://businesspost.ng/education/prof-uchenna-uzo-to-succeed-prof-okonedo-as-pan-atlantic-university-vc/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
     "id": "feed-01a0a056c3cf9afd77ec2f38",
     "kind": "syndicated",
     "status": "published",
@@ -110,6 +1009,35 @@
         "name": "Nairametrics",
         "title": "Lagos tenants are now spending up to 70% of income on rent – Zylus GCEO",
         "url": "https://nairametrics.com/2026/12/05/lagos-tenants-are-now-spending-up-to-70-of-income-on-rent-zylus-ceo/",
+        "date": "2026-12-05",
+        "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-3c0d3e63ef427e8a5801165d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos tenants are now spending up to 70% of income on rent – Zylus GCEO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-05",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T07:50:24+00:00",
+    "collectedAt": "2026-12-05T17:53:30+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lagos tenants are now spending up to 70% of income on rent – Zylus GCEO",
+        "url": "https://nairametrics.com/2026/12/05/lagos-tenants-are-now-spending-up-to-70-of-income-on-rent-zylus-gceo/",
         "date": "2026-12-05",
         "checked": "2026-12-05"
       }
