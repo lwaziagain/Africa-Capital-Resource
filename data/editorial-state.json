@@ -1422,7 +1422,7 @@
     "feed-1902617d45da52fbeef89804": "outside_freshness_window",
     "feed-2b7afcc0f3c3d88625691c87": "outside_freshness_window",
     "feed-ea928a60c215fc810beae8f1": "outside_freshness_window",
-    "feed-9b8b5b1340da048955f702c5": "attempted"
+    "feed-9b8b5b1340da048955f702c5": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3369,8 +3369,8 @@
       "source_id": "nairametrics-com",
       "category": "companies",
       "country": "Ghana",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.043416",
       "actual_usd": "0.043416",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3399,7 +3399,8 @@
           "Publisher already attempted today": -8,
           "Topic already attempted today": -2
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-06T07:13:14.672568+00:00",
