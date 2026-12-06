@@ -3371,7 +3371,7 @@
       "country": "Ghana",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.023722",
+      "actual_usd": "0.043416",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -3381,10 +3381,13 @@
           "output_tokens": 1907
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.019694",
+          "input_tokens": 3397,
+          "output_tokens": 1290
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-9b8b5b1340da048955f702c5",
         "version": "interest-popularity-v2",
