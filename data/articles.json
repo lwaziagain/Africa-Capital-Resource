@@ -1,5 +1,440 @@
 [
   {
+    "id": "feed-07f16e5f7a9b290f0398355d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: Wike names states Tinubu may win, flags Kano, Kaduna as battlegrounds",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T21:17:24+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: Wike names states Tinubu may win, flags Kano, Kaduna as battlegrounds",
+        "url": "https://businessday.ng/news/article/2027-wike-names-states-tinubu-may-win-flags-kano-kaduna-as-battlegrounds/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-26bdd19f801ecb94679306ae",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "After Katsina trenches open, Project BRIDGE moves South to Owerri",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T21:11:35+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "After Katsina trenches open, Project BRIDGE moves South to Owerri",
+        "url": "https://businessday.ng/technology/article/after-katsina-trenches-open-project-bridge-moves-south-to-owerri/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-80e2f78f36fd70032d0e6c91",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "US mission to host Freedom 250 film soirée in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T20:35:34+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "US mission to host Freedom 250 film soirée in Nigeria",
+        "url": "https://businessday.ng/uncategorized/article/us-mission-to-host-freedom-250-film-soiree-in-nigeria/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-915a027cef19f47f0f2353d6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027 UTME: How to complete JAMB pre-registration from home, requirements, eligibility explained",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T20:30:56+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027 UTME: How to complete JAMB pre-registration from home, requirements, eligibility explained",
+        "url": "https://businessday.ng/news/article/2027-utme-how-to-complete-jamb-pre-registration-from-home-requirements-eligibility-explained/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-f72ffdbb7f1207e6a6a9ca79",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Obi halts campaign engagements to mourn 80 killed in Plateau attacks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T20:12:08+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Obi halts campaign engagements to mourn 80 killed in Plateau attacks",
+        "url": "https://businessday.ng/politics/article/obi-halts-campaign-engagements-to-mourn-80-killed-in-plateau-attacks/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-840436269c6bf534d36a6657",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "TLD delivers 650 units in 2026, targets EGP 30bn investment portfolio by 2030",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T19:29:54+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "TLD delivers 650 units in 2026, targets EGP 30bn investment portfolio by 2030",
+        "url": "https://dailynewsegypt.com/2026/12/06/tld-delivers-650-units-in-2026-targets-egp-30bn-investment-portfolio-by-2030/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-106584dc3d739cfb790b1b96",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ATHAR Developments introduces ‘Safe Exit’ clause to protect SAFW Residence buyers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T19:16:31+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "ATHAR Developments introduces ‘Safe Exit’ clause to protect SAFW Residence buyers",
+        "url": "https://dailynewsegypt.com/2026/12/06/athar-developments-introduces-safe-exit-clause-to-protect-safw-residence-buyers/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-5e91ac4ee4821ec20af2a24e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Reportage Egypt ink three agreements to enhance services at Montenapoleone",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T19:12:50+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Reportage Egypt ink three agreements to enhance services at Montenapoleone",
+        "url": "https://dailynewsegypt.com/2026/12/06/reportage-egypt-ink-three-agreements-to-enhance-services-at-montenapoleone/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-c4b484c8a7c392b98938df23",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SIAC Developments signs four partnerships to expand services at Rewaya project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T19:02:02+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "SIAC Developments signs four partnerships to expand services at Rewaya project",
+        "url": "https://dailynewsegypt.com/2026/12/06/siac-developments-signs-four-partnerships-to-expand-services-at-rewaya-project/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-a6f8609da4a6b7d514f39f0b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "PropTech Hub acquires 10% stake in Omani crowdfunding platform Tamluk",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T18:58:54+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "PropTech Hub acquires 10% stake in Omani crowdfunding platform Tamluk",
+        "url": "https://dailynewsegypt.com/2026/12/06/proptech-hub-acquires-10-stake-in-omani-crowdfunding-platform-tamluk/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-016d5062cc7b553de83923f4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sawiris warns against extended payment plans, calls for Egypt real estate market reforms",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T18:56:23+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Sawiris warns against extended payment plans, calls for Egypt real estate market reforms",
+        "url": "https://dailynewsegypt.com/2026/12/06/sawiris-warns-against-extended-payment-plans-calls-for-egypt-real-estate-market-reforms/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-6cc603d0db0ca3ce34c58124",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Revived Egypt Open tees off at Madinaty on Tuesday",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T18:52:42+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Revived Egypt Open tees off at Madinaty on Tuesday",
+        "url": "https://dailynewsegypt.com/2026/12/06/revived-egypt-open-tees-off-at-madinaty-on-tuesday/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-afc48a959822e593b0d28fb8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Finance Ministry to launch Tax Policy Document in Q1 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T18:46:42+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Finance Ministry to launch Tax Policy Document in Q1 2027",
+        "url": "https://dailynewsegypt.com/2026/12/06/finance-ministry-to-launch-tax-policy-document-in-q1-2027/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-e034236018b236f83842f907",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s FM discusses economic cooperation, regional de-escalation with Iraqi, Singaporean counterparts",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T18:43:31+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s FM discusses economic cooperation, regional de-escalation with Iraqi, Singaporean counterparts",
+        "url": "https://dailynewsegypt.com/2026/12/06/egypts-fm-discusses-economic-cooperation-regional-de-escalation-with-iraqi-singaporean-counterparts/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-aa99ff8218f73c1cee1b806a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi reviews plan to reduce budget-sector debt to 69.5% of GDP by 2030",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T18:40:21+00:00",
+    "collectedAt": "2026-12-06T22:53:33+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi reviews plan to reduce budget-sector debt to 69.5% of GDP by 2030",
+        "url": "https://dailynewsegypt.com/2026/12/06/al-sisi-reviews-plan-to-reduce-budget-sector-debt-to-69-5-of-gdp-by-2030/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "feed-e351e5bfae7cd27cc62f62c7",
     "kind": "syndicated",
     "status": "published",
