@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T07:12:14.289087+00:00",
+  "checkedAt": "2026-12-06T16:33:28.688134+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
+    },
+    "https://techmoran.com/2026/12/06/absa-bank-kenya-increases-employees-with-disabilities-by-56-in-inclusion-push/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
     },
     "https://techmoran.com/2026/12/05/kenya-power-targets-tourism-sector-as-ev-charging-revenue-hits-sh185-million/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
-    },
-    "https://techmoran.com/2026/12/05/how-absa-next-helps-kenyans-manage-personal-and-business-money/": {
-      "sourceId": "techmoran-com",
-      "listUrl": "https://techmoran.com/",
-      "label": "Most Popular",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/05/egypts-external-debt-rises-to-164-8bn-in-march-2026-cbe/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
-    },
-    "https://dailynewsegypt.com/2026/11/05/egypts-47-3bn-remittance-rebound-what-changed-after-the-2023-slump/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
     },
     "https://dailynewsegypt.com/2026/12/05/egypt-launches-1000-mw-solar-initiative-targeting-7000-factories/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/05/egypts-external-debt-rises-to-164-8bn-in-march-2026-cbe/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/05/africas-amcow-adopts-2026-2033-plan-to-advance-continental-water-vision/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
     },
     "https://dailynewsegypt.com/2026/12/02/fra-approves-first-charitable-investment-fund-to-support-distressed-microfinance-borrowers/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
     },
     "https://dailynewsegypt.com/2026/12/02/investment-ministry-seeks-to-boost-competitiveness-export-capacity-of-mit-ghamr-factories/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
     },
     "https://dailynewsegypt.com/2026/12/02/egyptian-factories-to-obtain-gulf-export-certification-through-local-testing/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-06T07:12:14.289087+00:00"
+      "observedAt": "2026-12-06T16:33:28.688134+00:00"
     }
   }
 }

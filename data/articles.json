@@ -1,5 +1,498 @@
 [
   {
+    "id": "feed-e351e5bfae7cd27cc62f62c7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Premier League Publishes Full Ruling on Man City’s Financial Breaches",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T16:17:41+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Premier League Publishes Full Ruling on Man City’s Financial Breaches",
+        "url": "https://businesspost.ng/sports/premier-league-publishes-full-ruling-on-man-citys-financial-breaches/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-64a98a019e9f9fee6f4a69f6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Makinde suspends presidential campaign over Plateau killings, accuses Tinubu of failing Nigerians",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T15:33:04+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Makinde suspends presidential campaign over Plateau killings, accuses Tinubu of failing Nigerians",
+        "url": "https://businessday.ng/politics/article/makinde-suspends-presidential-campaign-over-plateau-killings-accuses-tinubu-of-failing-nigerians/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-be786a68090bed4535067c00",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Fidelity Bank CEO-designate proposes N100m annual fund for student innovations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T15:23:56+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Fidelity Bank CEO-designate proposes N100m annual fund for student innovations",
+        "url": "https://businessday.ng/education/article/fidelity-bank-ceo-designate-proposes-n100m-annual-fund-for-student-innovations/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-75e94a6a2d2097436e0051cc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Man City: Full Premier League financial ruling strengthens our appeal against 114 breaches",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T15:16:35+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Man City: Full Premier League financial ruling strengthens our appeal against 114 breaches",
+        "url": "https://businessday.ng/sports/article/man-city-full-premier-league-financial-ruling-strengthens-our-appeal-against-114-breaches/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-9204a1ab62169fc55f143901",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Death toll from Plateau attacks hits 80, many still missing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T15:03:27+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Death toll from Plateau attacks hits 80, many still missing",
+        "url": "https://businessday.ng/news/article/death-toll-from-plateau-attacks-hits-80-many-still-missing/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-922ecfc96d90cd5e1beeb75f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Alia to Tiv leaders: Declare war on human trafficking, protect our girls",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T14:51:39+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Alia to Tiv leaders: Declare war on human trafficking, protect our girls",
+        "url": "https://businessday.ng/news/article/alia-to-tiv-leaders-declare-war-on-human-trafficking-protect-our-girls/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-dac768ff6a03bb77025660ad",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T14:17:36+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
+        "url": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-773e68df20f8e6fbe8798d5a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Court orders forfeiture of ex-accountant’s Lagos property, Lexus SUV over alleged payroll fraud",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T12:46:06+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Court orders forfeiture of ex-accountant’s Lagos property, Lexus SUV over alleged payroll fraud",
+        "url": "https://nairametrics.com/2026/12/06/court-orders-forfeiture-of-ex-accountants-lagos-property-lexus-suv-over-alleged-payroll-fraud/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-a751524b9ba9e491aff2e07f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Golf tourism to bring Egypt over $100m in 2026: EGF chief",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T11:19:28+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Golf tourism to bring Egypt over $100m in 2026: EGF chief",
+        "url": "https://dailynewsegypt.com/2026/12/06/golf-tourism-to-bring-egypt-over-100m-in-2026-egf-chief/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-29425f10cec9941a2bcaee5c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote Refinery leads Nigeria’s most profitable listed oil and gas companies in 9M 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T10:50:10+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Dangote Refinery leads Nigeria’s most profitable listed oil and gas companies in 9M 2026",
+        "url": "https://nairametrics.com/2026/12/06/dangote-refinery-leads-nigerias-most-profitable-listed-oil-and-gas-companies-in-9m-2026/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-9b8b5b1340da048955f702c5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ghana appoints former Tema Oil Refinery MD to head Cocoa Processing Company",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Ghana",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T10:22:21+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Ghana appoints former Tema Oil Refinery MD to head Cocoa Processing Company",
+        "url": "https://nairametrics.com/2026/12/06/ghana-appoints-former-tema-oil-refinery-md-to-head-cocoa-processing-company/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-4578b79f321176cf37d15e4f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why Spar scrapped its Spar2U app and started over",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T10:08:34+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Why Spar scrapped its Spar2U app and started over",
+        "url": "https://techcentral.co.za/why-spar-scrapped-spar2u-app-started-over/289133/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-e67c775905eac3181c6e97c4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Google, Mozilla move to ditch widely used encryption standard",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T10:06:28+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Google, Mozilla move to ditch widely used encryption standard",
+        "url": "https://techcentral.co.za/google-mozilla-ditch-p-256-encryption-nsa-warning/289141/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-9818d2f506ab1852b22e6dd1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Absa Bank Kenya Increases Employees With Disabilities by 56% in Inclusion Push",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T10:04:14+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Absa Bank Kenya Increases Employees With Disabilities by 56% in Inclusion Push",
+        "url": "https://techmoran.com/2026/12/06/absa-bank-kenya-increases-employees-with-disabilities-by-56-in-inclusion-push/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-eec205ab1fc2bc742595fd64",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T09:37:16+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC",
+        "url": "https://nairametrics.com/2026/12/06/sabotage-accounts-for-49-6-of-nigerias-357-oil-spills-in-2025-nuprc/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-d55948ac67a99d6a8d91c11e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How much it costs to travel out of Lagos this Christmas",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T08:14:30+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "How much it costs to travel out of Lagos this Christmas",
+        "url": "https://nairametrics.com/2026/12/06/how-much-it-costs-to-travel-out-of-lagos-this-christmas/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-b112f236a018f54d9562a587",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX equities investors pay more as share prices outrun earnings in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T07:29:31+00:00",
+    "collectedAt": "2026-12-06T16:32:50+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX equities investors pay more as share prices outrun earnings in 2026",
+        "url": "https://nairametrics.com/2026/12/06/ngx-equities-investors-pay-more-as-share-prices-outrun-earnings-in-2026/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "feed-313664ce0367291307d817d2",
     "kind": "syndicated",
     "status": "published",

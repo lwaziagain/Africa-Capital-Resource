@@ -2,34 +2,34 @@
   "sources": {
     "nairametrics-com": {
       "feed": "https://nairametrics.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
-      "etag": "W/\"2e08dadf8795413be77135d798be5ec0\"",
-      "lastModified": "Sun, 06 Dec 2026 07:04:37 GMT"
+      "etag": "W/\"81cc77d900e69625e9c8a3f3b2e67216\"",
+      "lastModified": "Sun, 06 Dec 2026 15:57:47 GMT"
     },
     "businesstech-co-za": {
-      "failures": 33
+      "failures": 34
     },
     "techcentral-co-za": {
       "feed": "https://techcentral.co.za/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
       "etag": "",
       "lastModified": ""
     },
     "techcabal-com": {
       "feed": "https://techcabal.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
-      "etag": "\"1f6f40ff22f024c5efb2a44eb7fbe308\"",
-      "lastModified": "Sat, 05 Dec 2026 15:38:47 GMT"
+      "etag": "\"daf9d481ea808360f66c3d18bce7f33f\"",
+      "lastModified": "Sun, 06 Dec 2026 14:18:06 GMT"
     },
     "techpoint-africa": {
-      "failures": 33
+      "failures": 34
     },
     "disruptafrica-com": {
       "feed": "https://disruptafrica.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
       "etag": "\"7f381a883f26a6d0851b7140db87a5af\"",
       "lastModified": "Sat, 05 Dec 2026 20:22:10 GMT"
@@ -37,15 +37,15 @@
     "itweb-co-za": {
       "failures": 0,
       "feed": "https://www.itweb.co.za/rss",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "etag": "",
       "lastModified": ""
     },
     "mybroadband-co-za": {
-      "failures": 33
+      "failures": 34
     },
     "dailyinvestor-com": {
-      "failures": 33
+      "failures": 34
     },
     "miningweekly-com": {
       "failures": 4
@@ -55,65 +55,65 @@
     },
     "miningmx-com": {
       "feed": "https://miningmx.com/atom/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
       "etag": "",
-      "lastModified": "Sun, 06 Dec 2026 06:52:54 GMT"
+      "lastModified": "Sun, 06 Dec 2026 16:30:11 GMT"
     },
     "bizcommunity-com": {
       "failures": 0,
       "feed": "https://www.bizcommunity.africa/rss/410/1/ct-1.html",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "etag": "",
-      "lastModified": "Sun, 06 Dec 2026 06:58:38 GMT"
+      "lastModified": "Sun, 06 Dec 2026 16:18:41 GMT"
     },
     "businessday-ng": {
       "feed": "https://businessday.ng/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
-      "etag": "\"62c18daa01908f736bc6ab73df4c01fc\"",
-      "lastModified": "Sun, 06 Dec 2026 06:56:33 GMT"
+      "etag": "\"16b5acc02ba0b8b49b1c5c97775c8f1e\"",
+      "lastModified": "Sun, 06 Dec 2026 15:53:56 GMT"
     },
     "businesspost-ng": {
       "failures": 0,
       "feed": "https://businesspost.ng/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
-      "etag": "\"6d538a64cf0d9b55209a5e1d29d08979\"",
-      "lastModified": "Sun, 06 Dec 2026 01:00:00 GMT"
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
+      "etag": "\"50abdc7fc592e1faef418a726d1cad6f\"",
+      "lastModified": "Sun, 06 Dec 2026 16:21:17 GMT"
     },
     "thebrief-com-na": {
-      "failures": 33
+      "failures": 34
     },
     "tanzaniainvest-com": {
       "feed": "https://www.tanzaniainvest.com/feed",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
-      "etag": "W/\"d0ef237e4d008b1c14d1fe3f5f562c78\"",
-      "lastModified": "Sun, 06 Dec 2026 02:14:00 GMT"
+      "etag": "W/\"f7db11f50e6a42d66129e5542b388de3\"",
+      "lastModified": "Sun, 06 Dec 2026 12:54:56 GMT"
     },
     "kenyanwallstreet-com": {
-      "failures": 33
+      "failures": 34
     },
     "techmoran-com": {
       "feed": "https://techmoran.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
-      "etag": "W/\"c1c8ed6949e93766ebdb5fac90866e0b\"",
-      "lastModified": "Sat, 05 Dec 2026 15:27:26 GMT"
+      "etag": "W/\"9ef5a03b7dcce400044de98285c8ba96\"",
+      "lastModified": "Sun, 06 Dec 2026 10:07:51 GMT"
     },
     "techweez-com": {
       "failures": 5
     },
     "techafricanews-com": {
       "feed": "https://techafricanews.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
       "etag": "\"c8570fd8016216c98f9bff02e0e1f46b\"",
       "lastModified": "Fri, 04 Dec 2026 10:52:18 GMT"
     },
     "africaprivateequitynews-com": {
       "feed": "https://africaprivateequitynews.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
       "etag": "\"4486ac9f3ebecbbaf00cde6e49bad928\"",
       "lastModified": "Fri, 01 Dec 2023 13:45:47 GMT"
@@ -121,16 +121,16 @@
     "cnbcafrica-com": {
       "failures": 0,
       "feed": "https://cms.cnbcafrica.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "etag": "\"c43042292257202d2f3a2b7565749eba\"",
       "lastModified": "Fri, 04 Dec 2026 14:24:09 GMT"
     },
     "dailynewsegypt-com": {
       "feed": "https://dailynewsegypt.com/feed/",
-      "lastSuccess": "2026-12-06T07:11:47+00:00",
+      "lastSuccess": "2026-12-06T16:32:50+00:00",
       "failures": 0,
-      "etag": "\"1f214467d54a165031e8c7d4c608cc18\"",
-      "lastModified": "Sun, 06 Dec 2026 05:50:45 GMT"
+      "etag": "\"f4fb10d63e5c5015443082d33979def1\"",
+      "lastModified": "Sun, 06 Dec 2026 11:33:08 GMT"
     }
   }
 }
