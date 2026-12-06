@@ -1,5 +1,382 @@
 [
   {
+    "id": "feed-313664ce0367291307d817d2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "crypto",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T07:04:37+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026",
+        "url": "https://nairametrics.com/2026/12/06/6-major-crypto-policies-that-redefined-nigerias-digital-asset-market-in-2026/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-d72d1c07ca5e3dff5a346799",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Canada sets 2027 study permit target at 403,000, cuts new student intake",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:56:33+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Canada sets 2027 study permit target at 403,000, cuts new student intake",
+        "url": "https://nairametrics.com/2026/12/06/canada-sets-2027-study-permit-target-at-403000-cuts-new-student-intake/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-472a3d3d456525a9852aac0c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Graduates must apply character, competence, and competitiveness towards entrepreneurship – Global entrepreneur at RSU lecture",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:56:33+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Graduates must apply character, competence, and competitiveness towards entrepreneurship – Global entrepreneur at RSU lecture",
+        "url": "https://businessday.ng/life/article/graduates-must-apply-character-competence-and-competitiveness-towards-entrepreneurship-global-entrepreneur-at-rsu-lecture/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-26e806377ffee1c34bfbe9ea",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Society of Lifestyle Medicine reveals why death by slumping is on the increase, and what to do",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:51:26+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Society of Lifestyle Medicine reveals why death by slumping is on the increase, and what to do",
+        "url": "https://businessday.ng/life/article/society-of-lifestyle-medicine-reveals-why-death-by-slumping-is-on-the-increase-and-what-to-do-2/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-3a9d054c39626be4353e0082",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rivers varsity launches practical town-gown initiative, unveils research magazine to deepen industry, alumni partnerships",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:44:52+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Rivers varsity launches practical town-gown initiative, unveils research magazine to deepen industry, alumni partnerships",
+        "url": "https://businessday.ng/life/article/rivers-varsity-launches-practical-town-gown-initiative-unveils-research-magazine-to-deepen-industry-alumni-partnerships/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-8ad45c3545b66b5f2d10d2bd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ethiopian Airlines, in first flight to Port Harcourt, reinforces mission to connect Africa with itself",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Ethiopia",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:38:53+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Ethiopian Airlines, in first flight to Port Harcourt, reinforces mission to connect Africa with itself",
+        "url": "https://businessday.ng/life/article/ethiopian-airlines-in-first-flight-to-port-harcourt-reinforces-mission-to-connect-africa-with-itself/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-25b058df6dc71b8e79ea2278",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:37:25+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
+        "url": "https://nairametrics.com/2026/12/06/delayed-vat-refunds-weigh-more-heavily-on-small-businesses-imf-study-finds/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-d6a028c238755843f8b8dac6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hypertension: PAMO Teaching Hospital makes grim discovery in Steel Village in Port Harcourt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:26:46+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Hypertension: PAMO Teaching Hospital makes grim discovery in Steel Village in Port Harcourt",
+        "url": "https://businessday.ng/life/article/hypertension-pamo-teaching-hospital-makes-grim-discovery-in-steel-village-in-port-harcourt/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-0b78aa39bbfe9a02dfd205d0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NESG: Nigerian businesses remain cautious ahead of 2027 elections despite festive demand",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T06:12:32+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NESG: Nigerian businesses remain cautious ahead of 2027 elections despite festive demand",
+        "url": "https://nairametrics.com/2026/12/06/nesg-nigerian-businesses-remain-cautious-ahead-of-2027-elections-despite-festive-demand/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-45fcbfdc83138c6a70f72712",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Africa accounts for 70% of World Bank’s private sector investment support",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T05:56:48+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Africa accounts for 70% of World Bank’s private sector investment support",
+        "url": "https://nairametrics.com/2026/12/06/africa-accounts-for-70-of-world-banks-private-sector-investment-support/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-dfdc27cea0e22f15a36482d9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Edita raises Morocco stake to 99% after buying Dislog’s share",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T05:50:45+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Edita raises Morocco stake to 99% after buying Dislog’s share",
+        "url": "https://dailynewsegypt.com/2026/12/06/edita-raises-morocco-stake-to-99-after-buying-dislogs-share/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-a3090db8fbcf3aeed7d4b554",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EU Ban on 34 Tanzania Airlines Remains in Place as Country Implements Aviation Safety Reforms",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T02:14:00+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "EU Ban on 34 Tanzania Airlines Remains in Place as Country Implements Aviation Safety Reforms",
+        "url": "https://www.tanzaniainvest.com/transport/airlines-eu-ban-safety-reforms-2026",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-9f5764468d9824fa600d18e7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Singapore’s Education Ecosystem: Strong Foundations, Global Performance and International Pathways",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T01:00:00+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Singapore’s Education Ecosystem: Strong Foundations, Global Performance and International Pathways",
+        "url": "https://businesspost.ng/media-outreach/singapores-education-ecosystem-strong-foundations-global-performance-and-international-pathways/",
+        "date": "2026-12-06",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "feed-0b4e5c34de22bbd7ab9c6ebf",
     "kind": "syndicated",
     "status": "published",
@@ -1218,6 +1595,35 @@
     ]
   },
   {
+    "id": "feed-2f4d16f3032cdd982a311e66",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "New Asia Forum Closes Inaugural Edition with Investor Interest Across a US$194 Billion Project Pipeline",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T10:00:00+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "New Asia Forum Closes Inaugural Edition with Investor Interest Across a US$194 Billion Project Pipeline",
+        "url": "https://businesspost.ng/media-outreach/new-asia-forum-closes-inaugural-edition-with-investor-interest-across-a-us194-billion-project-pipeline/",
+        "date": "2026-12-05",
+        "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
     "id": "feed-6281d852202c268294d03c71",
     "kind": "syndicated",
     "status": "published",
@@ -1330,6 +1736,35 @@
         "url": "https://businesspost.ng/education/prof-uchenna-uzo-to-succeed-prof-okonedo-as-pan-atlantic-university-vc/",
         "date": "2026-12-05",
         "checked": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "feed-e3d187bbda3dac08d16544e3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Philips smart lock DDL-507 brings facial recognition to Singapore homes, paired with the DDL-801 or DDL-621",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-06",
+    "eventDate": "",
+    "publishedAt": "2026-12-05T09:00:00+00:00",
+    "collectedAt": "2026-12-06T07:11:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Philips smart lock DDL-507 brings facial recognition to Singapore homes, paired with the DDL-801 or DDL-621",
+        "url": "https://businesspost.ng/media-outreach/philips-smart-lock-ddl-507-brings-facial-recognition-to-singapore-homes-paired-with-the-ddl-801-or-ddl-621/",
+        "date": "2026-12-05",
+        "checked": "2026-12-06"
       }
     ]
   },
