@@ -1355,7 +1355,7 @@
     "feed-2660134b9ce93d4608452130": "outside_freshness_window",
     "feed-6470dccda6da953a652302b8": "outside_freshness_window",
     "feed-8ad45c3545b66b5f2d10d2bd": "rejected",
-    "feed-45fcbfdc83138c6a70f72712": "attempted"
+    "feed-45fcbfdc83138c6a70f72712": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3270,8 +3270,8 @@
       "source_id": "nairametrics-com",
       "category": "banking",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004994",
       "actual_usd": "0.004994",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3293,7 +3293,8 @@
           "Freshness": 11.68,
           "Publisher already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-05T23:58:54.219758+00:00",
