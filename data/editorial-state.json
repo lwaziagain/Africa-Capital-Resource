@@ -1445,7 +1445,7 @@
     "feed-ec57df0059ddeea0d9bed3ad": "rejected",
     "feed-a6f8609da4a6b7d514f39f0b": "attempted",
     "feed-09440cdf80d4efb4f8448ded": "rejected",
-    "feed-4e287fe3c9679eaff45c101b": "attempted"
+    "feed-4e287fe3c9679eaff45c101b": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3573,8 +3573,8 @@
       "source_id": "nairametrics-com",
       "category": "infrastructure",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.036550",
       "actual_usd": "0.036550",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3602,7 +3602,8 @@
           "Freshness": 0.65,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-06T16:34:59.668184+00:00",
