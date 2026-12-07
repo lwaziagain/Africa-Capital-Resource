@@ -1503,7 +1503,7 @@
     "feed-b580210f26f214ca94faf95b": "outside_freshness_window",
     "feed-a4fd05319b355c81161caa4c": "outside_freshness_window",
     "feed-f21b7458016e6a01ac2b625f": "rejected",
-    "feed-a8a2e78443b7fd1ee97300da": "attempted"
+    "feed-a8a2e78443b7fd1ee97300da": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3709,8 +3709,8 @@
       "source_id": "techcabal-com",
       "category": "tech",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.00846",
       "actual_usd": "0.00846",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3732,7 +3732,8 @@
           "Freshness": 11.05,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-07T04:10:56.190238+00:00",
