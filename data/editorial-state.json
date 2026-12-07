@@ -3736,11 +3736,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-07T04:10:56.190238+00:00",
+  "last_run": "2026-12-07T16:05:36.428407+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "1.018662",
-  "daily_attempts": 4,
+  "month_accounted_usd": "1.064992",
+  "daily_attempts": 6,
   "selection_preview": [
     {
       "id": "feed-a8a2e78443b7fd1ee97300da",
