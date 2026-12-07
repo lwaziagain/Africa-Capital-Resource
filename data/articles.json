@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-352feebc17cea4f6c648e962",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s biggest firms record strongest profit in five years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T03:00:31+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s biggest firms record strongest profit in five years",
+        "url": "https://businessday.ng/companies/article/nigerias-biggest-firms-record-strongest-profit-in-five-years/",
+        "date": "2026-12-07",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "feed-5347fe5de7151ccb899a8706",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cement makers chase expansion despite weak capacity utilisation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T02:30:26+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Cement makers chase expansion despite weak capacity utilisation",
+        "url": "https://businessday.ng/pro/article/cement-makers-chase-expansion-despite-weak-capacity-utilisation/",
+        "date": "2026-12-07",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "feed-99fb8208a0370dde723f3718",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mounting pre-election court cases impede INEC planning, parties’ campaigns",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T02:15:01+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Mounting pre-election court cases impede INEC planning, parties’ campaigns",
+        "url": "https://businessday.ng/politics/article/mounting-pre-election-court-cases-impede-inec-planning-parties-campaigns/",
+        "date": "2026-12-07",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "feed-09440cdf80d4efb4f8448ded",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Weak business management limits Nigerian SMEs’ access to funding",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T02:12:51+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Weak business management limits Nigerian SMEs’ access to funding",
+        "url": "https://businessday.ng/financial-inclusion/article/weak-business-management-limits-nigerian-smes-access-to-funding/",
+        "date": "2026-12-07",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "feed-9cec4b874322ee2890803c0a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ESET and StarHub partner to enable Singapore SMEs strengthen their human layer of cybersecurity",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T02:00:00+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "ESET and StarHub partner to enable Singapore SMEs strengthen their human layer of cybersecurity",
+        "url": "https://businesspost.ng/media-outreach/eset-and-starhub-partner-to-enable-singapore-smes-strengthen-their-human-layer-of-cybersecurity/",
+        "date": "2026-12-07",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "feed-c75728b5c90ad500374d62f0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oldham, Li & Nie Launches Professional Executor Services Practice in Hong Kong",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T02:00:00+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Oldham, Li & Nie Launches Professional Executor Services Practice in Hong Kong",
+        "url": "https://businesspost.ng/media-outreach/oldham-li-nie-launches-professional-executor-services-practice-in-hong-kong/",
+        "date": "2026-12-07",
+        "checked": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "feed-07f16e5f7a9b290f0398355d",
     "kind": "syndicated",
     "status": "published",
@@ -1243,6 +1417,35 @@
         "url": "https://dailynewsegypt.com/2026/12/06/edita-raises-morocco-stake-to-99-after-buying-dislogs-share/",
         "date": "2026-12-06",
         "checked": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "feed-d5640f5e32e923c5d6ee85e4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CGTN’s four-part series “Amazing Anhui” explores the province’s innovation and culture",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-07",
+    "eventDate": "",
+    "publishedAt": "2026-12-06T03:00:00+00:00",
+    "collectedAt": "2026-12-07T04:09:14+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "CGTN’s four-part series “Amazing Anhui” explores the province’s innovation and culture",
+        "url": "https://businesspost.ng/media-outreach/cgtns-four-part-series-amazing-anhui-explores-the-provinces-innovation-and-culture/",
+        "date": "2026-12-06",
+        "checked": "2026-12-07"
       }
     ]
   },
