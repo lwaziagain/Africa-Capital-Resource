@@ -1,5 +1,1165 @@
 [
   {
+    "id": "feed-110d40996b57544421baeafc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Glencore targets March for Orion deal, bolstering US links",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Glencore targets March for Orion deal, bolstering US links",
+        "url": "https://miningmx.com/2026-12-07-glencore-targets-march-for-orion-deal-bolstering-us-links",
+        "date": "",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-34613370fa5454e9abb905f3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Glencore ups marketing earnings 10% as disruption continues",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Glencore ups marketing earnings 10% as disruption continues",
+        "url": "https://miningmx.com/2026-12-07-glencore-ups-marketing-earnings-10-as-disruption-continues",
+        "date": "",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-7ebd025bebbfd39ea5ff0251",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Polish billionaire bets $450m on Namibia gold expansion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Namibia",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Polish billionaire bets $450m on Namibia gold expansion",
+        "url": "https://miningmx.com/2026-12-07-polish-billionaire-bets-450m-on-namibia-gold-expansion",
+        "date": "",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-a65ac4841485ea20acae94b2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Militants used huge car bomb in mine attack",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Militants used huge car bomb in mine attack",
+        "url": "https://miningmx.com/2026-12-07-militants-used-huge-car-bomb-in-mine-attack",
+        "date": "",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-87afaa34bfa97bf6892a9c6d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gold heading back to $4,000/oz in 2027 amid turmoil",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Gold heading back to $4,000/oz in 2027 amid turmoil",
+        "url": "https://miningmx.com/news/2026-12-03-gold-heading-back-to-4-000-oz-amid-war-and-inflation",
+        "date": "",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-2579d516f83d2777c1349ba9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oil Market Slides 2% on Supply Surplus Concerns",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T04:38:37+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Oil Market Slides 2% on Supply Surplus Concerns",
+        "url": "https://businesspost.ng/economy/oil-market-slides-2-on-supply-surplus-concerns/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-437c0504ee0fca04a03dd862",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Non-crude exports lose momentum as oil reclaims majority share of earnings",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T03:10:52+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Non-crude exports lose momentum as oil reclaims majority share of earnings",
+        "url": "https://businessday.ng/business-economy/article/non-crude-exports-lose-momentum-as-crude-oil-reclaims-majority-share-of-earnings/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-04241e15fe004d11fea94b96",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "WORLD IN BRIEF: Nvidia shares fall over filing delay, Trump approval holds at 32%, UN seeks $37bn for 2027 aid and other stories",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T03:00:20+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "WORLD IN BRIEF: Nvidia shares fall over filing delay, Trump approval holds at 32%, UN seeks $37bn for 2027 aid and other stories",
+        "url": "https://businessday.ng/africa/article/world-in-brief-nvidia-shares-fall-over-filing-delay-trump-approval-holds-at-32-un-seeks-37bn-for-2027-aid-and-other-stories/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-689b8b01b6d227f8cd910fb0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria turns to producer price index to guide interest rate decisions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T03:00:13+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria turns to producer price index to guide interest rate decisions",
+        "url": "https://businessday.ng/business-economy/article/nigeria-plans-producer-price-index-to-guide-interest-rate-decisions/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-8b92b58a56b54ac5c56c82f2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tanzania Calls for Development Partnerships to Mobilise Private Capital for Vision 2050",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T02:47:00+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Tanzania Calls for Development Partnerships to Mobilise Private Capital for Vision 2050",
+        "url": "https://www.tanzaniainvest.com/economy/vision-2050-development-partners-private-capital",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-503cac11a33a9465a28db54d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Funding, imports threaten 70% local production target, $2bn drug market expansion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T02:45:36+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Funding, imports threaten 70% local production target, $2bn drug market expansion",
+        "url": "https://businessday.ng/news/article/funding-imports-threaten-70-local-production-target-2bn-drug-market-expansion/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-a232c6d42d784a82bf71ce06",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN faces record December OMO maturities of N12.26trn",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T02:30:01+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "CBN faces record December OMO maturities of N12.26trn",
+        "url": "https://businessday.ng/business-economy/article/cbn-faces-record-december-omo-maturities-of-n12-26trn/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-3607c2dacf052dca3135082c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Financial Inclusion Reaches 81% Among Tanzania’s 5.76 Million Small Business Owners, but Only 5% Use Formal Credit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T02:10:00+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Financial Inclusion Reaches 81% Among Tanzania’s 5.76 Million Small Business Owners, but Only 5% Use Formal Credit",
+        "url": "https://www.tanzaniainvest.com/finance/fsdt-finscope-msme-2026",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-a4f33989987201e3764408c3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nuna Celebrates the Launch of VIAA™ cabn with #OnBoardWithNuna in Hokkaido",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T02:00:00+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nuna Celebrates the Launch of VIAA™ cabn with #OnBoardWithNuna in Hokkaido",
+        "url": "https://businesspost.ng/media-outreach/nuna-celebrates-the-launch-of-viaa-cabn-with-onboardwithnuna-in-hokkaido/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-67d9c49653b57d1ffdcec117",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Man Fu Yuan Showcases Artisanal Cantonese Craftsmanship with Elevated Weekend Dim Sum Dining in Singapore",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T01:00:00+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Man Fu Yuan Showcases Artisanal Cantonese Craftsmanship with Elevated Weekend Dim Sum Dining in Singapore",
+        "url": "https://businesspost.ng/media-outreach/man-fu-yuan-showcases-artisanal-cantonese-craftsmanship-with-elevated-weekend-dim-sum-dining-in-singapore/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-98937866e5c65668a92ea0b4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Farmsky Wins Latitude59 Pitch Competition to Represent Kenya in Tallinn, Estonia",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T00:17:59+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Farmsky Wins Latitude59 Pitch Competition to Represent Kenya in Tallinn, Estonia",
+        "url": "https://techmoran.com/2026/12/08/farmsky-wins-latitude59-pitch-competition-to-represent-kenya-in-tallinn-estonia/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-045a4dcb1daf548ea565ec15",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CA Accelerates Universal Service Fund-Funded Mobile Network Expansion in Garissa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-08T00:00:47+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "CA Accelerates Universal Service Fund-Funded Mobile Network Expansion in Garissa",
+        "url": "https://techmoran.com/2026/12/08/ca-accelerates-universal-service-fund-funded-mobile-network-expansion-in-garissa/",
+        "date": "2026-12-08",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-f3d9880c123adfd998f5ef19",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s chemical, fertiliser exports exceed $11bn, target $12bn by year-end",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T21:08:48+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s chemical, fertiliser exports exceed $11bn, target $12bn by year-end",
+        "url": "https://dailynewsegypt.com/2026/12/07/egypts-chemical-fertiliser-exports-exceed-11bn-target-12bn-by-year-end/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-0230acb8dda0798d727271a7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CIB leads seven-bank consortium in EGP 10.02bn loan to Kased Kheir",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T21:08:42+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "CIB leads seven-bank consortium in EGP 10.02bn loan to Kased Kheir",
+        "url": "https://dailynewsegypt.com/2026/12/07/cib-leads-seven-bank-consortium-in-egp-10-02bn-loan-to-kased-kheir/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-d79bd78e99575b05be8a6080",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenya’s Qhala Trust Selected for OpenAI Foundation’s $100 Million AI Initiative",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T20:56:08+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Kenya’s Qhala Trust Selected for OpenAI Foundation’s $100 Million AI Initiative",
+        "url": "https://techmoran.com/2026/12/07/kenyas-qhala-trust-selected-for-openai-foundations-100-million-ai-initiative/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-555fd50e8b66685c4184f56d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi inaugurates upgraded Sokhna Port as Egypt invests EGP 2trn in transport infrastructure",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T20:21:39+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi inaugurates upgraded Sokhna Port as Egypt invests EGP 2trn in transport infrastructure",
+        "url": "https://dailynewsegypt.com/2026/12/07/al-sisi-inaugurates-upgraded-sokhna-port-as-egypt-invests-egp-2trn-in-transport-infrastructure/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-4e0cba91fe9ed1368bcb0a15",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dsquares acquires Tech Khana to strengthen AI-powered loyalty platforms",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T20:15:40+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Dsquares acquires Tech Khana to strengthen AI-powered loyalty platforms",
+        "url": "https://dailynewsegypt.com/2026/12/07/dsquares-acquires-tech-khana-to-strengthen-ai-powered-loyalty-platforms/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-be622707ce740a6f558fcc7a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tanzania Financial Markets Week to 4 December 2026: Treasury Bill Auction Undersubscribed by TZS 257.70 billion, Shilling at TZS 2,681.33/USD",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T20:05:11+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Tanzania Financial Markets Week to 4 December 2026: Treasury Bill Auction Undersubscribed by TZS 257.70 billion, Shilling at TZS 2,681.33/USD",
+        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-4-december-2026",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-4f2392a27ae5196530249e83",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Government explores ways to maximise returns from NIB assets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T19:32:01+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Government explores ways to maximise returns from NIB assets",
+        "url": "https://dailynewsegypt.com/2026/12/07/government-explores-ways-to-maximise-returns-from-nib-assets/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-94e25a6ebf1ae6469290fb09",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt seeks Japanese partnerships to localise energy storage, advanced technologies",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T19:23:47+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt seeks Japanese partnerships to localise energy storage, advanced technologies",
+        "url": "https://dailynewsegypt.com/2026/12/07/egypt-seeks-japanese-partnerships-to-localise-energy-storage-advanced-technologies/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-40cc4d15535f8c96d0a0c58f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cleopatra Group, KidZania to launch Middle East’s first KidZania 5.0 city in Egypt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T19:20:05+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cleopatra Group, KidZania to launch Middle East’s first KidZania 5.0 city in Egypt",
+        "url": "https://dailynewsegypt.com/2026/12/07/cleopatra-group-kidzania-to-launch-middle-easts-first-kidzania-5-0-city-in-egypt/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-c7db45187480c3239f7d66ee",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt targets 15 markets through machinery, equipment buyers’ mission",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T19:16:02+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt targets 15 markets through machinery, equipment buyers’ mission",
+        "url": "https://dailynewsegypt.com/2026/12/07/egypt-targets-15-markets-through-machinery-equipment-buyers-mission/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-d318200b81a4c4f80de19008",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ETA to continue distributing Tax Excellence Cards next week",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T19:11:19+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "ETA to continue distributing Tax Excellence Cards next week",
+        "url": "https://dailynewsegypt.com/2026/12/07/eta-to-continue-distributing-tax-excellence-cards-next-week/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-c84bd4a73d0b72ce36e2317e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Guira Developments partners with IHG to launch Vignette Collection hotel near Giza Pyramids",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T19:08:08+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Guira Developments partners with IHG to launch Vignette Collection hotel near Giza Pyramids",
+        "url": "https://dailynewsegypt.com/2026/12/07/guira-developments-partners-with-ihg-to-launch-vignette-collection-hotel-near-giza-pyramids/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-53d2b77da64e4cee4d4be171",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Debt Crisis: Oyedele explains why FG gets less than 40% of federation revenue",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T18:23:46+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Debt Crisis: Oyedele explains why FG gets less than 40% of federation revenue",
+        "url": "https://nairametrics.com/2026/12/07/debt-crisis-oyedele-explains-why-fg-gets-less-than-40-of-federation-revenue/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-745ae8398b7e87281a33d5c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX sell-off wipes out N4.26 trillion, MTN and energy stocks lead losses",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T18:20:59+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX sell-off wipes out N4.26 trillion, MTN and energy stocks lead losses",
+        "url": "https://nairametrics.com/2026/12/07/ngx-sell-off-wipes-out-n4-26-trillion-mtn-and-energy-stocks-lead-losses/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-b5afeda51ab6239b8e9f20c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BREAKING: Nigeria’s trade surplus rises 63.42% to N9.57 trillion in Q3 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T18:18:19+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "BREAKING: Nigeria’s trade surplus rises 63.42% to N9.57 trillion in Q3 2026",
+        "url": "https://nairametrics.com/2026/12/07/nigerias-trade-surplus-rises-63-42-to-n9-57-trillion-in-q3-2026/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-d2c53ce7bb8873cae0bf0d05",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Iran-US Conflict Grew Nigeria’s Oil Output to $45.1bn in 10 Months",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T17:06:18+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "How Iran-US Conflict Grew Nigeria’s Oil Output to $45.1bn in 10 Months",
+        "url": "https://businesspost.ng/economy/how-iran-us-conflict-grew-nigerias-oil-output-to-45-1bn-in-10-months/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-dce03c8db15e7db568544c0b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "What it costs Nigerian businesses to build around infrastructure gaps",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T17:05:26+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "What it costs Nigerian businesses to build around infrastructure gaps",
+        "url": "https://techcabal.com/2026/12/07/nigerian-businesses-infrastructure-gaps/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-fc6ec3ecf105eab7c5ea1345",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Senegalese, Ghanaian Exhibitors Gear up for Ecobank Adire Lagos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T16:30:35+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Senegalese, Ghanaian Exhibitors Gear up for Ecobank Adire Lagos",
+        "url": "https://businesspost.ng/showbiz/senegalese-ghanaian-exhibitors-gear-up-for-ecobank-adire-lagos/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-9a5b86d1562a4133a5503e50",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FATF: AGF launches Nigeria’s Trust Registration Portal to prevent money laundering",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T16:27:15+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FATF: AGF launches Nigeria’s Trust Registration Portal to prevent money laundering",
+        "url": "https://nairametrics.com/2026/12/07/fatf-agf-launches-nigerias-trust-registration-portal-to-prevent-money-laundering/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-2c9baa5857569394bcbabf6a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "University of Birmingham to Kick Off AI, Digital Media Courses in Nigeria 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T16:18:15+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "University of Birmingham to Kick Off AI, Digital Media Courses in Nigeria 2027",
+        "url": "https://businesspost.ng/education/university-of-birmingham-to-kick-off-ai-digital-media-courses-in-nigeria-2027/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-7e26764dcfb32f015d92e268",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "UBA Wins Bank of the Year in Chad, Mali, Three Others at 2026 Banker Awards",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T16:12:55+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "UBA Wins Bank of the Year in Chad, Mali, Three Others at 2026 Banker Awards",
+        "url": "https://businesspost.ng/banking/uba-wins-bank-of-the-year-in-chad-mali-three-others-at-2026-banker-awards/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-9f2ae967757bad65e05075af",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Enviable Group sets 10-year vision for African expansion, industrial growth",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T16:08:39+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Enviable Group sets 10-year vision for African expansion, industrial growth",
+        "url": "https://nairametrics.com/2026/12/07/enviable-group-sets-10-year-vision-for-african-expansion-industrial-growth/",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "feed-a7efe26c2b5de0537c42b3a7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mbeya Cement Launches TZS 400B Expansion to Raise Annual Capacity to 1.6 Million Tonnes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-08",
+    "eventDate": "",
+    "publishedAt": "2026-12-07T16:06:20+00:00",
+    "collectedAt": "2026-12-08T04:56:24+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Mbeya Cement Launches TZS 400B Expansion to Raise Annual Capacity to 1.6 Million Tonnes",
+        "url": "https://www.tanzaniainvest.com/construction/mbeya-cement-expansion-clinker-plant",
+        "date": "2026-12-07",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  {
     "id": "feed-3241df5805a86b8504ffb3d3",
     "kind": "syndicated",
     "status": "published",

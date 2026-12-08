@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T16:04:40.140471+00:00",
+  "checkedAt": "2026-12-08T04:57:11.196739+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
     },
-    "https://techmoran.com/2026/12/07/safaricom-gopay-bring-m-pesa-fare-tracking-to-matatu-owners-drivers-and-saccos/": {
+    "https://techmoran.com/2026/12/08/farmsky-wins-latitude59-pitch-competition-to-represent-kenya-in-tallinn-estonia/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
     },
-    "https://techmoran.com/2026/12/06/absa-bank-kenya-increases-employees-with-disabilities-by-56-in-inclusion-push/": {
+    "https://techmoran.com/2026/12/08/ca-accelerates-universal-service-fund-funded-mobile-network-expansion-in-garissa/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
     },
-    "https://dailynewsegypt.com/2026/12/06/egypt-offers-1153-industrial-land-plots-across-23-governorates-under-flexible-payment-systems/": {
+    "https://dailynewsegypt.com/2026/12/07/spinneys-opens-36th-store-in-egypt-as-strong-sales-growth-powers-its-expansion/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/06/tld-delivers-650-units-in-2026-targets-egp-30bn-investment-portfolio-by-2030/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/07/egypt-ranks-among-germanys-top-three-regional-partners-as-skilled-labour-ties-grow-ambassador-schulz/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
     },
     "https://dailynewsegypt.com/2026/12/06/cbe-launches-second-version-of-egyptian-financial-cybersecurity-framework/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/06/al-sisi-reviews-plan-to-reduce-budget-sector-debt-to-69-5-of-gdp-by-2030/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
     },
     "https://dailynewsegypt.com/2026/12/06/cubic-and-ldc-launch-sovereign-ai-platform-for-egyptian-banks-and-insurers/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/05/mi6-chief-warns-of-difficult-times-ahead-as-ai-speeds-up-conflict/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/05/planning-minister-discusses-cooperation-with-gggi-on-green-finance-investment/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/05/al-sisi-and-irelands-martin-discuss-recruiting-trained-egyptian-workers/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-07T16:04:40.140471+00:00"
+      "observedAt": "2026-12-08T04:57:11.196739+00:00"
     }
   }
 }
