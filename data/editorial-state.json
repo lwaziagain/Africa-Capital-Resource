@@ -1503,7 +1503,31 @@
     "feed-b580210f26f214ca94faf95b": "outside_freshness_window",
     "feed-a4fd05319b355c81161caa4c": "outside_freshness_window",
     "feed-f21b7458016e6a01ac2b625f": "rejected",
-    "feed-a8a2e78443b7fd1ee97300da": "rejected"
+    "feed-a8a2e78443b7fd1ee97300da": "rejected",
+    "feed-d5640f5e32e923c5d6ee85e4": "outside_freshness_window",
+    "feed-a3090db8fbcf3aeed7d4b554": "outside_freshness_window",
+    "feed-9f5764468d9824fa600d18e7": "outside_freshness_window",
+    "feed-0b4e5c34de22bbd7ab9c6ebf": "outside_freshness_window",
+    "feed-c6e46634bf8cc1066098b524": "outside_freshness_window",
+    "feed-09331903ff47b125fe6af2ce": "outside_freshness_window",
+    "feed-59a2d6bf0834cc9792356139": "outside_freshness_window",
+    "feed-1d9a89fe36b4807340d086b2": "outside_freshness_window",
+    "feed-87c1367f335253e5e6e8437a": "outside_freshness_window",
+    "feed-3026ad53480b6c682043ba2d": "outside_freshness_window",
+    "feed-bbc2d0fbb75ec7e59edc2ea3": "outside_freshness_window",
+    "feed-3e2cfd79d969b577661640de": "outside_freshness_window",
+    "feed-38f3439a9c3602a38592558a": "outside_freshness_window",
+    "feed-dfb1c9bc3c5629d55f2b90cf": "outside_freshness_window",
+    "feed-fa96aa6770fcc04676bc02a6": "outside_freshness_window",
+    "feed-a989d0d89d5c893cc809724e": "outside_freshness_window",
+    "feed-b9906e03f2cd52d82b3fb4fd": "outside_freshness_window",
+    "feed-baeb949fd6ec87e85bf6abee": "outside_freshness_window",
+    "feed-03fdf3dc0f50209f6e3f216d": "outside_freshness_window",
+    "feed-02963473d3648a01ec6fe068": "outside_freshness_window",
+    "feed-31cd5f108a2eef6940e87927": "outside_freshness_window",
+    "feed-fdd3b2523d20e48a85c2b9b5": "outside_freshness_window",
+    "feed-1bd05598044bf53fdef80bb0": "outside_freshness_window",
+    "feed-555fd50e8b66685c4184f56d": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2804,7 +2828,8 @@
     "09440cdf80d4efb4f8448ded19b60fff3b5dfd75ed1ade05af5b17e397c47b52",
     "4e287fe3c9679eaff45c101bff90df725b6db1d4f8b84991c70d8de6bb19f4b4",
     "f21b7458016e6a01ac2b625f8e753eb072bf7465000d54c26e3d7032a2933e2b",
-    "a8a2e78443b7fd1ee97300da8310f033f2f8dab75414c96dac7aac48443f220d"
+    "a8a2e78443b7fd1ee97300da8310f033f2f8dab75414c96dac7aac48443f220d",
+    "555fd50e8b66685c4184f56d13257deacdbdecedbe9c542ce2437c6ee2098e74"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -3734,6 +3759,29 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-555fd50e8b66685c4184f56d": {
+      "started_at": "2026-12-08T04:57:26.814693+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "infrastructure",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-555fd50e8b66685c4184f56d",
+        "version": "interest-popularity-v2",
+        "score": 63.85,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 9.85
+        }
+      }
     }
   },
   "last_run": "2026-12-07T16:05:36.428407+00:00",
@@ -3743,60 +3791,67 @@
   "daily_attempts": 6,
   "selection_preview": [
     {
-      "id": "feed-a8a2e78443b7fd1ee97300da",
+      "id": "feed-555fd50e8b66685c4184f56d",
       "version": "interest-popularity-v2",
-      "score": 43.05,
+      "score": 63.85,
       "signals": {
         "Investment, funding or ownership change": 18,
+        "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
-        "Freshness": 11.05,
-        "Country already attempted today": -4
+        "Freshness": 9.85
       }
     },
     {
-      "id": "feed-bbc2d0fbb75ec7e59edc2ea3",
+      "id": "feed-689b8b01b6d227f8cd910fb0",
       "version": "interest-popularity-v2",
-      "score": 30.46,
+      "score": 53.51,
+      "signals": {
+        "Household or economy-wide impact": 24,
+        "Explicit African relevance": 18,
+        "Freshness": 11.51
+      }
+    },
+    {
+      "id": "feed-840436269c6bf534d36a6657",
+      "version": "interest-popularity-v2",
+      "score": 39.64,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 0.46,
-        "Listed as popular by the publisher": 18,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -2
+        "Freshness": 3.64,
+        "Listed as popular by the publisher": 18
       },
       "popularity": {
         "sourceId": "dailynewsegypt-com",
         "listUrl": "https://dailynewsegypt.com/",
         "label": "Most Popular in This Month",
-        "observedAt": "2026-12-07T16:04:40.140471+00:00"
+        "observedAt": "2026-12-08T04:57:11.196739+00:00"
       }
     },
     {
-      "id": "feed-3ba467560c431d9146a5a88d",
+      "id": "feed-4e0cba91fe9ed1368bcb0a15",
       "version": "interest-popularity-v2",
-      "score": 29.87,
-      "signals": {
-        "Jobs, losses or service disruption": 20,
-        "Freshness": 9.87
-      }
-    },
-    {
-      "id": "feed-9140cc30b5be4f3712d5e874",
-      "version": "interest-popularity-v2",
-      "score": 29.55,
+      "score": 37.83,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 11.55
+        "Reported concrete development": 10,
+        "Freshness": 9.83
       }
     },
     {
-      "id": "feed-b48856d220693143df7736be",
+      "id": "feed-aa99ff8218f73c1cee1b806a",
       "version": "interest-popularity-v2",
-      "score": 26.55,
+      "score": 37.43,
       "signals": {
-        "Essential services or productive capacity": 18,
-        "Freshness": 10.55,
-        "Topic already attempted today": -2
+        "Household or economy-wide impact": 24,
+        "Freshness": 3.43,
+        "Listed as popular by the publisher": 18,
+        "Tentative development or forecast": -8
+      },
+      "popularity": {
+        "sourceId": "dailynewsegypt-com",
+        "listUrl": "https://dailynewsegypt.com/",
+        "label": "Most Popular in This Month",
+        "observedAt": "2026-12-08T04:57:11.196739+00:00"
       }
     }
   ]
