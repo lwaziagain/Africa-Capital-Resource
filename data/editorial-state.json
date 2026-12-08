@@ -1565,7 +1565,8 @@
     "feed-d6a028c238755843f8b8dac6": "outside_freshness_window",
     "feed-0b78aa39bbfe9a02dfd205d0": "outside_freshness_window",
     "feed-dfdc27cea0e22f15a36482d9": "outside_freshness_window",
-    "feed-832d6f742da700da032e1047": "rejected"
+    "feed-832d6f742da700da032e1047": "rejected",
+    "feed-1dd567795ba823c8510dbad8": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3908,19 +3909,6 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-832d6f742da700da032e1047",
-      "version": "interest-popularity-v2",
-      "score": 59.91,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 10.91,
-        "Country already attempted today": -2
-      }
-    },
-    {
       "id": "feed-1dd567795ba823c8510dbad8",
       "version": "interest-popularity-v2",
       "score": 57.02,
@@ -3944,24 +3932,34 @@
     {
       "id": "feed-05f57364836f6d2a9c23e888",
       "version": "interest-popularity-v2",
-      "score": 44.54,
+      "score": 42.54,
       "signals": {
         "Company performance or market movement": 12,
         "Explicit African relevance": 18,
         "Cross-border reach": 6,
         "Freshness": 10.54,
-        "Country already attempted today": -2
+        "Country already attempted today": -4
       }
     },
     {
       "id": "feed-d2f1ab2a02f8caf7cc3a6463",
       "version": "interest-popularity-v2",
-      "score": 43.97,
+      "score": 41.97,
       "signals": {
         "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
         "Freshness": 9.97,
-        "Country already attempted today": -2
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-6399d8eedf9fa67d02c04611",
+      "version": "interest-popularity-v2",
+      "score": 38.51,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Reported concrete development": 10,
+        "Freshness": 10.51
       }
     }
   ]
