@@ -1565,7 +1565,7 @@
     "feed-d6a028c238755843f8b8dac6": "outside_freshness_window",
     "feed-0b78aa39bbfe9a02dfd205d0": "outside_freshness_window",
     "feed-dfdc27cea0e22f15a36482d9": "outside_freshness_window",
-    "feed-832d6f742da700da032e1047": "attempted"
+    "feed-832d6f742da700da032e1047": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3872,8 +3872,8 @@
       "source_id": "businesspost-ng",
       "category": "startups",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.020222",
       "actual_usd": "0.020222",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3897,7 +3897,8 @@
           "Freshness": 10.91,
           "Country already attempted today": -2
         }
-      }
+      },
+      "reason": "Event date is future or too old for automatic reporting."
     }
   },
   "last_run": "2026-12-08T04:58:00.358356+00:00",
