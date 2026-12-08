@@ -1566,7 +1566,8 @@
     "feed-0b78aa39bbfe9a02dfd205d0": "outside_freshness_window",
     "feed-dfdc27cea0e22f15a36482d9": "outside_freshness_window",
     "feed-832d6f742da700da032e1047": "rejected",
-    "feed-1dd567795ba823c8510dbad8": "source_unavailable_or_insufficient"
+    "feed-1dd567795ba823c8510dbad8": "source_unavailable_or_insufficient",
+    "feed-8acecf58bb4cb92bdb4bd692": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -2870,7 +2871,8 @@
     "a8a2e78443b7fd1ee97300da8310f033f2f8dab75414c96dac7aac48443f220d",
     "555fd50e8b66685c4184f56d13257deacdbdecedbe9c542ce2437c6ee2098e74",
     "689b8b01b6d227f8cd910fb063d3d4e4d10df343df33bfb32cd36fbfd484dc07",
-    "832d6f742da700da032e104748463259caff2a25d72244e3e2ea8b68187a6a67"
+    "832d6f742da700da032e104748463259caff2a25d72244e3e2ea8b68187a6a67",
+    "8acecf58bb4cb92bdb4bd692e4ae2e8c2e4792e81214a896a19095a4fae7c287"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -3900,6 +3902,28 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-8acecf58bb4cb92bdb4bd692": {
+      "started_at": "2026-12-08T16:30:55.230621+00:00",
+      "source_id": "nairametrics-com",
+      "category": "banking",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-8acecf58bb4cb92bdb4bd692",
+        "version": "interest-popularity-v2",
+        "score": 46.17,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 10.17
+        }
+      }
     }
   },
   "last_run": "2026-12-08T04:58:00.358356+00:00",
@@ -3908,17 +3932,6 @@
   "month_accounted_usd": "1.101446",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-1dd567795ba823c8510dbad8",
-      "version": "interest-popularity-v2",
-      "score": 57.02,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Freshness": 11.02
-      }
-    },
     {
       "id": "feed-8acecf58bb4cb92bdb4bd692",
       "version": "interest-popularity-v2",
@@ -3960,6 +3973,16 @@
         "Essential services or productive capacity": 18,
         "Reported concrete development": 10,
         "Freshness": 10.51
+      }
+    },
+    {
+      "id": "feed-e75055699e11afa396c1c971",
+      "version": "interest-popularity-v2",
+      "score": 37.53,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Reported concrete development": 10,
+        "Freshness": 9.53
       }
     }
   ]
