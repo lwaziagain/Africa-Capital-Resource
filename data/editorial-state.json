@@ -1527,7 +1527,7 @@
     "feed-31cd5f108a2eef6940e87927": "outside_freshness_window",
     "feed-fdd3b2523d20e48a85c2b9b5": "outside_freshness_window",
     "feed-1bd05598044bf53fdef80bb0": "outside_freshness_window",
-    "feed-555fd50e8b66685c4184f56d": "attempted"
+    "feed-555fd50e8b66685c4184f56d": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3765,8 +3765,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "infrastructure",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004454",
       "actual_usd": "0.004454",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -3788,7 +3788,8 @@
           "Explicit African relevance": 18,
           "Freshness": 9.85
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-07T16:05:36.428407+00:00",
