@@ -1689,7 +1689,7 @@
     "feed-352feebc17cea4f6c648e962": "outside_freshness_window",
     "feed-5347fe5de7151ccb899a8706": "outside_freshness_window",
     "feed-99fb8208a0370dde723f3718": "outside_freshness_window",
-    "feed-c341b9c84e998b8ff31f770f": "attempted"
+    "feed-c341b9c84e998b8ff31f770f": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4112,8 +4112,8 @@
       "source_id": "disruptafrica-com",
       "category": "startups",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.028434",
       "actual_usd": "0.028434",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -4142,7 +4142,8 @@
           "Quantified financial development": 5,
           "Freshness": 10.58
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-08T16:31:47.296799+00:00",
