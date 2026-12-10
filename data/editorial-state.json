@@ -4307,11 +4307,11 @@
       "reason": "Draft contains a long verbatim source passage."
     }
   },
-  "last_run": "2026-12-09T14:41:55.776049+00:00",
+  "last_run": "2026-12-10T05:39:00.262309+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "1.652704",
-  "daily_attempts": 3,
+  "month_accounted_usd": "1.686142",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-2c842c2c75e3442fffd0310d",
