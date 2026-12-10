@@ -4275,7 +4275,7 @@
       "country": "Kenya",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.014328",
+      "actual_usd": "0.026922",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -4285,10 +4285,13 @@
           "output_tokens": 1033
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.012594",
+          "input_tokens": 2897,
+          "output_tokens": 680
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-2c842c2c75e3442fffd0310d",
         "version": "interest-popularity-v2",
