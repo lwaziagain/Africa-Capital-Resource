@@ -1743,7 +1743,8 @@
     "feed-3cfcc15985997255766c4316": "outside_freshness_window",
     "feed-b4c9bc197390e76f612e62ea": "outside_freshness_window",
     "feed-684844fad2358c70ba0a4370": "outside_freshness_window",
-    "feed-fc577801d67346da2d63c39b": "rejected"
+    "feed-fc577801d67346da2d63c39b": "rejected",
+    "feed-2c842c2c75e3442fffd0310d": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3052,7 +3053,8 @@
     "d500af14088df72544dbb6ff722bcf9e44230dfb819a3532662da1f8fe85646f",
     "c341b9c84e998b8ff31f770f14d9164bd73a1c28972d31ddd1d4ce2f917de680",
     "6108bde4a22c111027f5fb44d3f00a3735402ed81140d54187b3ce8785a34c79",
-    "fc577801d67346da2d63c39b0a74538465586a906482de107e18d1d9eebb20e6"
+    "fc577801d67346da2d63c39b0a74538465586a906482de107e18d1d9eebb20e6",
+    "2c842c2c75e3442fffd0310d82f0d280939700cbccf44a903b3ea63a6b200b22"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -4265,6 +4267,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-2c842c2c75e3442fffd0310d": {
+      "started_at": "2026-12-10T05:38:32.214475+00:00",
+      "source_id": "nairametrics-com",
+      "category": "banking",
+      "country": "Kenya",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-2c842c2c75e3442fffd0310d",
+        "version": "interest-popularity-v2",
+        "score": 54.5,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Quantified financial development": 5,
+          "Freshness": 3.5
+        }
+      }
     }
   },
   "last_run": "2026-12-09T14:41:55.776049+00:00",
@@ -4273,19 +4299,6 @@
   "month_accounted_usd": "1.652704",
   "daily_attempts": 3,
   "selection_preview": [
-    {
-      "id": "feed-fc577801d67346da2d63c39b",
-      "version": "interest-popularity-v2",
-      "score": 78.41,
-      "signals": {
-        "Jobs, losses or service disruption": 20,
-        "Investment, funding or ownership change": 16,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 9.41
-      }
-    },
     {
       "id": "feed-2c842c2c75e3442fffd0310d",
       "version": "interest-popularity-v2",
@@ -4332,6 +4345,16 @@
         "Jobs, losses or service disruption": 20,
         "Explicit African relevance": 18,
         "Freshness": 7.57
+      }
+    },
+    {
+      "id": "feed-bff6e03dabf309e9c5fda7bb",
+      "version": "interest-popularity-v2",
+      "score": 45.29,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 9.29
       }
     }
   ]
