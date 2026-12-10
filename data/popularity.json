@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T14:40:52.617195+00:00",
+  "checkedAt": "2026-12-10T05:38:16.785445+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
+    },
+    "https://techmoran.com/2026/12/09/kcb-commits-ksh-8-billion-to-kenyas-matatu-saccos-in-ev-push/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
     },
     "https://techmoran.com/2026/12/09/tlcom-promotes-andreata-muforo-to-co-managing-partner/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
     },
-    "https://techmoran.com/2026/12/09/safaricoms-hook-targets-kenyas-next-generation-of-music-and-performing-arts-talent/": {
-      "sourceId": "techmoran-com",
-      "listUrl": "https://techmoran.com/",
-      "label": "Most Popular",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
+    "https://dailynewsegypt.com/2026/12/09/opinion-addis-ababa-and-playing-with-fire-in-the-horn-of-africa/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/09/parkside-developments-launches-egp-2-8bn-canopy-project-in-new-zayed/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/09/opinion-ireland-the-culture-we-know-without-knowing-it/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
     },
     "https://dailynewsegypt.com/2026/12/08/fra-eases-conversion-rules-for-real-estate-developers-seeking-fund-status/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
     },
-    "https://dailynewsegypt.com/2026/12/08/egypt-seeks-japanese-investment-to-localise-solar-energy-component-manufacturing/": {
+    "https://dailynewsegypt.com/2026/12/08/arkan-palm-to-invest-egp-8bn-in-205-project-in-2027-targets-55-completion/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
     },
-    "https://dailynewsegypt.com/2026/12/08/al-sisi-defends-debt-record-and-targets-up-to-30000-new-doctors-by-2030/": {
+    "https://dailynewsegypt.com/2026/12/08/egypts-food-industry-exports-hit-record-6-8bn-in-2025/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/07/guira-developments-partners-with-ihg-to-launch-vignette-collection-hotel-near-giza-pyramids/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/07/cleopatra-group-kidzania-to-launch-middle-easts-first-kidzania-5-0-city-in-egypt/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/07/egypt-targets-15-markets-through-machinery-equipment-buyers-mission/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-09T14:40:52.617195+00:00"
+      "observedAt": "2026-12-10T05:38:16.785445+00:00"
     }
   }
 }
