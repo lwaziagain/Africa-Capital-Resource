@@ -1887,7 +1887,7 @@
     "feed-da8f55118c7e4cb18e138e96": "outside_freshness_window",
     "feed-c6e3198ce0707bae4103b5ce": "outside_freshness_window",
     "feed-667db6332dc9b00a989fce10": "outside_freshness_window",
-    "feed-d4355f8079e5279361e65e49": "attempted"
+    "feed-d4355f8079e5279361e65e49": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4455,8 +4455,8 @@
       "source_id": "techcentral-co-za",
       "category": "companies",
       "country": "South Africa",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.033198",
       "actual_usd": "0.033198",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -4484,7 +4484,8 @@
           "Reported concrete development": 10,
           "Freshness": 9.55
         }
-      }
+      },
+      "reason": "Draft contains numbers missing from the approved facts."
     }
   },
   "last_run": "2026-12-10T05:39:00.262309+00:00",
