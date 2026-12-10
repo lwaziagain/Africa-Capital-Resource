@@ -4457,14 +4457,17 @@
       "country": "South Africa",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.017174",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.017174",
+          "input_tokens": 1597,
+          "output_tokens": 1398
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-d4355f8079e5279361e65e49",
         "version": "interest-popularity-v2",
