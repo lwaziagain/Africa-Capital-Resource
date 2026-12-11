@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-10T22:23:52+00:00",
-  "healthySources": 1,
+  "checkedAt": "2026-12-11T11:45:28+00:00",
+  "healthySources": 2,
   "totalSources": 3,
   "status": "partial",
   "sources": [
@@ -13,12 +13,11 @@
       "maxAgeDays": 10,
       "url": "https://custom.resbank.co.za/SarbWebApi/WebIndicators/HomePageRates",
       "sourceUrl": "https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/current-market-rates",
-      "checkedAt": "2026-12-10T22:23:52+00:00",
-      "status": "delayed",
+      "checkedAt": "2026-12-11T11:45:28+00:00",
+      "status": "ok",
+      "date": "2026-12-11",
       "value": 7.25,
-      "date": "2026-12-09",
-      "lastSuccess": "2026-12-10T05:37:54+00:00",
-      "error": "Remote end closed connection without response"
+      "lastSuccess": "2026-12-11T11:45:28+00:00"
     },
     {
       "id": "ke",
@@ -29,7 +28,7 @@
       "maxAgeDays": 120,
       "url": "https://www.centralbank.go.ke/rates/central-bank-rate/",
       "sourceUrl": "https://www.centralbank.go.ke/rates/central-bank-rate/",
-      "checkedAt": "2026-12-10T22:23:52+00:00",
+      "checkedAt": "2026-12-11T11:45:28+00:00",
       "status": "delayed",
       "value": 8.75,
       "date": "2026-10-07",
@@ -45,11 +44,11 @@
       "maxAgeDays": 120,
       "url": "https://www.bog.gov.gh/monetary-policy/policy-rate-trends/",
       "sourceUrl": "https://www.bog.gov.gh/monetary-policy/policy-rate-trends/",
-      "checkedAt": "2026-12-10T22:23:52+00:00",
+      "checkedAt": "2026-12-11T11:45:28+00:00",
       "status": "ok",
       "date": "2026-09-24",
       "value": 14.0,
-      "lastSuccess": "2026-12-10T22:23:52+00:00"
+      "lastSuccess": "2026-12-11T11:45:28+00:00"
     }
   ]
 }
