@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T11:45:45.848287+00:00",
+  "checkedAt": "2026-12-12T05:45:27.010348+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
+    },
+    "https://techmoran.com/2026/12/11/epra-moves-to-open-kenyas-electricity-grid-to-more-power-producers-through-new-wheeling-framework/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://techmoran.com/2026/12/09/kcb-commits-ksh-8-billion-to-kenyas-matatu-saccos-in-ev-push/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
-    },
-    "https://techmoran.com/2026/12/09/tlcom-promotes-andreata-muforo-to-co-managing-partner/": {
-      "sourceId": "techmoran-com",
-      "listUrl": "https://techmoran.com/",
-      "label": "Most Popular",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://dailynewsegypt.com/2026/11/05/what-impact-do-satellite-platforms-have-on-earth-observation-economics/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://dailynewsegypt.com/2026/12/09/egypt-seeks-japanese-industrial-investments-tech-localisation-in-talks-with-four-companies/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://dailynewsegypt.com/2026/12/09/ramadan-2027-drama-season-egypts-biggest-stars-prepare-for-fierce-television-competition/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://dailynewsegypt.com/2026/12/08/mo-group-plans-25-30-egx-stake-offering-in-q2-2027-targets-10m-exports-in-2026/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://dailynewsegypt.com/2026/12/08/opinion-africa-takes-flight-advancing-agenda-2063-through-aviation-and-technology/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     },
     "https://dailynewsegypt.com/2026/12/08/saudi-arabia-yields-worlds-oldest-evidence-of-incense-burning-dating-back-6800-years/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-11T11:45:45.848287+00:00"
+      "observedAt": "2026-12-12T05:45:27.010348+00:00"
     }
   }
 }
