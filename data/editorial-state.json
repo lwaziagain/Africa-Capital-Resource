@@ -2050,7 +2050,7 @@
     "feed-22ec5952088892febf66e0e5": "outside_freshness_window",
     "feed-0062ae4f3fab61e49b5caad2": "outside_freshness_window",
     "feed-9d8421c0a4f139d81fc83928": "rejected",
-    "feed-75f33fd051c8dc50cb8c71df": "attempted"
+    "feed-75f33fd051c8dc50cb8c71df": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4813,8 +4813,8 @@
       "source_id": "businessday-ng",
       "category": "markets",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.01787",
       "actual_usd": "0.01787",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -4835,7 +4835,8 @@
           "Explicit African relevance": 18,
           "Freshness": 11.8
         }
-      }
+      },
+      "reason": "Extracted fact lacks a matching evidence passage."
     }
   },
   "last_run": "2026-12-11T11:46:37.938704+00:00",
