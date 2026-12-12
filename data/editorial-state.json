@@ -2049,7 +2049,8 @@
     "feed-579f19f9de604e7c9f42de8c": "outside_freshness_window",
     "feed-22ec5952088892febf66e0e5": "outside_freshness_window",
     "feed-0062ae4f3fab61e49b5caad2": "outside_freshness_window",
-    "feed-9d8421c0a4f139d81fc83928": "rejected"
+    "feed-9d8421c0a4f139d81fc83928": "rejected",
+    "feed-75f33fd051c8dc50cb8c71df": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3364,7 +3365,8 @@
     "ff249806674da98547e1327e39de6bba1c91e6bc11c3c8045fb47d8a2f129de0",
     "106460a2a5aac2e6fc3435c8503f54245dfb5ff3468679883913d3d11a391d62",
     "07fcaee6aed2884a6019f0d4ff3b8f3554f32e40d4a04b7ce9cd4e222783e271",
-    "9d8421c0a4f139d81fc83928cd2a5cfc7ac9915cdf194bed8a3c0dacccde6cb8"
+    "9d8421c0a4f139d81fc83928cd2a5cfc7ac9915cdf194bed8a3c0dacccde6cb8",
+    "75f33fd051c8dc50cb8c71dffb85ba2c19fa2040d268ad7364a09cfc95f59e28"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -4805,6 +4807,28 @@
         }
       },
       "reason": "Draft failed automated factual/editorial review."
+    },
+    "feed-75f33fd051c8dc50cb8c71df": {
+      "started_at": "2026-12-12T05:45:50.285880+00:00",
+      "source_id": "businessday-ng",
+      "category": "markets",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-75f33fd051c8dc50cb8c71df",
+        "version": "interest-popularity-v2",
+        "score": 53.8,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Explicit African relevance": 18,
+          "Freshness": 11.8
+        }
+      }
     }
   },
   "last_run": "2026-12-11T11:46:37.938704+00:00",
@@ -4813,23 +4837,6 @@
   "month_accounted_usd": "1.799864",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-9d8421c0a4f139d81fc83928",
-      "version": "interest-popularity-v2",
-      "score": 61.66,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 7.66,
-        "Listed as popular by the publisher": 18
-      },
-      "popularity": {
-        "sourceId": "techmoran-com",
-        "listUrl": "https://techmoran.com/",
-        "label": "Most Popular",
-        "observedAt": "2026-12-12T05:45:27.010348+00:00"
-      }
-    },
     {
       "id": "feed-75f33fd051c8dc50cb8c71df",
       "version": "interest-popularity-v2",
@@ -4843,12 +4850,13 @@
     {
       "id": "feed-e588a622a5358220828d579b",
       "version": "interest-popularity-v2",
-      "score": 52.56,
+      "score": 50.56,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
         "Reported concrete development": 10,
-        "Freshness": 6.56
+        "Freshness": 6.56,
+        "Country already attempted today": -2
       }
     },
     {
@@ -4870,6 +4878,16 @@
         "Household or economy-wide impact": 24,
         "Explicit African relevance": 18,
         "Freshness": 5.14
+      }
+    },
+    {
+      "id": "feed-fc9a7ebe5860f9b9f2741648",
+      "version": "interest-popularity-v2",
+      "score": 44.12,
+      "signals": {
+        "Jobs, losses or service disruption": 20,
+        "Explicit African relevance": 18,
+        "Freshness": 6.12
       }
     }
   ]
