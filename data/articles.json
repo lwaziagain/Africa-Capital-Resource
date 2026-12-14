@@ -1,5 +1,3021 @@
 [
   {
+    "id": "feed-76d4d6fdb274117cd80c1fd8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kore Potash sale advances on Congo assurances",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Kore Potash sale advances on Congo assurances",
+        "url": "https://miningmx.com/2026-12-14-kore-potash-sale-advances-on-congo-assurances",
+        "date": "",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-9823c482425b717483084f8a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Roelf Meyer's minerals paper is a witch-hunt SA can't afford",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Roelf Meyer's minerals paper is a witch-hunt SA can't afford",
+        "url": "https://miningmx.com/2026-12-14-roelf-meyer-s-minerals-paper-has-become-witch-hunt-sa-can-t-afford",
+        "date": "",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ea6e59e46c075202807ecc8e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ZCCM-IH targets more copper trading deals for 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Zambia",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "ZCCM-IH targets more copper trading deals for 2027",
+        "url": "https://miningmx.com/2026-12-14-zccm-ih-targets-copper-trading-deals-for-2027",
+        "date": "",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-6fd5e22f16b9fabb574c1c57",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gold ETF demand holds up despite price slump",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "etfs",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Gold ETF demand holds up despite price slump",
+        "url": "https://miningmx.com/news/2026-12-10-gold-etf-demand-holds-up-despite-price-slump",
+        "date": "",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-742b555d00e21c3898a3839b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Coal miner Thungela plans more asset sales in South Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Coal miner Thungela plans more asset sales in South Africa",
+        "url": "https://miningmx.com/news/2026-12-11-coal-miner-thungela-plans-more-asset-sales-in-south-africa",
+        "date": "",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-5821fb3ff17b092d623d7db2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T16:14:18+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027",
+        "url": "https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-146f402f9e218b420da42080",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AfCFTA, FCCPC, EU move to address market dominance, price fixing in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T16:11:08+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "AfCFTA, FCCPC, EU move to address market dominance, price fixing in Nigeria",
+        "url": "https://nairametrics.com/2026/12/14/afcfta-fccpc-eu-move-to-address-market-dominance-price-fixing-in-nigeria/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-9625b97b895dc095419c4262",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Accion Ventures thinks about African fintech after 14 years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T16:02:40+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "How Accion Ventures thinks about African fintech after 14 years",
+        "url": "https://techcabal.com/2026/12/14/how-accion-ventures-thinks-about-africa-i/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ed50a1514c6b1a498e13ee4a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hamad International Airport: Turning a Layover into a Travel Experience",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:55:39+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Hamad International Airport: Turning a Layover into a Travel Experience",
+        "url": "https://businesspost.ng/travel/hamad-international-airport-turning-a-layover-into-a-travel-experience/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-81bb0003762640709ce1971a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NNPC secures 500MW NERC licence for Abuja Independent Power Plant",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:55:28+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NNPC secures 500MW NERC licence for Abuja Independent Power Plant",
+        "url": "https://nairametrics.com/2026/12/14/nnpc-secures-500mw-nerc-licence-for-abuja-independent-power-plant/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-fbb049ca0b0a75cc56bfe4ab",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG launches Phase Two of National Single Window, expands digital trade platform",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:48:48+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FG launches Phase Two of National Single Window, expands digital trade platform",
+        "url": "https://nairametrics.com/2026/12/14/fg-launches-phase-two-of-national-single-window-expands-digital-trade-platform/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-a636248df9796bd8ef74abc8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "A Cameroonian Claims He Trademarked ‘Mobile Money’ and Now Wants €4 Billion From MTN",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Cameroon",
+    "region": "Central Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:46:49+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "A Cameroonian Claims He Trademarked ‘Mobile Money’ and Now Wants €4 Billion From MTN",
+        "url": "https://techmoran.com/2026/12/14/a-cameroonian-claims-he-trademarked-mobile-money-and-now-wants-e4-billion-from-mtn/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-299effa0a45d8ac08c931fc3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Uche Montana’s Okosisi hits 5.7 million YouTube views in 48 hours",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:46:09+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Uche Montana’s Okosisi hits 5.7 million YouTube views in 48 hours",
+        "url": "https://nairametrics.com/2026/12/14/uche-montanas-okosisi-hits-5-7-million-youtube-views-in-48-hours/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-3a16e8f87ebca610f68d6fe5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ogbomoso founders pitch and win as Future Now Roadshow crowns innovators in tech, agriculture and the creative economy.",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:46:03+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Ogbomoso founders pitch and win as Future Now Roadshow crowns innovators in tech, agriculture and the creative economy.",
+        "url": "https://nairametrics.com/2026/12/14/ogbomoso-founders-pitch-and-win-as-future-now-roadshow-crowns-innovators-in-tech-agriculture-and-the-creative-economy/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-73a4e17a9a071976bda998bd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu targets stronger US security, minerals, energy ties at G20 summit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:39:47+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu targets stronger US security, minerals, energy ties at G20 summit",
+        "url": "https://nairametrics.com/2026/12/14/tinubu-targets-stronger-us-security-minerals-energy-ties-at-g20-summit/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-dd0f3dc25e2e46fe839331ef",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu Eyes Security, Trade Deals With Trump at G20 Summit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:36:10+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Tinubu Eyes Security, Trade Deals With Trump at G20 Summit",
+        "url": "https://businesspost.ng/featureoped/tinubu-eyes-security-trade-deals-with-trump-at-g20-summit/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-437b3ed773d5b572013b7088",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Towards 2027 Nigerian Elections: Remember Local Governments",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:32:34+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Towards 2027 Nigerian Elections: Remember Local Governments",
+        "url": "https://businesspost.ng/featureoped/towards-2027-nigerian-elections-remember-local-governments/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-7c6629ce998a95d3db64ae99",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al Ahly Sabbour launches serviced apartment concept ‘Everyday Stay’ at The Mornings in New Cairo",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:27:42+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al Ahly Sabbour launches serviced apartment concept ‘Everyday Stay’ at The Mornings in New Cairo",
+        "url": "https://dailynewsegypt.com/2026/12/14/al-ahly-sabbour-launches-serviced-apartment-concept-everyday-stay-at-the-mornings-in-new-cairo/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-f4e7bea79b5f303014cc0e99",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenya Places ABC Bank Under Receivership After Liquidity Crisis",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:18:52+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Kenya Places ABC Bank Under Receivership After Liquidity Crisis",
+        "url": "https://techmoran.com/2026/12/14/kenya-places-abc-bank-under-receivership-after-liquidity-crisis/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-856614c4be32f037dc68f761",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG Begins Project WHEAT-NESS Implementation with Kaduna Planting Flag-Off",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:09:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "FG Begins Project WHEAT-NESS Implementation with Kaduna Planting Flag-Off",
+        "url": "https://businesspost.ng/general/fg-begins-project-wheat-ness-implementation-with-kaduna-planting-flag-off/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-6ad540c78e5e8d792ed65661",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "KRA in Talks With Safaricom, Airtel and Banks to Link M-Pesa Payments to eTIMS",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:09:55+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "KRA in Talks With Safaricom, Airtel and Banks to Link M-Pesa Payments to eTIMS",
+        "url": "https://techmoran.com/2026/12/14/kra-in-talks-with-safaricom-airtel-and-banks-to-link-m-pesa-payments-to-etims/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-3d0ce39732e95cdf89d22c18",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MMC 8.0 Concludes in Lagos, with African Leaders and Entrepreneurs Exploring Pathways to Build Value Chains for Equitable Trade",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:08:35+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "MMC 8.0 Concludes in Lagos, with African Leaders and Entrepreneurs Exploring Pathways to Build Value Chains for Equitable Trade",
+        "url": "https://businessday.ng/supported/article/mmc-8-0-concludes-in-lagos-with-african-leaders-and-entrepreneurs-exploring-pathways-to-build-value-chains-for-equitable-trade/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-fbaa4c74d6ed0cac0c0c1330",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pivot Integrated Energy Outlines Expansion Plans at MMC 8.0 Fireside Chat",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:05:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Pivot Integrated Energy Outlines Expansion Plans at MMC 8.0 Fireside Chat",
+        "url": "https://businessday.ng/supported/article/pivot-integrated-energy-outlines-expansion-plans-at-mmc-8-0-fireside-chat/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-339fb45f2501f542494e05da",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Scaling Africa’s Gaming Industry Requires Global Expertise and Local Infrastructure",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T15:03:03+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Scaling Africa’s Gaming Industry Requires Global Expertise and Local Infrastructure",
+        "url": "https://businesspost.ng/featureoped/scaling-africas-gaming-industry-requires-global-expertise-and-local-infrastructure/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-0f833749ff84e4ccf40495c9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Man United face major obstacle in Victor Osimhen pursuit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:58:56+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Man United face major obstacle in Victor Osimhen pursuit",
+        "url": "https://businessday.ng/sports/article/man-united-face-major-obstacle-in-victor-osimhen-pursuit/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-66d8d725d7d639edacb1a74b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Prembly Launches ₦50 Million “Teachers Making a Difference” Fund to Back Teachers Nationwide",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:57:53+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Prembly Launches ₦50 Million “Teachers Making a Difference” Fund to Back Teachers Nationwide",
+        "url": "https://businessday.ng/supported/article/prembly-launches-%e2%82%a650-million-teachers-making-a-difference-fund-to-back-teachers-nationwide/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-a0b6406a7e8b51991a695010",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN Opens Virtual Asset Office to Strengthen Crypto Regulation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:52:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "CBN Opens Virtual Asset Office to Strengthen Crypto Regulation",
+        "url": "https://businesspost.ng/economy/cbn-opens-virtual-asset-office-to-strengthen-crypto-regulation/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-6ee527a054fb984da7cb7e93",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Samsung, Watu Expand TV Financing in Kenya With Mini LED Models",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:50:51+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Samsung, Watu Expand TV Financing in Kenya With Mini LED Models",
+        "url": "https://techmoran.com/2026/12/14/samsung-watu-expand-tv-financing-in-kenya-with-mini-led-models/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ea381b822d3e229265d0d968",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sanwo-Olu Tasks Entrepreneurs on Proper Business Records, Product Quality",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:50:45+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Sanwo-Olu Tasks Entrepreneurs on Proper Business Records, Product Quality",
+        "url": "https://businesspost.ng/economy/sanwo-olu-tasks-entrepreneurs-on-proper-business-records-product-quality/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-79ea7a6517f67ca09961d45f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria is stepping up as a reliable partner for the US",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:50:16+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria is stepping up as a reliable partner for the US",
+        "url": "https://businessday.ng/opinion/article/nigeria-is-stepping-up-as-a-reliable-partner-for-the-us/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-e1c097d98fd60a5b326499ea",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Funke Akindele’s The Four grosses N279 million, breaks Nollywood opening weekend",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:43:36+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Funke Akindele’s The Four grosses N279 million, breaks Nollywood opening weekend",
+        "url": "https://nairametrics.com/2026/12/14/funke-akindeles-the-four-grosses-n279-million-breaks-nollywood-opening-weekend/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-99d2e5ab6af48cf8510ab20e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "S&P Global completes majority stake acquisition of Nigeria’s Agusto & Co.",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:37:15+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "S&P Global completes majority stake acquisition of Nigeria’s Agusto & Co.",
+        "url": "https://nairametrics.com/2026/12/14/sp-global-completes-majority-stake-acquisition-of-nigerias-agusto-co/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-7d4705c0d9edd9849034f120",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote Refinery completes Botswana listing, expands African investor base",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Botswana",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:23:48+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Dangote Refinery completes Botswana listing, expands African investor base",
+        "url": "https://nairametrics.com/2026/12/14/dangote-refinery-completes-botswana-listing-expands-african-investor-base/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-60f79a536bffe1f5dfa639dc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Work begins on giant R2-billion battery in the Free State",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:16:25+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Work begins on giant R2-billion battery in the Free State",
+        "url": "https://techcentral.co.za/scatec-haru-battery-financial-close/289602/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-2a33ced90ed06ce200cf93fe",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "European Capital for Rural Networks Arrives With Supplier Conditions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T14:03:26+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "European Capital for Rural Networks Arrives With Supplier Conditions",
+        "url": "https://techafricanews.com/2026/12/14/european-capital-for-rural-networks-arrives-with-supplier-conditions/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-21c28348c7ce1219c3420ba7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:56:32+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "UK accuses Russia of Cyberattack on energy infrastructure, imposes sanctions",
+        "url": "https://nairametrics.com/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-infrastructure-imposes-sanctions/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-664bcef9b18d0c8ee224dbf5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Family Bank Expands Branch Network to 100, Targets Growing Retail and SME Markets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:53:45+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Family Bank Expands Branch Network to 100, Targets Growing Retail and SME Markets",
+        "url": "https://techmoran.com/2026/12/14/family-bank-expands-branch-network-to-100-targets-growing-retail-and-sme-markets/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-72bf38f98a9bfff3436df904",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Roqqu secures El Salvador operating licence, targets Central American crypto market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "crypto",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:50:12+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Roqqu secures El Salvador operating licence, targets Central American crypto market",
+        "url": "https://nairametrics.com/2026/12/14/roqqu-secures-el-salvador-operating-licence-targets-central-american-crypto-market/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-b2bc28fe224379db8158488e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "👨🏿‍🚀TechCabal Daily – The good, the bold, and the Builders",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:47:28+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "👨🏿‍🚀TechCabal Daily – The good, the bold, and the Builders",
+        "url": "https://techcabal.com/2026/12/14/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-the-good-the-bold-and-the-builders/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-bcb8f7fce7facc9d23c6672f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Next Wave: Nigeria’s fintechs are getting hacked",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:40:40+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The Next Wave: Nigeria’s fintechs are getting hacked",
+        "url": "https://techcabal.com/2026/12/14/the-next-wave-nigerias-fintechs-are-getting-hacked/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-fe29371603564a663bdd0aaa",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MTN has towering ambitions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:26:22+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "MTN has towering ambitions",
+        "url": "https://techcabal.com/2026/12/14/tc-mzansi-mtn-has-towering-ambitions/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-655f0bc7fc162e86696a4b2d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos ranks Nigeria’s best state for ease of doing business in 2026, South East leads zones",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:25:09+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lagos ranks Nigeria’s best state for ease of doing business in 2026, South East leads zones",
+        "url": "https://nairametrics.com/2026/12/14/lagos-ranks-nigerias-best-state-for-ease-of-doing-business-in-2026-south-east-leads-zones/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-5fe3d9ccf9bb89472c84ecc6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Africa’s missing middle: why the next wave of investment needs regional operators",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Mauritius",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:22:47+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "cnbcafrica-com",
+    "sources": [
+      {
+        "name": "CNBC Africa",
+        "title": "Africa’s missing middle: why the next wave of investment needs regional operators",
+        "url": "https://cms.cnbcafrica.com/2026/africas-missing-middle-why-the-next-wave-of-investment-needs-regional-operators/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-8cce94a850f9882f178ddaea",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MTN Côte d’Ivoire Launches 5G Services in 19 Locations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:17:24+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "MTN Côte d’Ivoire Launches 5G Services in 19 Locations",
+        "url": "https://techafricanews.com/2026/12/14/mtn-cote-divoire-launches-5g-services-19-locations/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-91c21fa0788e863ce15e4a1d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "You can now book a hotel using Uber in South Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:09:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "You can now book a hotel using Uber in South Africa",
+        "url": "https://techcentral.co.za/uber-hotels-south-africa-expedia/289593/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-25c3dcd2ecf771b0aee70614",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NRS says only 16% of 8,141 large taxpayers onboarded e-invoicing platform by September",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:07:54+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NRS says only 16% of 8,141 large taxpayers onboarded e-invoicing platform by September",
+        "url": "https://nairametrics.com/2026/12/14/nrs-says-only-16-of-8141-large-taxpayers-onboarded-e-invoicing-platform-by-september/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-16d781fa42427b6a333f00d5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Governments step in to prop up Asia’s once-hot AI trade",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:06:23+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Governments step in to prop up Asia’s once-hot AI trade",
+        "url": "https://techcentral.co.za/asia-ai-trade-doubt-governments-step-in/289596/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-07c468194dc6bb1c9858b809",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN Inaugurates Nigeria Virtual Asset Office to Strengthen Crypto Regulation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T13:00:08+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "CBN Inaugurates Nigeria Virtual Asset Office to Strengthen Crypto Regulation",
+        "url": "https://techafricanews.com/2026/12/14/cbn-inaugurates-nigeria-virtual-asset-office-crypto-regulation/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-2769c44fffcfc93c1637af73",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s new tax reliefs: Experts, businesses raise implementation concerns over expected price cuts",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:58:13+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s new tax reliefs: Experts, businesses raise implementation concerns over expected price cuts",
+        "url": "https://nairametrics.com/2026/12/14/nigerias-new-tax-reliefs-experts-businesses-raise-implementation-concerns-over-expected-price-cuts/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-79818a59e34f0e13aa9ec9b7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NALA Acquires FCA-Authorised Mon Remit to Expand UK Payments Operations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:50:37+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "NALA Acquires FCA-Authorised Mon Remit to Expand UK Payments Operations",
+        "url": "https://techafricanews.com/2026/12/14/nala-acquires-fca-authorised-mon-remit-to-expand-uk-payments-operations/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-e34631a7f9bbfad2de50ccc6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Little-known developer wins environmental green light for giant Joburg data centre",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:39:49+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Little-known developer wins environmental green light for giant Joburg data centre",
+        "url": "https://techcentral.co.za/chartwell-data-centre-environmental-approval/289585/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-bc8625df3b6bfcef5cb89c37",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NMDPRA, FCCPC launch joint crackdown on fuel market abuses ahead of Christmas",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:34:26+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NMDPRA, FCCPC launch joint crackdown on fuel market abuses ahead of Christmas",
+        "url": "https://nairametrics.com/2026/12/14/nmdpra-fccpc-launch-joint-crackdown-on-fuel-market-abuses-ahead-of-christmas/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-84933bc715195198d5102d31",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NALA acquires FCA-authorised UK payment institution Mon Remit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:32:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "NALA acquires FCA-authorised UK payment institution Mon Remit",
+        "url": "https://disruptafrica.com/2026/12/14/nala-acquires-fca-authorised-uk-payment-institution-mon-remit/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-49b126af132c168f7957b1c2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NIS confirms presence of 3,345 migrants expelled from Niger Republic in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:23:07+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NIS confirms presence of 3,345 migrants expelled from Niger Republic in Nigeria",
+        "url": "https://nairametrics.com/2026/12/14/nis-confirms-presence-of-3345-migrants-expelled-from-niger-republic-in-nigeria/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c4cb0528cb16361a3ec14e25",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "KNEC Opens Digital Certificate Portal for KCPE and KCSE Records, Charges KSh 1,500",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:20:35+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "KNEC Opens Digital Certificate Portal for KCPE and KCSE Records, Charges KSh 1,500",
+        "url": "https://techmoran.com/2026/12/14/knec-opens-digital-certificate-portal-for-kcpe-and-kcse-records-charges-ksh-1500/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-77bc5ae43012bed2c12f3f86",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ardova launches 5-litre Visco 2000 pack, rewards top distributors with mini-buses",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:18:38+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Ardova launches 5-litre Visco 2000 pack, rewards top distributors with mini-buses",
+        "url": "https://nairametrics.com/2026/12/14/ardova-launches-5-litre-visco-2000-pack-rewards-top-distributors-with-mini-buses/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-5c3af6252466bd4dd36f4747",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria Ranks Second Most Deadly Conflict Country Globally, Records 42 Deaths Daily—ACLED",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:14:20+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigeria Ranks Second Most Deadly Conflict Country Globally, Records 42 Deaths Daily—ACLED",
+        "url": "https://businesspost.ng/general/nigeria-ranks-second-most-deadly-conflict-country-globally-records-42-deaths-daily-acled/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c30c047dc9b3413abea5183a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:12:12+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval",
+        "url": "https://techmoran.com/2026/12/14/nala-acquires-uk-regulated-payments-firm-mon-remit-after-fca-approval/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-edd567729164cacc059dbef8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "What it will take to scale Africa’s cloud adoption",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:08:25+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "What it will take to scale Africa’s cloud adoption",
+        "url": "https://www.itweb.co.za/article/what-it-will-take-to-scale-africas-cloud-adoption/lwrKxq3YpGK7mg1o",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-a118a2b33cf899200c9dbc88",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN inaugurates Virtual Asset Office to coordinate Nigeria’s digital asset regulation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:08:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "CBN inaugurates Virtual Asset Office to coordinate Nigeria’s digital asset regulation",
+        "url": "https://nairametrics.com/2026/12/14/cbn-inaugurates-virtual-asset-office-to-coordinate-nigerias-digital-asset-regulation/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-47e5d2492f80163056f9c698",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kaspersky Recommends Three Steps to Tackle AI-automated Cyberattacks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T12:03:23+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Kaspersky Recommends Three Steps to Tackle AI-automated Cyberattacks",
+        "url": "https://businesspost.ng/technology/kaspersky-recommends-three-steps-to-tackle-ai-automated-cyberattacks/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-0c184f11a47f05341faefad4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NUC sanctions three universities over honorary doctorate degree violations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:59:53+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NUC sanctions three universities over honorary doctorate degree violations",
+        "url": "https://nairametrics.com/2026/12/14/nuc-sanctions-three-universities-over-honorary-doctorate-degree-violations/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-83a3c64d7df6f3f6af5ac92b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "South Africans turn smartphones into income-generating tools",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:54:35+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "South Africans turn smartphones into income-generating tools",
+        "url": "https://www.itweb.co.za/article/south-africans-turn-smartphones-into-income-generating-tools/nWJadvbNW4avbjO1",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-0d484289239bd361185282ec",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Navy Launches Sea Sentinel Exercise to Protect Nigeria’s Oil Assets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:46:17+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Navy Launches Sea Sentinel Exercise to Protect Nigeria’s Oil Assets",
+        "url": "https://businesspost.ng/general/navy-launches-sea-sentinel-exercise-to-protect-nigerias-oil-assets/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-68fdc35df2619ae64fe494b9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MultiChoice-backed study puts piracy losses at R643-million, give or take half a billion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:35:18+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "MultiChoice-backed study puts piracy losses at R643-million, give or take half a billion",
+        "url": "https://techcentral.co.za/multichoice-piracy-study-r643-million/289578/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-a92637fcf5c7e3a78df5fe86",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Smart Africa Partners Kenya School of Government to Train 500 Public Officials",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:23:17+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Smart Africa Partners Kenya School of Government to Train 500 Public Officials",
+        "url": "https://techafricanews.com/2026/12/14/smart-africa-kenya-school-government-train-500-public-officials/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c0a88888f27c15545eae5b98",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ITWeb AI Summit keynote: How to derive measurable value from AI",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:19:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "ITWeb AI Summit keynote: How to derive measurable value from AI",
+        "url": "https://www.itweb.co.za/article/itweb-ai-summit-keynote-how-to-derive-measurable-value-from-ai/KWEBbvyL2N2qmRjO",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-54d2c082904bb50b4f6c7a1a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Paratus Kenya MD Joseph Kibwott Elected TESPOK Chairman",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:17:36+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Paratus Kenya MD Joseph Kibwott Elected TESPOK Chairman",
+        "url": "https://techafricanews.com/2026/12/14/paratus-kenya-md-joseph-kibwott-elected-tespok-chairman/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ccc9f95ec5f2207828baff28",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "WhatsApp Backup Stuck on iPhone? What to Try Before You Switch Phones",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:17:12+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "WhatsApp Backup Stuck on iPhone? What to Try Before You Switch Phones",
+        "url": "https://techmoran.com/2026/12/14/whatsapp-backup-stuck-on-iphone-what-to-try-before-you-switch-phones/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-9669592cbd47282efbe81643",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "A social media ban for kids? Yes, because children can’t choose their parents",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:11:02+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "A social media ban for kids? Yes, because children can’t choose their parents",
+        "url": "https://techcentral.co.za/social-media-ban-kids-south-africa-fanie-van-rooyen/289566/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-487d0654674f5ff91f696602",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CirrusGo Launches Pulse AI to Identify AWS Cloud Savings Opportunities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:10:37+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "CirrusGo Launches Pulse AI to Identify AWS Cloud Savings Opportunities",
+        "url": "https://techafricanews.com/2026/12/14/cirrusgo-launches-pulse-ai-to-identify-aws-cloud-savings-opportunities/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-976aa3775a6f9289a35223bf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "South Africa said no to age bans. Now say no to age checks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:09:35+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "South Africa said no to age bans. Now say no to age checks",
+        "url": "https://techcentral.co.za/south-africa-social-media-age-verification-ivo-vegter/289561/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-fb0bfcd75616ca1c3406dd65",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SA firms warned to brace for AI-driven security, governance risks in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T11:09:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "SA firms warned to brace for AI-driven security, governance risks in 2027",
+        "url": "https://www.itweb.co.za/article/sa-firms-warned-to-brace-for-ai-driven-security-governance-risks-in-2027/PmxVE7KE5x4qQY85",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-6a1db3ab7e4d6028711686a8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s banknbox SoftPOS Technology Adopted by 12 Financial Institutions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T10:21:56+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Egypt’s banknbox SoftPOS Technology Adopted by 12 Financial Institutions",
+        "url": "https://techafricanews.com/2026/12/14/egypt-banknbox-softpos-adopted-12-financial-institutions/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-25574962d9b62e9122a75a57",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s National Theatre, where the Internet stops",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T10:19:19+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Nigeria’s National Theatre, where the Internet stops",
+        "url": "https://techcabal.com/2026/12/14/the-national-theatre-without-internet/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ae6be376f3333054f6840d32",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s Valu Partners ElGameya to Bring Digital Savings Circles to Its App",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T10:03:22+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Egypt’s Valu Partners ElGameya to Bring Digital Savings Circles to Its App",
+        "url": "https://techafricanews.com/2026/12/14/valu-elgameya-digital-savings-circles-egypt/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c071e5d29fbbd0ed4518f479",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Schneider Electric Partners AWS to Scale Industrial AI Across Manufacturing Operations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:56:46+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Schneider Electric Partners AWS to Scale Industrial AI Across Manufacturing Operations",
+        "url": "https://techafricanews.com/2026/12/14/schneider-electric-partners-aws-to-scale-industrial-ai-across-manufacturing-operations/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-de2302372f61944e79afafc7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:36:23+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market",
+        "url": "https://techmoran.com/2026/12/14/samsung-to-acquire-modexus-for-14-5-billion-in-push-into-ai-data-center-market/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-b3de3c03ae7429b694d3a5b4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ExxonMobil plans major gas expansion in Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Mozambique",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:18:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "bizcommunity-com",
+    "sources": [
+      {
+        "name": "Bizcommunity",
+        "title": "ExxonMobil plans major gas expansion in Africa",
+        "url": "https://www.bizcommunity.com/article/exxonmobil-plans-major-gas-expansion-in-africa-304398a",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-64ecd9e9e5a149a7036364ee",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Every ₦19 these Nigerian banks earn comes with a ₦100 salary bill",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:16:09+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Every ₦19 these Nigerian banks earn comes with a ₦100 salary bill",
+        "url": "https://techcabal.com/2026/12/14/nigerian-banks-salary-costs-2026/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-607af1092542c2047b813617",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The cost of uncertainty: Why SA businesses need to rethink technology investment",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:05:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "The cost of uncertainty: Why SA businesses need to rethink technology investment",
+        "url": "https://www.itweb.co.za/article/the-cost-of-uncertainty-why-sa-businesses-need-to-rethink-technology-investment/JN1gPvOARN9MjL6m",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-04b95d9661deac7d59da873d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Panacea brings Datalogic’s next-generation data capture and fixed retail scanning solutions to SA",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:04:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Panacea brings Datalogic’s next-generation data capture and fixed retail scanning solutions to SA",
+        "url": "https://www.itweb.co.za/article/panacea-brings-datalogics-next-generation-data-capture-and-fixed-retail-scanning-solutions-to-sa/rxP3jMBEJZe7A2ye",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-a1877231e7fe76af5381dcd8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "More than a flagship smartphone: HUAWEI Pura 90s Series comes with premium protection and care",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:03:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "More than a flagship smartphone: HUAWEI Pura 90s Series comes with premium protection and care",
+        "url": "https://www.itweb.co.za/article/more-than-a-flagship-smartphone-huawei-pura-90s-series-comes-with-premium-protection-and-care/P3gQ2MGAVDRvnRD1",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c6dc08c91cb756990ebe5fff",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NEC XON, Eutelsat expand access to LEO enterprise products in Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:02:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "NEC XON, Eutelsat expand access to LEO enterprise products in Africa",
+        "url": "https://www.itweb.co.za/article/nec-xon-eutelsat-expand-access-to-leo-enterprise-products-in-africa/Gb3Bw7WaGZAq2k6V",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-924dad638e340531dcd0dd57",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cryptographic agility becomes a must as global stakeholders urge post-quantum readiness",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:01:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Cryptographic agility becomes a must as global stakeholders urge post-quantum readiness",
+        "url": "https://www.itweb.co.za/article/cryptographic-agility-becomes-a-must-as-global-stakeholders-urge-post-quantum-readiness/xnklOqz1X6wM4Ymz",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c299121538a5125ab75fe0ce",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why African fund managers must prove they can return capital",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "startups",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:00:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "Why African fund managers must prove they can return capital",
+        "url": "https://disruptafrica.com/2026/12/14/why-african-fund-managers-must-prove-they-can-return-capital/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-9827ae02feb13ba3eb188c4b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ajman Bank Partners Odoo to Expand Digital Tools for SMEs in the UAE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:00:56+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Ajman Bank Partners Odoo to Expand Digital Tools for SMEs in the UAE",
+        "url": "https://techafricanews.com/2026/12/14/ajman-bank-odoo-digital-tools-smes-uae/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-39844e1ae8d5862e41348821",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "No solar tax, says Nersa, but some inverters could be blacklisted",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T09:00:26+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "No solar tax, says Nersa, but some inverters could be blacklisted",
+        "url": "https://techcentral.co.za/no-solar-tax-nersa-inverters-blacklisted/289543/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-e2e76acbdae5a80c2b70491a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "WhatsApp wobbles while Meta’s status page shrugs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:57:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "WhatsApp wobbles while Meta’s status page shrugs",
+        "url": "https://www.itweb.co.za/article/whatsapp-wobbles-while-metas-status-page-shrugs/kYbe97XbBJRqAWpG",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-14f81174cb7ed4d013897edd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Huawei Pura 90s owners get worry-free care at no extra cost",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:51:10+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Huawei Pura 90s owners get worry-free care at no extra cost",
+        "url": "https://techcentral.co.za/huawei-pura-90s-worry-free-care-package/289551/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-37b07dee66800a754d397c89",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Emirates NBD Introduces Agentic Commerce and Payment Passkeys in the UAE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:48:43+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Emirates NBD Introduces Agentic Commerce and Payment Passkeys in the UAE",
+        "url": "https://techafricanews.com/2026/12/14/emirates-nbd-agentic-commerce-payment-passkeys-uae/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-e5642ebae1896215f65b838b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pick n Pay suspends online shopping amid security incident probe",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:45:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Pick n Pay suspends online shopping amid security incident probe",
+        "url": "https://www.itweb.co.za/article/pick-n-pay-suspends-online-shopping-amid-security-incident-probe/KBpdgvpmV867LEew",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-f9e28fedff2e46d8ba8b8052",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why autonomous security still needs human judgement",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:33:53+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Why autonomous security still needs human judgement",
+        "url": "https://www.itweb.co.za/article/why-autonomous-security-still-needs-human-judgement/8OKdWMDXm9yMbznQ",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-f6cd13afdbb91363f513f676",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:29:38+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Waltons, Taxi Connect pilot WhatsApp stationery delivery in Soweto and Alexandra",
+        "url": "https://www.itweb.co.za/article/waltons-taxi-connect-pilot-whatsapp-stationery-delivery-in-soweto-and-alexandra/KzQenqjy1QdMZd2r",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-5f3e8c131b26dbe4cb9285b8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ramaphosa engages OpenAI CEO Sam Altman",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:18:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Ramaphosa engages OpenAI CEO Sam Altman",
+        "url": "https://www.itweb.co.za/article/ramaphosa-engages-openai-ceo-sam-altman/wbrpOMg2d4B7DLZn",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-5c90247684a37416db49b665",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Build it with AI, then defend it: new CambriLearn course",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T08:09:05+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Build it with AI, then defend it: new CambriLearn course",
+        "url": "https://techcentral.co.za/cambrilearn-applied-ai-course-teenagers/289539/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-687b3700855ddb50fd0271da",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenya puts ABC Bank into receivership after weeks of cash shortages",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T07:56:51+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Kenya puts ABC Bank into receivership after weeks of cash shortages",
+        "url": "https://techcabal.com/2026/12/14/kenya-abc-bank-two-weeks-cash-turmoil/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-df3fec1a8df96c2bdd089fc3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pick n Pay asap! offline for a third day after security breach",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T07:29:38+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Pick n Pay asap! offline for a third day after security breach",
+        "url": "https://techcentral.co.za/pick-n-pay-asap-offline-security-breach/289532/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-51d56700d5922788372ceb05",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Time’s Person of the Year is the man behind Claude",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T07:26:32+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Time’s Person of the Year is the man behind Claude",
+        "url": "https://techcentral.co.za/time-person-of-the-year-dario-amodei-claude/289507/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c2f76faf22b5952f069cb64e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "11 African startups selected for Askya AI Growth Platform",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "startups",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T07:00:29+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "11 African startups selected for Askya AI Growth Platform",
+        "url": "https://disruptafrica.com/2026/12/14/11-african-startups-selected-for-askya-ai-growth-platform/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-5f3be7ffbadee48e90fbf233",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Riemann, Navier-Stokes and the AI revolution in maths",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T06:32:44+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Riemann, Navier-Stokes and the AI revolution in maths",
+        "url": "https://techcentral.co.za/riemann-navier-stokes-ai-revolution-maths/289505/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-bf95a3481972b25d76315f4d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The future of work will not be defined by AI, but by how employees use it",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T06:31:00+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "The future of work will not be defined by AI, but by how employees use it",
+        "url": "https://www.itweb.co.za/article/the-future-of-work-will-not-be-defined-by-ai-but-by-how-employees-use-it/nWJad7bNKWa7bjO1",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-4d5acd8c9fdef3c35fccb33a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "WhatsApp down: Meta outage hits South Africa on Monday morning",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T06:09:30+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "WhatsApp down: Meta outage hits South Africa on Monday morning",
+        "url": "https://techcentral.co.za/whatsapp-down-meta-outage-south-africa/289514/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-b2c6e7c87cce706691dc9716",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenyan startup Kumbatia Seafood links small-scale fishers to premium global markets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "startups",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-14T06:00:59+00:00",
+    "collectedAt": "2026-12-14T16:17:47+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "Kenyan startup Kumbatia Seafood links small-scale fishers to premium global markets",
+        "url": "https://disruptafrica.com/2026/12/14/kenyan-startup-kumbatia-seafood-links-small-scale-fishers-to-premium-global-markets/",
+        "date": "2026-12-14",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "feed-4641f9427dc1300c69093ea6",
     "kind": "syndicated",
     "status": "published",
