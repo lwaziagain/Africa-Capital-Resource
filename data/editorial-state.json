@@ -2258,7 +2258,8 @@
     "feed-a431f3e17267684778932314": "outside_freshness_window",
     "feed-fddc2a4ed89ac9123bd7c4d1": "outside_freshness_window",
     "feed-e2a6e05d6e6700463a010c00": "outside_freshness_window",
-    "feed-d11f2ad78e00b7a9accf792f": "rejected"
+    "feed-d11f2ad78e00b7a9accf792f": "rejected",
+    "feed-c6779199020c719e7b0ada68": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3577,7 +3578,8 @@
     "75f33fd051c8dc50cb8c71dffb85ba2c19fa2040d268ad7364a09cfc95f59e28",
     "8da851eda321ca0501352323cddf8c1095a62b89ce5837c383f16244f961e7b5",
     "6ea23554c7bb0ddcaaceec4879149cfa36acc128fdcc5919dca6c71f6bc0d038",
-    "d11f2ad78e00b7a9accf792f5b17d728394213d5dba6690338308c37f74eda7d"
+    "d11f2ad78e00b7a9accf792f5b17d728394213d5dba6690338308c37f74eda7d",
+    "c6779199020c719e7b0ada68965df9722bd567d26b30ed7a51f1c56127d97350"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -5148,6 +5150,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-c6779199020c719e7b0ada68": {
+      "started_at": "2026-12-14T01:18:41.978187+00:00",
+      "source_id": "nairametrics-com",
+      "category": "companies",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-c6779199020c719e7b0ada68",
+        "version": "interest-popularity-v2",
+        "score": 55.05,
+        "signals": {
+          "Rules affecting businesses or customers": 20,
+          "Investment, funding or ownership change": 16,
+          "Explicit African relevance": 18,
+          "Freshness": 9.05,
+          "Tentative development or forecast": -8
+        }
+      }
     }
   },
   "last_run": "2026-12-13T09:35:03.822285+00:00",
@@ -5156,18 +5182,6 @@
   "month_accounted_usd": "1.898248",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-d11f2ad78e00b7a9accf792f",
-      "version": "interest-popularity-v2",
-      "score": 61.17,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 10.17
-      }
-    },
     {
       "id": "feed-c6779199020c719e7b0ada68",
       "version": "interest-popularity-v2",
@@ -5183,31 +5197,46 @@
     {
       "id": "feed-ba7ec8e30d67bc6578d76a59",
       "version": "interest-popularity-v2",
-      "score": 45.77,
+      "score": 43.77,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
-        "Freshness": 9.77
+        "Freshness": 9.77,
+        "Topic already attempted today": -2
       }
     },
     {
       "id": "feed-75c12b195f2fd79cafdf0dd4",
       "version": "interest-popularity-v2",
-      "score": 42.22,
+      "score": 40.22,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
-        "Freshness": 6.22
+        "Freshness": 6.22,
+        "Topic already attempted today": -2
       }
     },
     {
       "id": "feed-1719a8eba9bc6d7b7ac27661",
       "version": "interest-popularity-v2",
-      "score": 33.55,
+      "score": 31.55,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Company performance or market movement": 12,
-        "Freshness": 3.55
+        "Freshness": 3.55,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-f8776f56164a8ff57b5ded29",
+      "version": "interest-popularity-v2",
+      "score": 26.01,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 4.01,
+        "Publisher already attempted today": -4,
+        "Country already attempted today": -2
       }
     }
   ]
