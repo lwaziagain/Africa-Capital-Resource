@@ -2295,7 +2295,7 @@
     "feed-fea0876a141d140170f21958": "outside_freshness_window",
     "feed-edff6fa5e731474bfe2bde00": "outside_freshness_window",
     "feed-a636248df9796bd8ef74abc8": "rejected",
-    "feed-de2302372f61944e79afafc7": "attempted"
+    "feed-de2302372f61944e79afafc7": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5277,8 +5277,8 @@
       "source_id": "techmoran-com",
       "category": "tech",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.005652",
       "actual_usd": "0.005652",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5302,7 +5302,8 @@
           "Freshness": 10.32,
           "Publisher already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-14T01:19:22.987885+00:00",
