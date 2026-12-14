@@ -1,5 +1,962 @@
 [
   {
+    "id": "feed-4641f9427dc1300c69093ea6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria plans new US consulates in Houston, Chicago to deepen diaspora ties",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T23:37:15+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria plans new US consulates in Houston, Chicago to deepen diaspora ties",
+        "url": "https://businessday.ng/news-2/article/nigeria-plans-new-us-consulates-in-houston-chicago-to-deepen-diaspora-ties/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-16f68ed7269a92e3adb1b6ec",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu heads to Miami’s Acqualina as G20 trip costs top $1m",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T22:16:15+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Tinubu heads to Miami’s Acqualina as G20 trip costs top $1m",
+        "url": "https://businessday.ng/news-2/article/tinubu-heads-to-miamis-acqualina-as-g20-trip-costs-top-1m/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ce062da5dc0944aa32c6647b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "US, Nigeria deepen creative economy ties as Nollywood targets global markets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T20:14:52+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "US, Nigeria deepen creative economy ties as Nollywood targets global markets",
+        "url": "https://businessday.ng/arts-and-life/article/us-nigeria-deepen-creative-economy-ties-as-nollywood-targets-global-markets/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-e1b09eb32ef239be2c73c7ac",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bioharb Global makes BusinessDay’s Top 100 Fastest-Growing SMEs 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T19:45:53+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Bioharb Global makes BusinessDay’s Top 100 Fastest-Growing SMEs 2026",
+        "url": "https://businessday.ng/business-economy/article/bioharb-global-makes-businessdays-top-100-fastest-growing-smes-2026/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-624ca7fcc27cd40d2539082a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NUPRC hails stable operations across asset as oil production hit 1.72mbpd in November",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T19:36:57+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NUPRC hails stable operations across asset as oil production hit 1.72mbpd in November",
+        "url": "https://businessday.ng/energy/oilandgas/article/nuprc-hails-stable-operations-across-asset-as-oil-production-hit-1-72mbpd-in-november/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-95433aa33f8ad5082f984cac",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi heads to Miami for G20 summit at Trump’s invitation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T19:11:36+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi heads to Miami for G20 summit at Trump’s invitation",
+        "url": "https://dailynewsegypt.com/2026/12/13/al-sisi-heads-to-miami-for-g20-summit-at-trumps-invitation/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-e89a357b1dbc8db52dce0177",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt steps up emergency preparedness ahead of forecast rainfall, adverse weather",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T19:07:55+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt steps up emergency preparedness ahead of forecast rainfall, adverse weather",
+        "url": "https://dailynewsegypt.com/2026/12/13/egypt-steps-up-emergency-preparedness-ahead-of-forecast-rainfall-adverse-weather/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-cd0381c1c38592f86f298543",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Former Channels Television top executive, Ladi Akeredolu-Ale, is dead",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T19:02:49+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Former Channels Television top executive, Ladi Akeredolu-Ale, is dead",
+        "url": "https://nairametrics.com/2026/12/13/former-channels-television-top-executive-ladi-akeredolu-ale-is-dead/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-3744094f271aa54ecd8c75d4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cairo seeks EU partnerships to boost industrial innovation, technology transfer",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:51:23+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cairo seeks EU partnerships to boost industrial innovation, technology transfer",
+        "url": "https://dailynewsegypt.com/2026/12/13/cairo-seeks-eu-partnerships-to-boost-industrial-innovation-technology-transfer/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-f5b071af4cc6483e850fd548",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:49:08+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month",
+        "url": "https://nairametrics.com/2026/12/13/nigerias-crude-oil-production-hits-1-52mbpd-in-november-meets-opec-quota-for-seventh-month/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-0c72b08f02cb335c8428942c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s FM warns against Israeli settlement expansion, unilateral actions in Nile Basin",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:45:28+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s FM warns against Israeli settlement expansion, unilateral actions in Nile Basin",
+        "url": "https://dailynewsegypt.com/2026/12/13/egypts-fm-warns-against-israeli-settlement-expansion-unilateral-actions-in-nile-basin/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-fd9e5d781345bfebed1a3edf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Government plans to develop Gargoub Economic Zone into integrated industrial, logistics hub",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:39:55+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Government plans to develop Gargoub Economic Zone into integrated industrial, logistics hub",
+        "url": "https://dailynewsegypt.com/2026/12/13/government-plans-to-develop-gargoub-economic-zone-into-integrated-industrial-logistics-hub/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-8a3b3e5c10e06f76e9e69e31",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Four GROHE training graduates, including two women, hired as technicians in Egypt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:36:01+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Four GROHE training graduates, including two women, hired as technicians in Egypt",
+        "url": "https://dailynewsegypt.com/2026/12/13/four-grohe-training-graduates-including-two-women-hired-as-technicians-in-egypt/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-10d0d20443d4001427505e1a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ship & C.R.E.W. targets logistics expansion through fleet upgrades, specialised services",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:32:40+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Ship & C.R.E.W. targets logistics expansion through fleet upgrades, specialised services",
+        "url": "https://dailynewsegypt.com/2026/12/13/ship-c-r-e-w-targets-logistics-expansion-through-fleet-upgrades-specialised-services/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-2fec9f4add9d380b7e99935a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt adds 33 historic buildings to Cairo’s architectural heritage register",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:23:48+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt adds 33 historic buildings to Cairo’s architectural heritage register",
+        "url": "https://dailynewsegypt.com/2026/12/13/egypt-adds-33-historic-buildings-to-cairos-architectural-heritage-register/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-a7fe38a98058f922bec84091",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ANC warns ambassadors over South Africa’s $31bn US minerals and LNG proposal",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:23:22+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "ANC warns ambassadors over South Africa’s $31bn US minerals and LNG proposal",
+        "url": "https://nairametrics.com/2026/12/13/anc-warns-ambassadors-over-south-africas-31bn-us-minerals-and-lng-proposal/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-914a33fc37c93aff6d1af79f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Taxpayers have until 31 December to apply for tax dispute settlements: ETA",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:04:49+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Taxpayers have until 31 December to apply for tax dispute settlements: ETA",
+        "url": "https://dailynewsegypt.com/2026/12/13/taxpayers-have-until-31-december-to-apply-for-tax-dispute-settlements-eta/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-d11f2ad78e00b7a9accf792f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hayat Egypt secures €40m financing from CIB",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T18:00:30+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Hayat Egypt secures €40m financing from CIB",
+        "url": "https://dailynewsegypt.com/2026/12/13/hayat-egypt-secures-e40m-financing-from-cib/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c328d6f5af4a6936536008e4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NNPC Secures 500MW Licence for Abuja Independent Power Plant",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T17:03:18+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NNPC Secures 500MW Licence for Abuja Independent Power Plant",
+        "url": "https://businesspost.ng/general/nnpc-secures-500mw-licence-for-abuja-independent-power-plant/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-f9bcf43cd26649572d1cfd98",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Veteran Broadcast Journalist Ladi Akeredolu-Ale Slumps at Supermarket, Dies",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:59:50+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Veteran Broadcast Journalist Ladi Akeredolu-Ale Slumps at Supermarket, Dies",
+        "url": "https://businesspost.ng/general/veteran-broadcast-journalist-ladi-akeredolu-ale-slumps-at-supermarket-dies/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-bfd9c8fbb208e4c5c31c870a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NDLEA arrests Bolivian grandmother with 5kg cocaine at Enugu airport, seizes 6.9 tonnes of cannabis",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:50:40+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NDLEA arrests Bolivian grandmother with 5kg cocaine at Enugu airport, seizes 6.9 tonnes of cannabis",
+        "url": "https://nairametrics.com/2026/12/13/ndlea-arrests-bolivian-grandmother-with-5kg-cocaine-at-enugu-airport-seizes-6-9-tonnes-of-cannabis/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-0c4685b9b9a1a72254551657",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Best performing balanced mutual funds in Nigeria as of November 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:41:03+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Best performing balanced mutual funds in Nigeria as of November 2026",
+        "url": "https://nairametrics.com/2026/12/13/best-performing-balanced-mutual-funds-in-nigeria-as-of-november-2026/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-31dddd1b50dda1b5376c91c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SERAP Asks ICC to Probe Political Violence Ahead of 2027 Elections",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:34:04+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "SERAP Asks ICC to Probe Political Violence Ahead of 2027 Elections",
+        "url": "https://businesspost.ng/general/serap-asks-icc-to-probe-political-violence-ahead-of-2027-elections/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-d3d131e93f1ff1bac49df02a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sun King Confirms No Human Casualties in Ogba Warehouse Fire",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:25:27+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Sun King Confirms No Human Casualties in Ogba Warehouse Fire",
+        "url": "https://businesspost.ng/general/sun-king-confirms-no-human-casualties-in-ogba-warehouse-fire/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-ba7ec8e30d67bc6578d76a59",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Meet the CEOs behind Nigeria’s 7 most downloaded loan apps",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:23:25+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Meet the CEOs behind Nigeria’s 7 most downloaded loan apps",
+        "url": "https://nairametrics.com/2026/12/13/meet-the-ceos-behind-nigerias-7-most-downloaded-loan-apps/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-118aec7d512581ff87a5f67d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Netflix beats Fox in $4 billion US World Cup broadcast rights deal",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T16:15:44+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Netflix beats Fox in $4 billion US World Cup broadcast rights deal",
+        "url": "https://nairametrics.com/2026/12/13/netflix-beats-fox-in-4-billion-us-world-cup-broadcast-rights-deal/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c07c666a7cd6fe7a91723d93",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos, Abuja housing deficit widens as affordability challenges persist despite new projects",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T15:25:12+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Lagos, Abuja housing deficit widens as affordability challenges persist despite new projects",
+        "url": "https://nairametrics.com/2026/12/13/lagos-abuja-housing-deficit-widens-as-affordability-challenges-persist-despite-new-projects/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-087add522043b719bf51c6a8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Review: Absa Next Wants to be More than Another Banking App",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T14:08:59+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Review: Absa Next Wants to be More than Another Banking App",
+        "url": "https://techmoran.com/2026/12/13/absa-next-wants-to-be-more-than-another-banking-app/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-6a5b3a11303f459769b825ad",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s manufactured goods trade deficit widens to N9.98 trillion in Q3 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T13:46:07+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s manufactured goods trade deficit widens to N9.98 trillion in Q3 2026",
+        "url": "https://nairametrics.com/2026/12/13/nigerias-manufactured-goods-trade-deficit-widens-to-n9-98-trillion-in-q3-2026/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-c6779199020c719e7b0ada68",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SEC warns regulatory uncertainty could deter foreign portfolio investment in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T13:30:15+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "SEC warns regulatory uncertainty could deter foreign portfolio investment in Nigeria",
+        "url": "https://nairametrics.com/2026/12/13/sec-warns-regulatory-uncertainty-could-deter-foreign-portfolio-investment-in-nigeria/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-2c3435a6f053147e1881bf00",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG orders emergency repairs on Benue federal roads ahead of Christmas, New Year",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T12:25:29+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FG orders emergency repairs on Benue federal roads ahead of Christmas, New Year",
+        "url": "https://nairametrics.com/2026/12/13/fg-orders-emergency-repairs-on-benue-federal-roads-ahead-of-christmas-new-year/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-7682fe19d59b5c2248404f34",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria faces growing security threats as violence disrupts communities, trade and political campaigns – SBM",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T11:42:25+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria faces growing security threats as violence disrupts communities, trade and political campaigns – SBM",
+        "url": "https://nairametrics.com/2026/12/13/nigeria-faces-growing-security-threats-as-violence-disrupts-communities-trade-and-political-campaigns-sbm/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-0340bb653bc667896fb306f2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Does the naira depreciate every December? We went back in history to find out",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T11:21:57+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Does the naira depreciate every December? We went back in history to find out",
+        "url": "https://nairametrics.com/2026/12/13/does-the-naira-depreciate-every-december-we-went-back-in-history-to-find-out/",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
     "id": "feed-86f0f5ed3f26557dea46a817",
     "kind": "syndicated",
     "status": "published",
@@ -286,6 +1243,64 @@
         "url": "https://businesspost.ng/showbiz/nollywood-titles-to-watch-on-dstv-this-december/",
         "date": "2026-12-13",
         "checked": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "feed-384baec46db302fa2cebcb74",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dar es Salaam Stock Exchange Week 50 of 2026: Equity Turnover Plunges -51.41% to TZS 16.85 Billion as MBP (+37.02%) Leads as Best Stock Performer",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T03:12:00+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Dar es Salaam Stock Exchange Week 50 of 2026: Equity Turnover Plunges -51.41% to TZS 16.85 Billion as MBP (+37.02%) Leads as Best Stock Performer",
+        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-50-2026",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "feed-75c12b195f2fd79cafdf0dd4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tanzania’s Epanko Graphite Project Gains EU Strategic Status and Access to European Financing and Buyer Support",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-14",
+    "eventDate": "",
+    "publishedAt": "2026-12-13T02:12:00+00:00",
+    "collectedAt": "2026-12-14T01:17:44+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Tanzania’s Epanko Graphite Project Gains EU Strategic Status and Access to European Financing and Buyer Support",
+        "url": "https://www.tanzaniainvest.com/mining/epanko-graphite-eu-strategic-project-status",
+        "date": "2026-12-13",
+        "checked": "2026-12-14"
       }
     ]
   },
