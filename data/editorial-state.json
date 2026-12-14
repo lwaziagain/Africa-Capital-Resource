@@ -2294,7 +2294,7 @@
     "feed-7c8f94acc76f5e1b4511baef": "outside_freshness_window",
     "feed-fea0876a141d140170f21958": "outside_freshness_window",
     "feed-edff6fa5e731474bfe2bde00": "outside_freshness_window",
-    "feed-a636248df9796bd8ef74abc8": "attempted"
+    "feed-a636248df9796bd8ef74abc8": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5236,8 +5236,8 @@
       "source_id": "techmoran-com",
       "category": "banking",
       "country": "Cameroon",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.022702",
       "actual_usd": "0.022702",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5267,7 +5267,8 @@
           "label": "Most Popular",
           "observedAt": "2026-12-14T16:18:51.739965+00:00"
         }
-      }
+      },
+      "reason": "Event date is future or too old for automatic reporting."
     }
   },
   "last_run": "2026-12-14T01:19:22.987885+00:00",
