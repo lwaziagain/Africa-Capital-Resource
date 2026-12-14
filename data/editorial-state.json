@@ -5306,11 +5306,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-14T01:19:22.987885+00:00",
+  "last_run": "2026-12-14T16:19:47.153219+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "1.961668",
-  "daily_attempts": 2,
+  "month_accounted_usd": "1.990022",
+  "daily_attempts": 4,
   "selection_preview": [
     {
       "id": "feed-de2302372f61944e79afafc7",
