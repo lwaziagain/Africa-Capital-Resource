@@ -2347,7 +2347,7 @@
     "feed-2e3d1180cfb35b0da198f79e": "outside_freshness_window",
     "feed-16f95d730902df603f5d2662": "outside_freshness_window",
     "feed-30128ab418aa36bbb0ba0bb8": "outside_freshness_window",
-    "feed-15c7dafd486350ea93d136ff": "attempted"
+    "feed-15c7dafd486350ea93d136ff": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5363,8 +5363,8 @@
       "source_id": "techmoran-com",
       "category": "banking",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.033936",
       "actual_usd": "0.033936",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5393,7 +5393,8 @@
           "Quantified financial development": 5,
           "Freshness": 11.22
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-14T16:19:47.153219+00:00",
