@@ -2347,7 +2347,8 @@
     "feed-2e3d1180cfb35b0da198f79e": "outside_freshness_window",
     "feed-16f95d730902df603f5d2662": "outside_freshness_window",
     "feed-30128ab418aa36bbb0ba0bb8": "outside_freshness_window",
-    "feed-15c7dafd486350ea93d136ff": "rejected"
+    "feed-15c7dafd486350ea93d136ff": "rejected",
+    "feed-d4b61bdd70e6e993b7717c61": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5404,18 +5405,6 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-15c7dafd486350ea93d136ff",
-      "version": "interest-popularity-v2",
-      "score": 62.22,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 11.22
-      }
-    },
-    {
       "id": "feed-d4b61bdd70e6e993b7717c61",
       "version": "interest-popularity-v2",
       "score": 53.97,
@@ -5455,6 +5444,17 @@
         "Investment, funding or ownership change": 16,
         "Quantified financial development": 5,
         "Freshness": 11.67
+      }
+    },
+    {
+      "id": "feed-99d2e5ab6af48cf8510ab20e",
+      "version": "interest-popularity-v2",
+      "score": 52.41,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Reported concrete development": 10,
+        "Freshness": 6.41
       }
     }
   ]
