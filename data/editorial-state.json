@@ -2349,7 +2349,7 @@
     "feed-30128ab418aa36bbb0ba0bb8": "outside_freshness_window",
     "feed-15c7dafd486350ea93d136ff": "rejected",
     "feed-d4b61bdd70e6e993b7717c61": "source_unavailable_or_insufficient",
-    "feed-93198f0132d704690cb69894": "attempted"
+    "feed-93198f0132d704690cb69894": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5404,8 +5404,8 @@
       "source_id": "businesspost-ng",
       "category": "markets",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.022014",
       "actual_usd": "0.022014",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5426,7 +5426,8 @@
           "Explicit African relevance": 18,
           "Freshness": 11.35
         }
-      }
+      },
+      "reason": "Event date is future or too old for automatic reporting."
     }
   },
   "last_run": "2026-12-14T16:19:47.153219+00:00",
