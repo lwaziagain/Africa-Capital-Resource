@@ -1,5 +1,1542 @@
 [
   {
+    "id": "feed-92299e773c99897bc259187a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rwanda names EU-sanctioned mines boss as mining minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Rwanda",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Rwanda names EU-sanctioned mines boss as mining minister",
+        "url": "https://miningmx.com/2026-12-15-rwanda-names-eu-sanctioned-mines-boss-as-mining-minister",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-1166a2f24efad041dba673c2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Orano eyes 2028 revival of Namibian uranium mine",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Namibia",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Orano eyes 2028 revival of Namibian uranium mine",
+        "url": "https://miningmx.com/2026-12-15-orano-eyes-2028-revival-of-namibian-uranium-mine",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-fc4731f4455d571a24326737",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Malawi looks to rare earths to ease dollar shortage",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Malawi looks to rare earths to ease dollar shortage",
+        "url": "https://miningmx.com/2026-12-15-malawi-looks-to-rare-earths-to-ease-dollar-shortage",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-2cc6e15812dc33304b37ac47",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenmare's fate in IRH's hands as deadline extended",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Kenmare's fate in IRH's hands as deadline extended",
+        "url": "https://miningmx.com/2026-12-15-kenmare-s-fate-in-irh-s-hands-as-deadline-extended",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-d6943e79286690e881fe0889",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rio Tinto earmarks additional $4bn for copper expansion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Rio Tinto earmarks additional $4bn for copper expansion",
+        "url": "https://miningmx.com/2026-12-14-rio-tinto-earmarks-additional-4bn-for-copper-expansion",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-4df1b9910ac9611859dda517",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EU sanctions Rwanda mining chief over Congo mineral trade",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Rwanda",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "EU sanctions Rwanda mining chief over Congo mineral trade",
+        "url": "https://miningmx.com/2026-12-14-eu-sanctions-rwanda-mining-chief-over-congo-mineral-trade",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-59eb7f63526bddcad0aec00d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sibanye-Stillwater extends Kwezi shaft’s life, preserves jobs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Sibanye-Stillwater extends Kwezi shaft’s life, preserves jobs",
+        "url": "https://miningmx.com/news/2026-12-11-sibanye-stillwater-extends-kwezi-shaft-s-life-preserves-jobs",
+        "date": "",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-4e3ece90c856ba4804de9fd5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kuda Opens Abuja Office After National Operating Licence Acquisition",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T06:01:45+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Kuda Opens Abuja Office After National Operating Licence Acquisition",
+        "url": "https://businesspost.ng/banking/kuda-opens-abuja-office-after-national-operating-licence-acquisition/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-1763a6adba77ebdcdcf68b18",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Unlocking institutional African capital – how Ghana’s pension funds came to anchor a fund-of-funds",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "personal-finance",
+    "also": [],
+    "country": "Ghana",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T06:00:17+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "Unlocking institutional African capital – how Ghana’s pension funds came to anchor a fund-of-funds",
+        "url": "https://disruptafrica.com/2026/12/16/unlocking-institutional-african-capital-how-ghanas-pension-funds-came-to-anchor-a-fund-of-funds/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-f411c3150086ab76dcdb1c70",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Every electric car you can buy in South Africa in late 2026, ranked by price",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T06:00:00+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Every electric car you can buy in South Africa in late 2026, ranked by price",
+        "url": "https://techcentral.co.za/every-electric-car-south-africa-late-2026-ranked-by-price/289660/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-bcfdf541aae87409e63f10f7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "International Breweries, Jaiz Bank Lift Stock Market by 0.07%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:41:51+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "International Breweries, Jaiz Bank Lift Stock Market by 0.07%",
+        "url": "https://businesspost.ng/economy/international-breweries-jaiz-bank-lift-stock-market-by-0-07/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-6d9a33b328d8bd899861ac43",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "West African ports need better use of data, not more digital platforms",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:35:21+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "West African ports need better use of data, not more digital platforms",
+        "url": "https://businessday.ng/opinion/article/west-african-ports-need-better-use-of-data-not-more-digital-platforms/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-966515aa3ae1852ae3331a6a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Minimum pension guarantee: A 12-year delay that condemned retirees to poverty",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "personal-finance",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:30:49+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Minimum pension guarantee: A 12-year delay that condemned retirees to poverty",
+        "url": "https://businessday.ng/editorial/article/minimum-pension-guarantee-a-12-year-delay-that-condemned-retirees-to-poverty/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-058310e04c4bd3167df139f5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Homeless in retirement: The plight of railway pensioners",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "personal-finance",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:20:36+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Homeless in retirement: The plight of railway pensioners",
+        "url": "https://businessday.ng/features/article/homeless-in-retirement-the-plight-of-railway-pensioners/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-687f2062b3581ed3fb0850bf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rivers United maintain momentum, Nasarawa United run riot as Rangers stun Enyimba in NPFL Matchweek 17",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:10:58+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Rivers United maintain momentum, Nasarawa United run riot as Rangers stun Enyimba in NPFL Matchweek 17",
+        "url": "https://businessday.ng/opinion/article/rivers-united-maintain-momentum-nasarawa-united-run-riot-as-rangers-stun-enyimba-in-npfl-matchweek-17/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-867e76d8d110d0e7ec95a419",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oil Prices Fall 2% as Demand Concerns Offset Middle East Tensions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:05:55+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Oil Prices Fall 2% as Demand Concerns Offset Middle East Tensions",
+        "url": "https://businesspost.ng/economy/oil-prices-fall-2-as-demand-concerns-offset-middle-east-tensions/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-540562363bf3135701d74111",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Beyond New Year Resolutions: How to set financial goals you can actually achieve",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T05:00:59+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Beyond New Year Resolutions: How to set financial goals you can actually achieve",
+        "url": "https://businessday.ng/columnist/article/beyond-new-year-resolutions-how-to-set-financial-goals-you-can-actually-achieve/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-f4844111cf9819e399aface1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tanzania and China Sign TZS 367 Billion Agreements as China Cancels TZS 40.17 Billion Loan",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T02:15:00+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Tanzania and China Sign TZS 367 Billion Agreements as China Cancels TZS 40.17 Billion Loan",
+        "url": "https://www.tanzaniainvest.com/economy/china-367-billion-agreements-loan-cancellation",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-71364c878396ca37aa3fe9be",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nearly 7 in 10 APAC Jobseekers Prefer AI for Key Recruitment Tasks, PERSOL Survey Reveals",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T02:00:00+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nearly 7 in 10 APAC Jobseekers Prefer AI for Key Recruitment Tasks, PERSOL Survey Reveals",
+        "url": "https://businesspost.ng/media-outreach/nearly-7-in-10-apac-jobseekers-prefer-ai-for-key-recruitment-tasks-persol-survey-reveals/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-ca312ae728fdb3d2e440fb89",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Harvey Norman Launches Car Giveaway for Flagship Store’s 2-Year Anniversary",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T02:00:00+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Harvey Norman Launches Car Giveaway for Flagship Store’s 2-Year Anniversary",
+        "url": "https://businesspost.ng/media-outreach/harvey-norman-launches-car-giveaway-for-flagship-stores-2-year-anniversary/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-16d7563dae2fc7d2b1b7b697",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Unlocking Biological Instincts: ORIJEN™ Chunks & Shreds Wet Cat Food Series",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T02:00:00+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Unlocking Biological Instincts: ORIJEN™ Chunks & Shreds Wet Cat Food Series",
+        "url": "https://businesspost.ng/media-outreach/unlocking-biological-instincts-orijen-chunks-shreds-wet-cat-food-series/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-84d544cfffb2d8122d8819d1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EVERSILK Launches Noël en Soie Holiday Campaign Featuring Premium Mulberry Silk Sleep Accessories and Savings of Up to €45",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T01:30:00+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "EVERSILK Launches Noël en Soie Holiday Campaign Featuring Premium Mulberry Silk Sleep Accessories and Savings of Up to €45",
+        "url": "https://businesspost.ng/media-outreach/eversilk-launches-noel-en-soie-holiday-campaign-featuring-premium-mulberry-silk-sleep-accessories-and-savings-of-up-to-e45/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-5190d7db928ba803585a5de0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Planning minister stresses need to mobilise investment, boost private sector role in financing innovation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:32:35+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Planning minister stresses need to mobilise investment, boost private sector role in financing innovation",
+        "url": "https://dailynewsegypt.com/2026/12/15/planning-minister-stresses-need-to-mobilise-investment-boost-private-sector-role-in-financing-innovation/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-7bc59eaf1f6c126a18965dd5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Arab Bridge Maritime to launch Nefertiti vessel with capacity for 110 trucks, 250 passengers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:25:33+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Arab Bridge Maritime to launch Nefertiti vessel with capacity for 110 trucks, 250 passengers",
+        "url": "https://dailynewsegypt.com/2026/12/15/arab-bridge-maritime-to-launch-nefertiti-vessel-with-capacity-for-110-trucks-250-passengers/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-cbe571733008c5c0ab50f986",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Qatar’s Sahtna to invest EGP 1bn in pharmaceutical plant in Egypt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:21:23+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Qatar’s Sahtna to invest EGP 1bn in pharmaceutical plant in Egypt",
+        "url": "https://dailynewsegypt.com/2026/12/15/qatars-sahtna-to-invest-egp-1bn-in-pharmaceutical-plant-in-egypt/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-1bddb4ceb69939428441dcdb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Industry Ministry receives 43 applications for rooftop solar installations under Shams El-Senaa initiative",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:16:31+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Industry Ministry receives 43 applications for rooftop solar installations under Shams El-Senaa initiative",
+        "url": "https://dailynewsegypt.com/2026/12/15/industry-ministry-receives-43-applications-for-rooftop-solar-installations-under-shams-el-senaa-initiative/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-180695392eada560145e7643",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, UK explore financing support to help Egyptian companies expand into African markets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:11:14+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, UK explore financing support to help Egyptian companies expand into African markets",
+        "url": "https://dailynewsegypt.com/2026/12/15/egypt-uk-explore-financing-support-to-help-egyptian-companies-expand-into-african-markets/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-1b962c8a76baa81499cfa34c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt launches digital tourism campaign across seven key international markets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:07:34+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt launches digital tourism campaign across seven key international markets",
+        "url": "https://dailynewsegypt.com/2026/12/15/egypt-launches-digital-tourism-campaign-across-seven-key-international-markets/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-ec11e659f8e9da47fbda0b30",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Petroleum minister highlights Egypt’s flare gas utilisation, methane reduction efforts at Windsor Dialogue",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T19:03:28+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Petroleum minister highlights Egypt’s flare gas utilisation, methane reduction efforts at Windsor Dialogue",
+        "url": "https://dailynewsegypt.com/2026/12/15/petroleum-minister-highlights-egypts-flare-gas-utilisation-methane-reduction-efforts-at-windsor-dialogue/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-e2c9b25c9154a2f8b444fb66",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi holds talks with five leaders on sidelines of Miami G20 summit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T18:57:28+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi holds talks with five leaders on sidelines of Miami G20 summit",
+        "url": "https://dailynewsegypt.com/2026/12/15/al-sisi-holds-talks-with-five-leaders-on-sidelines-of-miami-g20-summit/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-a937586e01657116b330b4c7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "‘Those moments restore my faith in humanity’: 12,000 runners from 121 nations race at Egypt’s Pyramids",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T18:53:36+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "‘Those moments restore my faith in humanity’: 12,000 runners from 121 nations race at Egypt’s Pyramids",
+        "url": "https://dailynewsegypt.com/2026/12/15/those-moments-restore-my-faith-in-humanity-12000-runners-from-121-nations-race-at-egypts-pyramids/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-0ace9bcaec2e5ec46c4ad498",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al Ahly president El-Khatib undergoes eight-hour pancreatic tumour surgery in Germany",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T18:41:19+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al Ahly president El-Khatib undergoes eight-hour pancreatic tumour surgery in Germany",
+        "url": "https://dailynewsegypt.com/2026/12/15/al-ahly-president-el-khatib-undergoes-eight-hour-pancreatic-tumour-surgery-in-germany/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-faacd3bb83b8f95ac82916e2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG Lights up UNIPORT, FUNAAB With 14.2MWp Solar Installations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T17:41:04+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "FG Lights up UNIPORT, FUNAAB With 14.2MWp Solar Installations",
+        "url": "https://businesspost.ng/education/fg-lights-up-uniport-funaab-with-14-2mwp-solar-installations/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-c5d6dd3c9defcb8ccd3d1d13",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T17:37:22+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners",
+        "url": "https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-69d1684016b72330403a2082",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BlackRock Cautions Nigeria Against Reversing Fuel Subsidy, FX Reforms",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T17:15:14+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "BlackRock Cautions Nigeria Against Reversing Fuel Subsidy, FX Reforms",
+        "url": "https://businesspost.ng/economy/blackrock-cautions-nigeria-against-reversing-fuel-subsidy-fx-reforms/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-ed60ef7a1dfe9f8f36f4cd2c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NNPC, Renaissance Seal MoU for $12bn Olokola LNG Project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T16:55:08+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NNPC, Renaissance Seal MoU for $12bn Olokola LNG Project",
+        "url": "https://businesspost.ng/economy/nnpc-renaissance-seal-mou-for-12bn-olokola-lng-project/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-5e5ae477309326a1e215298b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cheaper Cross-Border Payments in Africa? The Savings Are Still Unproven",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T14:57:06+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Cheaper Cross-Border Payments in Africa? The Savings Are Still Unproven",
+        "url": "https://techafricanews.com/2026/12/15/cheaper-cross-border-payments-in-africa-the-savings-are-still-unproven/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-0d2724d42349265536a1118f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s SysIN Raises $110,000 to Expand Economic Data Platform Across Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T14:34:27+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Nigeria’s SysIN Raises $110,000 to Expand Economic Data Platform Across Africa",
+        "url": "https://techmoran.com/2026/12/15/nigerias-sysin-raises-110000-to-expand-economic-data-platform-across-africa/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-b83a9460b013ebf31139c5b0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Real Eskom bills outstrip approved increases, Nersa finds",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T14:33:46+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Real Eskom bills outstrip approved increases, Nersa finds",
+        "url": "https://techcentral.co.za/nersa-eskom-tariff-increases-poor-predictor-bills/289664/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-8a0a5a795c9a63c482b5e5da",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hercle Partners CrissCross to Streamline Cross-Border Payments Between Europe and Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T14:29:06+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Hercle Partners CrissCross to Streamline Cross-Border Payments Between Europe and Africa",
+        "url": "https://techafricanews.com/2026/12/15/hercle-crisscross-cross-border-payments-europe-africa/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-82eeab0a1a82e4bd5367c680",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T14:19:16+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents",
+        "url": "https://techmoran.com/2026/12/15/egypts-tuner-raises-1-5-million-to-build-testing-infrastructure-for-ai-voice-agents/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-c7ba1a1f25927735dfeac64c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Miru Systems Defends KSh1.12 Billion IEBC Election Technology Contract Against Smartmatic",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:32:38+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Miru Systems Defends KSh1.12 Billion IEBC Election Technology Contract Against Smartmatic",
+        "url": "https://techmoran.com/2026/12/15/miru-systems-defends-ksh1-12-billion-iebc-election-technology-contract-against-smartmatic/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-326fab5f3db8cfd0956f9804",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kuda opens Abuja branch as digital-first banks lean into physical touchpoints",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:29:57+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Kuda opens Abuja branch as digital-first banks lean into physical touchpoints",
+        "url": "https://techcabal.com/2026/12/15/kuda-abuja-branch-physical-banking/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-b2492db90b9606fc4580f001",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian inflation continues gradual decline before January’s election",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:28:36+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "cnbcafrica-com",
+    "sources": [
+      {
+        "name": "CNBC Africa",
+        "title": "Nigerian inflation continues gradual decline before January’s election",
+        "url": "https://cms.cnbcafrica.com/2026/nigerian-inflation-continues-gradual-decline-before-januarys-election/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-187db8dbb5e9eb051bf78dae",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s Winich Farms Secures $500,000 From Sahel Capital to Expand Farmer Financing Platform",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:26:59+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Nigeria’s Winich Farms Secures $500,000 From Sahel Capital to Expand Farmer Financing Platform",
+        "url": "https://techmoran.com/2026/12/15/nigerias-winich-farms-secures-500000-from-sahel-capital-to-expand-farmer-financing-platform/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-34820a2dafa27ab02d68efb6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Flutterwave expands into Hong Kong to connect Chinese businesses to Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:22:21+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Flutterwave expands into Hong Kong to connect Chinese businesses to Africa",
+        "url": "https://techcabal.com/2026/12/15/flutterwave-expands-into-hong-kong/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-dfedc6db5018f56271c10d1a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Angola approves QatarEnergy’s acquisition of 27.5% stake in Block 28",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Angola",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:18:03+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "cnbcafrica-com",
+    "sources": [
+      {
+        "name": "CNBC Africa",
+        "title": "Angola approves QatarEnergy’s acquisition of 27.5% stake in Block 28",
+        "url": "https://cms.cnbcafrica.com/2026/angola-approves-qatarenergys-acquisition-of-27-5-stake-in-block-28/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-497a78c98ab52274d967defd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Zand Partners VaultsPay to Strengthen Merchant Payment Services in UAE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:16:16+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Zand Partners VaultsPay to Strengthen Merchant Payment Services in UAE",
+        "url": "https://techafricanews.com/2026/12/15/zand-vaultspay-merchant-payment-services-uae/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-dbbaa8b411af254daadeaaeb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Greenwheels Secures $12 Million to Expand Electric Motorcycle Fleets in Kenya and Ghana",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:13:21+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Greenwheels Secures $12 Million to Expand Electric Motorcycle Fleets in Kenya and Ghana",
+        "url": "https://techmoran.com/2026/12/15/greenwheels-secures-12-million-to-expand-electric-motorcycle-fleets-in-kenya-and-ghana/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-ff5923f94c450acd8d225abf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Qatar Islamic Bank Adds Five New Features to Its Mobile Banking App",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:09:59+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Qatar Islamic Bank Adds Five New Features to Its Mobile Banking App",
+        "url": "https://techafricanews.com/2026/12/15/qatar-islamic-bank-adds-five-features-mobile-app/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-5ab5ce53539f670e80cf6164",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "In memoriam: The African startups that couldn’t make it to 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "startups",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:09:44+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "In memoriam: The African startups that couldn’t make it to 2027",
+        "url": "https://techcabal.com/2026/12/15/startups-that-shut-down-in-2026/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-d2ffc87a52e8543aac25c860",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Snowflake Partners Core42 to Explore Sovereign AI Data Cloud Offering in UAE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:05:40+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Snowflake Partners Core42 to Explore Sovereign AI Data Cloud Offering in UAE",
+        "url": "https://techafricanews.com/2026/12/15/snowflake-partners-core42-to-explore-sovereign-ai-data-cloud-offering-in-uae/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-eefa574598cc711d0220212e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Commvault Partners BPS to Expand Managed Cyber Resilience Services Across the Gulf",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-15T13:01:07+00:00",
+    "collectedAt": "2026-12-16T06:26:36+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "Commvault Partners BPS to Expand Managed Cyber Resilience Services Across the Gulf",
+        "url": "https://techafricanews.com/2026/12/15/commvault-bps-managed-cyber-resilience-services-gulf/",
+        "date": "2026-12-15",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "feed-d4b61bdd70e6e993b7717c61",
     "kind": "syndicated",
     "status": "published",

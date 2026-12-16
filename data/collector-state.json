@@ -3,49 +3,49 @@
     "nairametrics-com": {
       "feed": "https://nairametrics.com/feed/",
       "lastSuccess": "2026-12-15T12:58:15+00:00",
-      "failures": 0,
+      "failures": 1,
       "etag": "W/\"007023eaa520376c91856424da7b5348\"",
       "lastModified": "Tue, 15 Dec 2026 12:52:00 GMT"
     },
     "businesstech-co-za": {
-      "failures": 50
+      "failures": 51
     },
     "techcentral-co-za": {
       "feed": "https://techcentral.co.za/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
       "etag": "",
       "lastModified": ""
     },
     "techcabal-com": {
       "feed": "https://techcabal.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "\"9c94652e788aa6cb642259a04c541e2c\"",
-      "lastModified": "Tue, 15 Dec 2026 12:45:18 GMT"
+      "etag": "\"d966112004a81aef8c2ad9324fd7f406\"",
+      "lastModified": "Tue, 15 Dec 2026 17:37:25 GMT"
     },
     "techpoint-africa": {
-      "failures": 50
+      "failures": 51
     },
     "disruptafrica-com": {
       "feed": "https://disruptafrica.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "\"34f345d24d7c87ec3253fc0b590785e4\"",
-      "lastModified": "Tue, 15 Dec 2026 09:00:40 GMT"
+      "etag": "\"722bc293b174b7607bf31d1dba4b7637\"",
+      "lastModified": "Wed, 16 Dec 2026 06:00:17 GMT"
     },
     "itweb-co-za": {
       "failures": 0,
       "feed": "https://www.itweb.co.za/rss",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "etag": "",
       "lastModified": ""
     },
     "mybroadband-co-za": {
-      "failures": 50
+      "failures": 51
     },
     "dailyinvestor-com": {
-      "failures": 50
+      "failures": 51
     },
     "miningweekly-com": {
       "failures": 4
@@ -55,65 +55,65 @@
     },
     "miningmx-com": {
       "feed": "https://miningmx.com/atom/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
       "etag": "",
-      "lastModified": "Sun, 13 Dec 2026 21:52:35 GMT"
+      "lastModified": "Wed, 16 Dec 2026 04:52:19 GMT"
     },
     "bizcommunity-com": {
       "failures": 0,
       "feed": "https://www.bizcommunity.africa/rss/410/1/ct-1.html",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "etag": "",
-      "lastModified": "Tue, 15 Dec 2026 12:58:26 GMT"
+      "lastModified": "Wed, 16 Dec 2026 06:26:58 GMT"
     },
     "businessday-ng": {
       "feed": "https://businessday.ng/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "\"1b358cab59fc2e260345a4cd2f415200\"",
-      "lastModified": "Tue, 15 Dec 2026 11:57:22 GMT"
+      "etag": "\"92687204a7cb88744a0cd054cd994f85\"",
+      "lastModified": "Wed, 16 Dec 2026 05:35:21 GMT"
     },
     "businesspost-ng": {
       "failures": 0,
       "feed": "https://businesspost.ng/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
-      "etag": "\"1ca9b090cefebef2107c2a7d54b6405b\"",
-      "lastModified": "Tue, 15 Dec 2026 10:23:52 GMT"
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
+      "etag": "\"bed4ce881fd62fdf7884ff3917dd30f1\"",
+      "lastModified": "Wed, 16 Dec 2026 06:01:45 GMT"
     },
     "thebrief-com-na": {
-      "failures": 50
+      "failures": 51
     },
     "tanzaniainvest-com": {
       "feed": "https://www.tanzaniainvest.com/feed",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "W/\"7529b90e5bb9a3c38a4f73d8738d6dee\"",
-      "lastModified": "Tue, 15 Dec 2026 04:14:04 GMT"
+      "etag": "W/\"2c9a239c20f5cde32d7b6266d6eec5ba\"",
+      "lastModified": "Wed, 16 Dec 2026 02:15:00 GMT"
     },
     "kenyanwallstreet-com": {
-      "failures": 50
+      "failures": 51
     },
     "techmoran-com": {
       "feed": "https://techmoran.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "W/\"5051f1e6360b53e37e9a2173a856b1cc\"",
-      "lastModified": "Tue, 15 Dec 2026 12:35:20 GMT"
+      "etag": "W/\"f39d2e7efa76407e54c4faeeb432982d\"",
+      "lastModified": "Tue, 15 Dec 2026 14:36:03 GMT"
     },
     "techweez-com": {
       "failures": 5
     },
     "techafricanews-com": {
       "feed": "https://techafricanews.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "\"7d5479bd6912d9d6b32bc561f37c9780\"",
-      "lastModified": "Tue, 15 Dec 2026 12:43:14 GMT"
+      "etag": "\"2fa0ff4f9b76e2d45dc30cb1debdc3a8\"",
+      "lastModified": "Tue, 15 Dec 2026 15:06:07 GMT"
     },
     "africaprivateequitynews-com": {
       "feed": "https://africaprivateequitynews.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
       "etag": "\"4486ac9f3ebecbbaf00cde6e49bad928\"",
       "lastModified": "Fri, 01 Dec 2023 13:45:47 GMT"
@@ -121,16 +121,16 @@
     "cnbcafrica-com": {
       "failures": 0,
       "feed": "https://cms.cnbcafrica.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
-      "etag": "\"704fb8be574f14ff0aa40def372be926\"",
-      "lastModified": "Tue, 15 Dec 2026 12:49:37 GMT"
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
+      "etag": "\"2df34f3be80bc4686dc71fdc9689eebc\"",
+      "lastModified": "Tue, 15 Dec 2026 13:29:20 GMT"
     },
     "dailynewsegypt-com": {
       "feed": "https://dailynewsegypt.com/feed/",
-      "lastSuccess": "2026-12-15T12:58:15+00:00",
+      "lastSuccess": "2026-12-16T06:26:36+00:00",
       "failures": 0,
-      "etag": "\"431e3245612428daf2fa8f986c1488f0\"",
-      "lastModified": "Mon, 14 Dec 2026 18:28:13 GMT"
+      "etag": "\"67e8cec62728da182faed95c00a0d367\"",
+      "lastModified": "Tue, 15 Dec 2026 19:32:35 GMT"
     }
   }
 }
