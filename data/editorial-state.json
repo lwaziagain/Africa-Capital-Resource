@@ -2486,7 +2486,7 @@
     "feed-c2f76faf22b5952f069cb64e": "outside_freshness_window",
     "feed-5f3be7ffbadee48e90fbf233": "outside_freshness_window",
     "feed-bf95a3481972b25d76315f4d": "outside_freshness_window",
-    "feed-52b7184da1917136756ff533": "attempted"
+    "feed-52b7184da1917136756ff533": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5648,8 +5648,8 @@
       "source_id": "techmoran-com",
       "category": "tech",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.032656",
       "actual_usd": "0.032656",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5687,7 +5687,8 @@
           "label": "Most Popular",
           "observedAt": "2026-12-16T17:31:04.048637+00:00"
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-16T06:28:32.944729+00:00",
