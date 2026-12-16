@@ -2383,7 +2383,7 @@
     "feed-c07c666a7cd6fe7a91723d93": "outside_freshness_window",
     "feed-087add522043b719bf51c6a8": "outside_freshness_window",
     "feed-6a5b3a11303f459769b825ad": "outside_freshness_window",
-    "feed-f4844111cf9819e399aface1": "attempted"
+    "feed-f4844111cf9819e399aface1": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5469,8 +5469,8 @@
       "source_id": "tanzaniainvest-com",
       "category": "banking",
       "country": "Tanzania",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.037608",
       "actual_usd": "0.037608",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5498,7 +5498,8 @@
           "Reported concrete development": 10,
           "Freshness": 10.95
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-15T13:00:13.244855+00:00",
