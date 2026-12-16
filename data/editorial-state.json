@@ -2496,7 +2496,7 @@
     "feed-9a815eeab84b4ea7a701aa55": "outside_freshness_window",
     "feed-ebe6d51f178353fb7f344b1c": "outside_freshness_window",
     "feed-94547737af9bd9f51e4e63bb": "rejected",
-    "feed-9872675cf0ffe1d277f77973": "attempted"
+    "feed-9872675cf0ffe1d277f77973": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5784,8 +5784,8 @@
       "source_id": "businessday-ng",
       "category": "personal-finance",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.00738",
       "actual_usd": "0.00738",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5807,7 +5807,8 @@
           "Explicit African relevance": 18,
           "Freshness": 9.98
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-16T17:32:12.697825+00:00",
