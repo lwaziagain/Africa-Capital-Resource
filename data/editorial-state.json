@@ -2495,7 +2495,7 @@
     "feed-6689f77d1ebd3c5fb0913eb3": "outside_freshness_window",
     "feed-9a815eeab84b4ea7a701aa55": "outside_freshness_window",
     "feed-ebe6d51f178353fb7f344b1c": "outside_freshness_window",
-    "feed-94547737af9bd9f51e4e63bb": "attempted"
+    "feed-94547737af9bd9f51e4e63bb": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5745,8 +5745,8 @@
       "source_id": "techmoran-com",
       "category": "tech",
       "country": "Kenya",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.009112",
       "actual_usd": "0.009112",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -5774,7 +5774,8 @@
           "label": "Most Popular",
           "observedAt": "2026-12-16T23:31:55.740367+00:00"
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-16T17:32:12.697825+00:00",
