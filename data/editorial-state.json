@@ -2486,7 +2486,8 @@
     "feed-c2f76faf22b5952f069cb64e": "outside_freshness_window",
     "feed-5f3be7ffbadee48e90fbf233": "outside_freshness_window",
     "feed-bf95a3481972b25d76315f4d": "outside_freshness_window",
-    "feed-52b7184da1917136756ff533": "rejected"
+    "feed-52b7184da1917136756ff533": "rejected",
+    "feed-ab6692e6d427f79c14f38790": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3813,7 +3814,8 @@
     "93198f0132d704690cb69894a0c610821cb51bfa0482a85aa042d2a634310dd4",
     "f4844111cf9819e399aface18b43497ea53717e8d4e9ca5a45c0eff355f86382",
     "fdd930b742e79e106f31261348a516b783a4f7ad736ff1b7b6b039929045d115",
-    "52b7184da1917136756ff533a3a43da2f4f1b95429c12500e5be19b450b1704a"
+    "52b7184da1917136756ff533a3a43da2f4f1b95429c12500e5be19b450b1704a",
+    "ab6692e6d427f79c14f3879002e5b7b7974054eac8919729a81872faf8415580"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -5689,6 +5691,31 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-ab6692e6d427f79c14f38790": {
+      "started_at": "2026-12-16T17:31:20.974409+00:00",
+      "source_id": "nairametrics-com",
+      "category": "banking",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-ab6692e6d427f79c14f38790",
+        "version": "interest-popularity-v2",
+        "score": 68.08,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Quantified financial development": 5,
+          "Freshness": 11.08,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-16T06:28:32.944729+00:00",
@@ -5697,27 +5724,6 @@
   "month_accounted_usd": "2.087874",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-52b7184da1917136756ff533",
-      "version": "interest-popularity-v2",
-      "score": 84.55,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Cross-border reach": 6,
-        "Freshness": 11.55,
-        "Listed as popular by the publisher": 18,
-        "Country already attempted today": -2
-      },
-      "popularity": {
-        "sourceId": "techmoran-com",
-        "listUrl": "https://techmoran.com/",
-        "label": "Most Popular",
-        "observedAt": "2026-12-16T17:31:04.048637+00:00"
-      }
-    },
     {
       "id": "feed-ab6692e6d427f79c14f38790",
       "version": "interest-popularity-v2",
@@ -5729,23 +5735,6 @@
         "Quantified financial development": 5,
         "Freshness": 11.08,
         "Topic already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-94547737af9bd9f51e4e63bb",
-      "version": "interest-popularity-v2",
-      "score": 65.65,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 11.65,
-        "Listed as popular by the publisher": 18
-      },
-      "popularity": {
-        "sourceId": "techmoran-com",
-        "listUrl": "https://techmoran.com/",
-        "label": "Most Popular",
-        "observedAt": "2026-12-16T17:31:04.048637+00:00"
       }
     },
     {
@@ -5769,6 +5758,35 @@
         "Explicit African relevance": 18,
         "Freshness": 10.55,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-94547737af9bd9f51e4e63bb",
+      "version": "interest-popularity-v2",
+      "score": 59.65,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 11.65,
+        "Listed as popular by the publisher": 18,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2
+      },
+      "popularity": {
+        "sourceId": "techmoran-com",
+        "listUrl": "https://techmoran.com/",
+        "label": "Most Popular",
+        "observedAt": "2026-12-16T17:31:04.048637+00:00"
+      }
+    },
+    {
+      "id": "feed-867978a07fb86d2a01db58e5",
+      "version": "interest-popularity-v2",
+      "score": 53.44,
+      "signals": {
+        "Household or economy-wide impact": 24,
+        "Explicit African relevance": 18,
+        "Freshness": 11.44
       }
     }
   ]
