@@ -1,5 +1,527 @@
 [
   {
+    "id": "feed-5b8f3e1531584143bb36fb0f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cédric Atangana, WeCashUp and the MOBILE MONEY® Trademark Claims",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T22:17:15+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Cédric Atangana, WeCashUp and the MOBILE MONEY® Trademark Claims",
+        "url": "https://techmoran.com/2026/12/17/cedric-atangana-wecashup-and-the-mobile-money-trademark-claims/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-29c46a2936cf0d0405c7c575",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG, states, LGs share N2.32trn November revenue as VAT receipts decline",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T20:45:34+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG, states, LGs share N2.32trn November revenue as VAT receipts decline",
+        "url": "https://businessday.ng/business-economy/article/fg-states-lgs-share-n2-32trn-november-revenue-as-vat-receipts-decline/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-07df279c213a5f908d1ba3dc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Abuja Court forecloses Sowore’s defence in Tinubu cyberbullying trial",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T20:35:26+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Abuja Court forecloses Sowore’s defence in Tinubu cyberbullying trial",
+        "url": "https://businessday.ng/news/legal-business/article/abuja-court-forecloses-sowores-defence-in-tinubu-cyberbullying-trial/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-b1607661e1313f4f08aced5c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pharma manufacturers must translate N24bn tax waivers into lower medicine prices – Pate",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T20:31:06+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Pharma manufacturers must translate N24bn tax waivers into lower medicine prices – Pate",
+        "url": "https://businessday.ng/health/article/pharma-manufacturers-must-translate-n24bn-tax-waivers-into-lower-medicine-prices-pate/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-6f88786ce531191455932e2a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "N135.5bn NGF funds: Court orders CBN, NFIU to trace $100m",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T20:28:06+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "N135.5bn NGF funds: Court orders CBN, NFIU to trace $100m",
+        "url": "https://businessday.ng/news/legal-business/article/n135-5bn-ngf-funds-court-orders-cbn-nfiu-to-trace-100m/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-395f68655b1dd3b15238b6f9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG urges universities to sustain entrepreneurship programme beyond initial funding",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T20:23:33+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG urges universities to sustain entrepreneurship programme beyond initial funding",
+        "url": "https://businessday.ng/education/article/fg-urges-universities-to-sustain-entrepreneurship-programme-beyond-initial-funding/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-829131708c2d0e8089df6d47",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian stocks gain N462 billion as industrial and insurance stocks spearhead rally",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T19:43:56+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian stocks gain N462 billion as industrial and insurance stocks spearhead rally",
+        "url": "https://nairametrics.com/2026/12/16/nigerian-stocks-gain-n462-billion-as-industrial-and-insurance-stocks-spearhead-rally/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-5ee63446e9ce58ca1c23404f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Enugu Air resumes London flights under direct UK route assignment",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T19:22:11+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Enugu Air resumes London flights under direct UK route assignment",
+        "url": "https://nairametrics.com/2026/12/16/enugu-air-resumes-london-flights-under-direct-uk-route-assignment/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-0213090dcdabbd2ee0eefbcd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SCZONE seeks to attract more Chinese investment in value-added industries, advanced technologies",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T19:02:52+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "SCZONE seeks to attract more Chinese investment in value-added industries, advanced technologies",
+        "url": "https://dailynewsegypt.com/2026/12/16/sczone-seeks-to-attract-more-chinese-investment-in-value-added-industries-advanced-technologies/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-4a2485cead4ffc4a81ee9202",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Government committed to halting new National Investment Bank lending to state entities: Minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:56:48+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Government committed to halting new National Investment Bank lending to state entities: Minister",
+        "url": "https://dailynewsegypt.com/2026/12/16/government-committed-to-halting-new-national-investment-bank-lending-to-state-entities-minister/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-45ecb953f426e4d32d9ed08f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBE to decide on Egyptian pound interest rates for final time in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:47:21+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "CBE to decide on Egyptian pound interest rates for final time in 2026",
+        "url": "https://dailynewsegypt.com/2026/12/16/cbe-to-decide-on-egyptian-pound-interest-rates-for-final-time-in-2026/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-f9cbc023db5f377b45d083cf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kouchouk tells Wafd Party tax revenue rose EGP 1.2tn in two years without higher rates",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:38:04+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Kouchouk tells Wafd Party tax revenue rose EGP 1.2tn in two years without higher rates",
+        "url": "https://dailynewsegypt.com/2026/12/16/kouchouk-tells-wafd-party-tax-revenue-rose-egp-1-2tn-in-two-years-without-higher-rates/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-bfa6690cf7ddb3f0995ba6e4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cairo condemns attack in Pakistan that killed 10 civilians and a soldier in Balochistan",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:27:05+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cairo condemns attack in Pakistan that killed 10 civilians and a soldier in Balochistan",
+        "url": "https://dailynewsegypt.com/2026/12/16/cairo-condemns-attack-in-pakistan-that-killed-10-civilians-and-a-soldier-in-balochistan/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-1dee1d47f3a13b564999aea7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cabinet approves seven hospital projects, manufacture of 500 railway carriages",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:21:45+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cabinet approves seven hospital projects, manufacture of 500 railway carriages",
+        "url": "https://dailynewsegypt.com/2026/12/16/cabinet-approves-seven-hospital-projects-manufacture-of-500-railway-carriages/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-ada381ee078d4bbc95f46948",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cairo Art Book Fair opens at Citadel Plaza with more than 105 exhibitors",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:14:50+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cairo Art Book Fair opens at Citadel Plaza with more than 105 exhibitors",
+        "url": "https://dailynewsegypt.com/2026/12/16/cairo-art-book-fair-opens-at-citadel-plaza-with-more-than-105-exhibitors/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-351ad0f3c56495e6ca035661",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Investment minister explores leveraging AOI capabilities to deepen local manufacturing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:08:25+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Investment minister explores leveraging AOI capabilities to deepen local manufacturing",
+        "url": "https://dailynewsegypt.com/2026/12/16/investment-minister-explores-leveraging-aoi-capabilities-to-deepen-local-manufacturing/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-f1cfc1f7090c27585f3a0550",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt invests over EGP 50bn in preventive healthcare, early detection initiatives",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T18:02:41+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt invests over EGP 50bn in preventive healthcare, early detection initiatives",
+        "url": "https://dailynewsegypt.com/2026/12/16/egypt-invests-over-egp-50bn-in-preventive-healthcare-early-detection-initiatives/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-667815e6ff5035e1f91b69c7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, ExxonMobil discuss progress on project to transport Cypriot gas to Egyptian facilities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-16",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T17:53:58+00:00",
+    "collectedAt": "2026-12-16T23:31:26+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, ExxonMobil discuss progress on project to transport Cypriot gas to Egyptian facilities",
+        "url": "https://dailynewsegypt.com/2026/12/16/egypt-exxonmobil-discuss-progress-on-project-to-transport-cypriot-gas-to-egyptian-facilities/",
+        "date": "2026-12-16",
+        "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "feed-dee132cd8ba3669c0ceb35d7",
     "kind": "syndicated",
     "status": "published",
