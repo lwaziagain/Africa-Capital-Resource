@@ -2646,7 +2646,8 @@
     "feed-c5d6dd3c9defcb8ccd3d1d13": "outside_freshness_window",
     "feed-69d1684016b72330403a2082": "outside_freshness_window",
     "feed-ed60ef7a1dfe9f8f36f4cd2c": "outside_freshness_window",
-    "feed-f81bc4ab78c68e0fa10bc951": "source_unavailable_or_insufficient"
+    "feed-f81bc4ab78c68e0fa10bc951": "source_unavailable_or_insufficient",
+    "feed-c88e2351c0bab980853fbdd8": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6214,18 +6215,6 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-f81bc4ab78c68e0fa10bc951",
-      "version": "interest-popularity-v2",
-      "score": 52.52,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Freshness": 8.52,
-        "Topic already attempted today": -2
-      }
-    },
-    {
       "id": "feed-c88e2351c0bab980853fbdd8",
       "version": "interest-popularity-v2",
       "score": 50.61,
@@ -6272,6 +6261,17 @@
         "Explicit African relevance": 18,
         "Freshness": 4.33,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-29c46a2936cf0d0405c7c575",
+      "version": "interest-popularity-v2",
+      "score": 37.91,
+      "signals": {
+        "Household or economy-wide impact": 24,
+        "Company performance or market movement": 12,
+        "Freshness": 5.91,
+        "Publisher already attempted today": -4
       }
     }
   ]
