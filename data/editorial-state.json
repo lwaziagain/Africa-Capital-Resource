@@ -2651,7 +2651,8 @@
     "feed-07f1d6fd39169a5649297c0c": "source_unavailable_or_insufficient",
     "feed-5ddc92544bc4117a887cebea": "rejected",
     "feed-a0d57794473149fd71717bf3": "source_unavailable_or_insufficient",
-    "feed-29c46a2936cf0d0405c7c575": "source_unavailable_or_insufficient"
+    "feed-29c46a2936cf0d0405c7c575": "source_unavailable_or_insufficient",
+    "feed-867978a07fb86d2a01db58e5": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3988,7 +3989,8 @@
     "20b0fbadbbca82f1d493c7fbea3eea1c1cd4fb602957474902d9a89e5ca246ad",
     "951ddcabe25a16d1f7e43b9674839145ecb747f73edd42097144515acf0721f8",
     "c88d9034d9c1eba347e44d4a35e3b7d64c472111f3bd05a06ac6613881e128ba",
-    "5ddc92544bc4117a887cebea6b6e1ec36a97a68cb5f9222258ad518782ae87b7"
+    "5ddc92544bc4117a887cebea6b6e1ec36a97a68cb5f9222258ad518782ae87b7",
+    "867978a07fb86d2a01db58e548f8811f62ca02461589e957a8eee90c1fd18604"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -6245,6 +6247,31 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-867978a07fb86d2a01db58e5": {
+      "started_at": "2026-12-17T21:06:31.406327+00:00",
+      "source_id": "businessday-ng",
+      "category": "economy",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-867978a07fb86d2a01db58e5",
+        "version": "interest-popularity-v2",
+        "score": 36.54,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Explicit African relevance": 18,
+          "Freshness": 4.54,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-17T16:53:46.130239+00:00",
@@ -6253,17 +6280,6 @@
   "month_accounted_usd": "2.385188",
   "daily_attempts": 8,
   "selection_preview": [
-    {
-      "id": "feed-29c46a2936cf0d0405c7c575",
-      "version": "interest-popularity-v2",
-      "score": 37.91,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Company performance or market movement": 12,
-        "Freshness": 5.91,
-        "Publisher already attempted today": -4
-      }
-    },
     {
       "id": "feed-867978a07fb86d2a01db58e5",
       "version": "interest-popularity-v2",
@@ -6313,6 +6329,18 @@
         "Freshness": 2.12,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-18aef4890f3d36c7ec81e625",
+      "version": "interest-popularity-v2",
+      "score": 31.31,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 3.31,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4
       }
     }
   ]
