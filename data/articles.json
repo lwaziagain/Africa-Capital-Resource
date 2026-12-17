@@ -1,5 +1,295 @@
 [
   {
+    "id": "feed-05c3f6fb4b13e0bb4d86b2ea",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Atiku presses Tinubu, NNPC for bids, valuation and terms of Chinese refinery deal",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:21:31+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Atiku presses Tinubu, NNPC for bids, valuation and terms of Chinese refinery deal",
+        "url": "https://businessday.ng/politics/article/atiku-presses-tinubu-nnpc-for-bids-valuation-and-terms-of-chinese-refinery-deal/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-b2536e345bfac6141c8ddeba",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Fresh N1trn Treasury bill auction highlights domestic funding pressure",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:14:41+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Fresh N1trn Treasury bill auction highlights domestic funding pressure",
+        "url": "https://businessday.ng/business-economy/article/fresh-n1trn-treasury-bill-auction-highlights-domestic-funding-pressure/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-c69bc9ca695b10c90309c835",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NiMet, United Nigeria airlines sign five-year deal to boost aviation safety",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:13:47+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NiMet, United Nigeria airlines sign five-year deal to boost aviation safety",
+        "url": "https://businessday.ng/aviation/article/nimet-united-nigeria-airlines-sign-five-year-deal-to-boost-aviation-safety/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-e0f09538f11e325ecf348b65",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG converts Yabatech, Kaduna polytechnic into universities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:10:02+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG converts Yabatech, Kaduna polytechnic into universities",
+        "url": "https://businessday.ng/education/article/fg-converts-yabatech-kaduna-polytechnic-into-universities/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-d5a71abe0d53bfc7776d5d8c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "United Nigeria Airlines wins ACCI Outstanding Business Award",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:05:16+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "United Nigeria Airlines wins ACCI Outstanding Business Award",
+        "url": "https://businessday.ng/aviation/article/united-nigeria-airlines-wins-acci-outstanding-business-award/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-8bf1f917c5db05abf5aede7a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Court orders CBN to revise circular on ‘account blocking’, gives 14-day ultimatum",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T18:57:15+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Court orders CBN to revise circular on ‘account blocking’, gives 14-day ultimatum",
+        "url": "https://nairametrics.com/2026/12/17/court-orders-cbn-to-revise-circular-on-account-blocking-gives-14-day-ultimatum/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-cb07da1f508b8e0b5e5938b6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Appeal Court bars Abuja Council from collecting operational permits from AYM Shafa filling stations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T18:28:44+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Appeal Court bars Abuja Council from collecting operational permits from AYM Shafa filling stations",
+        "url": "https://nairametrics.com/2026/12/17/appeal-court-bars-abuja-council-from-collecting-operational-permits-from-aym-shafa-filling-stations/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-11320d3944cb577c56d4051b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How The Kilishi Republic uses WhatsApp Business to turn conversations into sales.",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T18:27:40+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "How The Kilishi Republic uses WhatsApp Business to turn conversations into sales.",
+        "url": "https://nairametrics.com/2026/12/17/how-the-kilishi-republic-uses-whatsapp-business-to-turn-conversations-into-sales/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-fc5e397454a030146a7d063a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian stock market sheds N147.7 billion ending two-day rally",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T17:59:42+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian stock market sheds N147.7 billion ending two-day rally",
+        "url": "https://nairametrics.com/2026/12/17/nigerian-stock-market-sheds-n147-7-billion-ending-two-day-rally/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-98a5c56a080519b695f600a1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NiMet signs five-year agreement with United Nigeria Airlines on weather forecast dissemination",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T17:40:04+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NiMet signs five-year agreement with United Nigeria Airlines on weather forecast dissemination",
+        "url": "https://nairametrics.com/2026/12/17/nimet-signs-five-year-agreement-with-united-nigeria-airlines-on-weather-forecast-dissemination/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "feed-a55ce072dc80057f677cb1dd",
     "kind": "syndicated",
     "status": "published",
@@ -313,6 +603,35 @@
         "name": "BusinessDay",
         "title": "Top 10 colleges of education in Nigeria’s 2026 national ranking",
         "url": "https://businessday.ng/education/article/top-10-colleges-of-education-in-nigerias-2026-national-ranking/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-32d274459ad92d92dea46127",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Vivo V80 FE: What to know about Vivo’s new smartphone",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T16:27:06+00:00",
+    "collectedAt": "2026-12-17T21:05:19+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Vivo V80 FE: What to know about Vivo’s new smartphone",
+        "url": "https://techcabal.com/2026/12/17/vivo-v80-fe-price-release-date-specs/",
         "date": "2026-12-17",
         "checked": "2026-12-17"
       }
