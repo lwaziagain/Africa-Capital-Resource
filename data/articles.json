@@ -1,5 +1,92 @@
 [
   {
+    "id": "feed-ce9c0abad4f95cca505a0dcb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BusinessDay editorial verification i59912",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T02:46:35+00:00",
+    "collectedAt": "2026-12-17T03:27:56+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "BusinessDay editorial verification i59912",
+        "url": "https://businessday.ng/uncategorized/article/businessday-editorial-verification-i59912/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-0a575ac78b1b0e692740c303",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tanzania Launches USD 21 Million Farmer Financing Programme Targeting 38,000 Smallholder Farmers and 143 Cooperative",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T02:00:00+00:00",
+    "collectedAt": "2026-12-17T03:27:56+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Tanzania Launches USD 21 Million Farmer Financing Programme Targeting 38,000 Smallholder Farmers and 143 Cooperative",
+        "url": "https://www.tanzaniainvest.com/agriculture/crdb-ifad-farmer-financing-21-million",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "feed-b6fc06660dc177e1664b5a28",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Maple Leaf Educational Systems and Chinese Testing International Sign HSK Recognition Agreement",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T01:00:00+00:00",
+    "collectedAt": "2026-12-17T03:27:56+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Maple Leaf Educational Systems and Chinese Testing International Sign HSK Recognition Agreement",
+        "url": "https://businesspost.ng/media-outreach/maple-leaf-educational-systems-and-chinese-testing-international-sign-hsk-recognition-agreement/",
+        "date": "2026-12-17",
+        "checked": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "feed-5b8f3e1531584143bb36fb0f",
     "kind": "syndicated",
     "status": "published",
@@ -1533,6 +1620,35 @@
         "url": "https://techmoran.com/2026/12/16/the-five-stages-of-the-customer-journey-explained/",
         "date": "2026-12-16",
         "checked": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "feed-73bf3729c0033ebece78f82b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lynk & Co Celebrates Its 10th Anniversary at Co Fans Party",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-17",
+    "eventDate": "",
+    "publishedAt": "2026-12-16T13:57:00+00:00",
+    "collectedAt": "2026-12-17T03:27:56+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Lynk & Co Celebrates Its 10th Anniversary at Co Fans Party",
+        "url": "https://businesspost.ng/media-outreach/lynk-co-celebrates-its-10th-anniversary-at-co-fans-party/",
+        "date": "2026-12-16",
+        "checked": "2026-12-17"
       }
     ]
   },
