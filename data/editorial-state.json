@@ -2630,7 +2630,8 @@
     "feed-c78842371d5aa25984233679": "outside_freshness_window",
     "feed-b9e75824f76f1c8f74858bda": "outside_freshness_window",
     "feed-d4bdfc530691614af8b7cbf6": "outside_freshness_window",
-    "feed-951ddcabe25a16d1f7e43b96": "rejected"
+    "feed-951ddcabe25a16d1f7e43b96": "rejected",
+    "feed-c88d9034d9c1eba347e44d4a": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3965,7 +3966,8 @@
     "45ecb953f426e4d32d9ed08f9c654cec177dddfbe8330db5ac73f50915dab851",
     "02b4b7d75c7633f587c420c63b4f16652aab2a6f209c74a17e360d3aad9f05bb",
     "20b0fbadbbca82f1d493c7fbea3eea1c1cd4fb602957474902d9a89e5ca246ad",
-    "951ddcabe25a16d1f7e43b9674839145ecb747f73edd42097144515acf0721f8"
+    "951ddcabe25a16d1f7e43b9674839145ecb747f73edd42097144515acf0721f8",
+    "c88d9034d9c1eba347e44d4a35e3b7d64c472111f3bd05a06ac6613881e128ba"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -6143,6 +6145,31 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-c88d9034d9c1eba347e44d4a": {
+      "started_at": "2026-12-17T16:52:50.850424+00:00",
+      "source_id": "nairametrics-com",
+      "category": "infrastructure",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-c88d9034d9c1eba347e44d4a",
+        "version": "interest-popularity-v2",
+        "score": 54.35,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Quantified financial development": 5,
+          "Freshness": 11.35,
+          "Publisher already attempted today": -8
+        }
+      }
     }
   },
   "last_run": "2026-12-17T10:27:27.841440+00:00",
@@ -6151,19 +6178,6 @@
   "month_accounted_usd": "2.314852",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-951ddcabe25a16d1f7e43b96",
-      "version": "interest-popularity-v2",
-      "score": 59.53,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 10.53,
-        "Country already attempted today": -2
-      }
-    },
     {
       "id": "feed-c88d9034d9c1eba347e44d4a",
       "version": "interest-popularity-v2",
@@ -6190,18 +6204,6 @@
       }
     },
     {
-      "id": "feed-5ddc92544bc4117a887cebea",
-      "version": "interest-popularity-v2",
-      "score": 53.53,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Freshness": 9.53,
-        "Country already attempted today": -2
-      }
-    },
-    {
       "id": "feed-c88e2351c0bab980853fbdd8",
       "version": "interest-popularity-v2",
       "score": 51.67,
@@ -6211,6 +6213,32 @@
         "Reported concrete development": 10,
         "Freshness": 9.67,
         "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-07f1d6fd39169a5649297c0c",
+      "version": "interest-popularity-v2",
+      "score": 47.52,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Quantified financial development": 5,
+        "Freshness": 10.52,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-5ddc92544bc4117a887cebea",
+      "version": "interest-popularity-v2",
+      "score": 45.53,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Reported concrete development": 10,
+        "Freshness": 9.53,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
       }
     }
   ]
