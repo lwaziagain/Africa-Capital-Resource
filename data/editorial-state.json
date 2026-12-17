@@ -5821,14 +5821,17 @@
       "country": "Tanzania",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.020262",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.020262",
+          "input_tokens": 2051,
+          "output_tokens": 1616
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-0a575ac78b1b0e692740c303",
         "version": "interest-popularity-v2",
