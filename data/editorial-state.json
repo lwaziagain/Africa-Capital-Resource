@@ -2571,7 +2571,8 @@
     "feed-7f2de82b7c9391cab083f419": "outside_freshness_window",
     "feed-978de4cf907ff2dfffc3d992": "outside_freshness_window",
     "feed-7f8178f567984716ffcf6852": "outside_freshness_window",
-    "feed-02b4b7d75c7633f587c420c6": "rejected"
+    "feed-02b4b7d75c7633f587c420c6": "rejected",
+    "feed-20b0fbadbbca82f1d493c7fb": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3904,7 +3905,8 @@
     "9872675cf0ffe1d277f77973c6fb9f2147b793b9b7d0bed8b44c13fecaa6ea97",
     "0a575ac78b1b0e692740c3030dac97f7d2734aa935d857cc2b429b893824f406",
     "45ecb953f426e4d32d9ed08f9c654cec177dddfbe8330db5ac73f50915dab851",
-    "02b4b7d75c7633f587c420c63b4f16652aab2a6f209c74a17e360d3aad9f05bb"
+    "02b4b7d75c7633f587c420c63b4f16652aab2a6f209c74a17e360d3aad9f05bb",
+    "20b0fbadbbca82f1d493c7fbea3eea1c1cd4fb602957474902d9a89e5ca246ad"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -5996,6 +5998,33 @@
         }
       },
       "reason": "Draft contains numbers missing from the approved facts."
+    },
+    "feed-20b0fbadbbca82f1d493c7fb": {
+      "started_at": "2026-12-17T10:26:24.973386+00:00",
+      "source_id": "nairametrics-com",
+      "category": "personal-finance",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-20b0fbadbbca82f1d493c7fb",
+        "version": "interest-popularity-v2",
+        "score": 61.03,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Rules affecting businesses or customers": 12,
+          "Explicit African relevance": 18,
+          "Freshness": 11.03,
+          "Coverage by multiple publishers": 6,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-17T03:29:46.701470+00:00",
@@ -6005,44 +6034,18 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-02b4b7d75c7633f587c420c6",
-      "version": "interest-popularity-v2",
-      "score": 75.84,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 10.84,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      }
-    },
-    {
       "id": "feed-20b0fbadbbca82f1d493c7fb",
       "version": "interest-popularity-v2",
-      "score": 67.03,
+      "score": 61.03,
       "signals": {
         "Household or economy-wide impact": 24,
         "Rules affecting businesses or customers": 12,
         "Explicit African relevance": 18,
         "Freshness": 11.03,
         "Coverage by multiple publishers": 6,
+        "Publisher already attempted today": -4,
         "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-c88e2351c0bab980853fbdd8",
-      "version": "interest-popularity-v2",
-      "score": 55.28,
-      "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Essential services or productive capacity": 16,
-        "Reported concrete development": 10,
-        "Freshness": 11.28,
-        "Topic already attempted today": -2
+        "Country already attempted today": -4
       }
     },
     {
@@ -6067,6 +6070,37 @@
         "Reported concrete development": 10,
         "Freshness": 11.14,
         "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-c88e2351c0bab980853fbdd8",
+      "version": "interest-popularity-v2",
+      "score": 53.28,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Essential services or productive capacity": 16,
+        "Reported concrete development": 10,
+        "Freshness": 11.28,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-e95c176dcf13597bb7c42bc4",
+      "version": "interest-popularity-v2",
+      "score": 45.81,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Cross-border reach": 6,
+        "Freshness": 11.81,
+        "Listed as popular by the publisher": 18,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4
+      },
+      "popularity": {
+        "sourceId": "techmoran-com",
+        "listUrl": "https://techmoran.com/",
+        "label": "Most Popular",
+        "observedAt": "2026-12-17T10:26:04.679836+00:00"
       }
     }
   ]
