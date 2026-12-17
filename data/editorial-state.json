@@ -2649,7 +2649,7 @@
     "feed-f81bc4ab78c68e0fa10bc951": "source_unavailable_or_insufficient",
     "feed-c88e2351c0bab980853fbdd8": "source_unavailable_or_insufficient",
     "feed-07f1d6fd39169a5649297c0c": "source_unavailable_or_insufficient",
-    "feed-5ddc92544bc4117a887cebea": "attempted"
+    "feed-5ddc92544bc4117a887cebea": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6215,8 +6215,8 @@
       "source_id": "disruptafrica-com",
       "category": "startups",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.002858",
       "actual_usd": "0.002858",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6241,7 +6241,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-17T16:53:46.130239+00:00",
