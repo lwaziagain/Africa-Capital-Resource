@@ -6020,9 +6020,12 @@
           "cost_usd": "0.01937",
           "input_tokens": 3435,
           "output_tokens": 1250
+        },
+        "review": {
+          "status": "reserved"
         }
       },
-      "ambiguous_charge": false,
+      "ambiguous_charge": true,
       "selection": {
         "id": "feed-20b0fbadbbca82f1d493c7fb",
         "version": "interest-popularity-v2",
