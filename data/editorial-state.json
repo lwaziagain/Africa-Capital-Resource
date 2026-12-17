@@ -2572,7 +2572,7 @@
     "feed-978de4cf907ff2dfffc3d992": "outside_freshness_window",
     "feed-7f8178f567984716ffcf6852": "outside_freshness_window",
     "feed-02b4b7d75c7633f587c420c6": "rejected",
-    "feed-20b0fbadbbca82f1d493c7fb": "attempted"
+    "feed-20b0fbadbbca82f1d493c7fb": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6004,8 +6004,8 @@
       "source_id": "nairametrics-com",
       "category": "personal-finance",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.064826",
       "actual_usd": "0.064826",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6043,7 +6043,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Draft failed automated factual/editorial review."
     }
   },
   "last_run": "2026-12-17T03:29:46.701470+00:00",
