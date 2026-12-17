@@ -6282,11 +6282,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-17T16:53:46.130239+00:00",
+  "last_run": "2026-12-17T21:07:05.076562+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.385188",
-  "daily_attempts": 8,
+  "month_accounted_usd": "2.393656",
+  "daily_attempts": 10,
   "selection_preview": [
     {
       "id": "feed-867978a07fb86d2a01db58e5",
