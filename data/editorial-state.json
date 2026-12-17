@@ -2652,7 +2652,7 @@
     "feed-5ddc92544bc4117a887cebea": "rejected",
     "feed-a0d57794473149fd71717bf3": "source_unavailable_or_insufficient",
     "feed-29c46a2936cf0d0405c7c575": "source_unavailable_or_insufficient",
-    "feed-867978a07fb86d2a01db58e5": "attempted"
+    "feed-867978a07fb86d2a01db58e5": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6253,8 +6253,8 @@
       "source_id": "businessday-ng",
       "category": "economy",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.00561",
       "actual_usd": "0.00561",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6278,7 +6278,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-17T16:53:46.130239+00:00",
