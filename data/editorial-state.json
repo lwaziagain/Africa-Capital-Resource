@@ -2650,7 +2650,8 @@
     "feed-c88e2351c0bab980853fbdd8": "source_unavailable_or_insufficient",
     "feed-07f1d6fd39169a5649297c0c": "source_unavailable_or_insufficient",
     "feed-5ddc92544bc4117a887cebea": "rejected",
-    "feed-a0d57794473149fd71717bf3": "source_unavailable_or_insufficient"
+    "feed-a0d57794473149fd71717bf3": "source_unavailable_or_insufficient",
+    "feed-29c46a2936cf0d0405c7c575": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6253,17 +6254,6 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-a0d57794473149fd71717bf3",
-      "version": "interest-popularity-v2",
-      "score": 38.33,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 4.33,
-        "Topic already attempted today": -2
-      }
-    },
-    {
       "id": "feed-29c46a2936cf0d0405c7c575",
       "version": "interest-popularity-v2",
       "score": 37.91,
@@ -6311,6 +6301,18 @@
         "Publisher already attempted today": -12,
         "Topic already attempted today": -2,
         "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-6d9a33b328d8bd899861ac43",
+      "version": "interest-popularity-v2",
+      "score": 32.12,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 2.12,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2
       }
     }
   ]
