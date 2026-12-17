@@ -2648,7 +2648,8 @@
     "feed-ed60ef7a1dfe9f8f36f4cd2c": "outside_freshness_window",
     "feed-f81bc4ab78c68e0fa10bc951": "source_unavailable_or_insufficient",
     "feed-c88e2351c0bab980853fbdd8": "source_unavailable_or_insufficient",
-    "feed-07f1d6fd39169a5649297c0c": "source_unavailable_or_insufficient"
+    "feed-07f1d6fd39169a5649297c0c": "source_unavailable_or_insufficient",
+    "feed-5ddc92544bc4117a887cebea": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3984,7 +3985,8 @@
     "02b4b7d75c7633f587c420c63b4f16652aab2a6f209c74a17e360d3aad9f05bb",
     "20b0fbadbbca82f1d493c7fbea3eea1c1cd4fb602957474902d9a89e5ca246ad",
     "951ddcabe25a16d1f7e43b9674839145ecb747f73edd42097144515acf0721f8",
-    "c88d9034d9c1eba347e44d4a35e3b7d64c472111f3bd05a06ac6613881e128ba"
+    "c88d9034d9c1eba347e44d4a35e3b7d64c472111f3bd05a06ac6613881e128ba",
+    "5ddc92544bc4117a887cebea6b6e1ec36a97a68cb5f9222258ad518782ae87b7"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -6207,6 +6209,32 @@
         }
       },
       "reason": "Draft failed automated factual/editorial review."
+    },
+    "feed-5ddc92544bc4117a887cebea": {
+      "started_at": "2026-12-17T21:06:31.406327+00:00",
+      "source_id": "disruptafrica-com",
+      "category": "startups",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-5ddc92544bc4117a887cebea",
+        "version": "interest-popularity-v2",
+        "score": 44.48,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Freshness": 8.48,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-17T16:53:46.130239+00:00",
@@ -6215,18 +6243,6 @@
   "month_accounted_usd": "2.385188",
   "daily_attempts": 8,
   "selection_preview": [
-    {
-      "id": "feed-07f1d6fd39169a5649297c0c",
-      "version": "interest-popularity-v2",
-      "score": 46.47,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Quantified financial development": 5,
-        "Freshness": 9.47,
-        "Topic already attempted today": -4
-      }
-    },
     {
       "id": "feed-5ddc92544bc4117a887cebea",
       "version": "interest-popularity-v2",
@@ -6272,6 +6288,18 @@
         "Explicit African relevance": 18,
         "Freshness": 4.54,
         "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-9138b2116b3a359af28408d4",
+      "version": "interest-popularity-v2",
+      "score": 35.1,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Explicit African relevance": 18,
+        "Freshness": 3.1,
         "Topic already attempted today": -2,
         "Country already attempted today": -4
       }
