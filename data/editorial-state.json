@@ -2496,7 +2496,10 @@
     "feed-9a815eeab84b4ea7a701aa55": "outside_freshness_window",
     "feed-ebe6d51f178353fb7f344b1c": "outside_freshness_window",
     "feed-94547737af9bd9f51e4e63bb": "rejected",
-    "feed-9872675cf0ffe1d277f77973": "rejected"
+    "feed-9872675cf0ffe1d277f77973": "rejected",
+    "feed-80c2ee2e68bddd7eb39d01c8": "outside_freshness_window",
+    "feed-dd8047cc09a30edd1e38e420": "outside_freshness_window",
+    "feed-0a575ac78b1b0e692740c303": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -3826,7 +3829,8 @@
     "52b7184da1917136756ff533a3a43da2f4f1b95429c12500e5be19b450b1704a",
     "ab6692e6d427f79c14f3879002e5b7b7974054eac8919729a81872faf8415580",
     "94547737af9bd9f51e4e63bb4ba7caa08ee11efc5760cf4dfc8930b9a3ede07f",
-    "9872675cf0ffe1d277f77973c6fb9f2147b793b9b7d0bed8b44c13fecaa6ea97"
+    "9872675cf0ffe1d277f77973c6fb9f2147b793b9b7d0bed8b44c13fecaa6ea97",
+    "0a575ac78b1b0e692740c3030dac97f7d2734aa935d857cc2b429b893824f406"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -5809,6 +5813,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-0a575ac78b1b0e692740c303": {
+      "started_at": "2026-12-17T03:29:03.109340+00:00",
+      "source_id": "tanzaniainvest-com",
+      "category": "banking",
+      "country": "Tanzania",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-0a575ac78b1b0e692740c303",
+        "version": "interest-popularity-v2",
+        "score": 62.63,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Quantified financial development": 5,
+          "Freshness": 11.63
+        }
+      }
     }
   },
   "last_run": "2026-12-16T23:32:30.109952+00:00",
@@ -5818,55 +5846,56 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-9872675cf0ffe1d277f77973",
+      "id": "feed-0a575ac78b1b0e692740c303",
       "version": "interest-popularity-v2",
-      "score": 63.98,
+      "score": 62.63,
       "signals": {
-        "Household or economy-wide impact": 24,
-        "Rules affecting businesses or customers": 12,
+        "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
-        "Freshness": 9.98
+        "Reported concrete development": 10,
+        "Quantified financial development": 5,
+        "Freshness": 11.63
       }
     },
     {
       "id": "feed-90345b9b3bd14de42b8a30cf",
       "version": "interest-popularity-v2",
-      "score": 63.05,
+      "score": 62.06,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
-        "Freshness": 9.05
+        "Freshness": 8.06
       }
     },
     {
       "id": "feed-45ecb953f426e4d32d9ed08f",
       "version": "interest-popularity-v2",
-      "score": 52.81,
+      "score": 51.83,
       "signals": {
         "Household or economy-wide impact": 24,
         "Explicit African relevance": 18,
-        "Freshness": 10.81
+        "Freshness": 9.83
       }
     },
     {
-      "id": "feed-867978a07fb86d2a01db58e5",
+      "id": "feed-351ad0f3c56495e6ca035661",
       "version": "interest-popularity-v2",
-      "score": 51.93,
+      "score": 45.66,
       "signals": {
-        "Household or economy-wide impact": 24,
+        "Investment, funding or ownership change": 18,
+        "Essential services or productive capacity": 18,
+        "Freshness": 9.66
+      }
+    },
+    {
+      "id": "feed-f1cfc1f7090c27585f3a0550",
+      "version": "interest-popularity-v2",
+      "score": 45.64,
+      "signals": {
+        "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
-        "Freshness": 9.93
-      }
-    },
-    {
-      "id": "feed-29c46a2936cf0d0405c7c575",
-      "version": "interest-popularity-v2",
-      "score": 47.31,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Company performance or market movement": 12,
-        "Freshness": 11.31
+        "Freshness": 9.64
       }
     }
   ]
