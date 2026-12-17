@@ -2631,7 +2631,22 @@
     "feed-b9e75824f76f1c8f74858bda": "outside_freshness_window",
     "feed-d4bdfc530691614af8b7cbf6": "outside_freshness_window",
     "feed-951ddcabe25a16d1f7e43b96": "rejected",
-    "feed-c88d9034d9c1eba347e44d4a": "rejected"
+    "feed-c88d9034d9c1eba347e44d4a": "rejected",
+    "feed-5190d7db928ba803585a5de0": "outside_freshness_window",
+    "feed-7bc59eaf1f6c126a18965dd5": "outside_freshness_window",
+    "feed-cbe571733008c5c0ab50f986": "outside_freshness_window",
+    "feed-1bddb4ceb69939428441dcdb": "outside_freshness_window",
+    "feed-180695392eada560145e7643": "outside_freshness_window",
+    "feed-1b962c8a76baa81499cfa34c": "outside_freshness_window",
+    "feed-ec11e659f8e9da47fbda0b30": "outside_freshness_window",
+    "feed-e2c9b25c9154a2f8b444fb66": "outside_freshness_window",
+    "feed-a937586e01657116b330b4c7": "outside_freshness_window",
+    "feed-0ace9bcaec2e5ec46c4ad498": "outside_freshness_window",
+    "feed-faacd3bb83b8f95ac82916e2": "outside_freshness_window",
+    "feed-c5d6dd3c9defcb8ccd3d1d13": "outside_freshness_window",
+    "feed-69d1684016b72330403a2082": "outside_freshness_window",
+    "feed-ed60ef7a1dfe9f8f36f4cd2c": "outside_freshness_window",
+    "feed-f81bc4ab78c68e0fa10bc951": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6199,66 +6214,64 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-c88d9034d9c1eba347e44d4a",
-      "version": "interest-popularity-v2",
-      "score": 54.35,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Quantified financial development": 5,
-        "Freshness": 11.35,
-        "Publisher already attempted today": -8
-      }
-    },
-    {
       "id": "feed-f81bc4ab78c68e0fa10bc951",
       "version": "interest-popularity-v2",
-      "score": 53.58,
+      "score": 52.52,
       "signals": {
         "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
         "Reported concrete development": 10,
-        "Freshness": 9.58,
+        "Freshness": 8.52,
         "Topic already attempted today": -2
       }
     },
     {
       "id": "feed-c88e2351c0bab980853fbdd8",
       "version": "interest-popularity-v2",
-      "score": 51.67,
+      "score": 50.61,
       "signals": {
         "Rules affecting businesses or customers": 20,
         "Essential services or productive capacity": 16,
         "Reported concrete development": 10,
-        "Freshness": 9.67,
+        "Freshness": 8.61,
         "Topic already attempted today": -4
       }
     },
     {
       "id": "feed-07f1d6fd39169a5649297c0c",
       "version": "interest-popularity-v2",
-      "score": 47.52,
+      "score": 46.47,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
         "Quantified financial development": 5,
-        "Freshness": 10.52,
+        "Freshness": 9.47,
         "Topic already attempted today": -4
       }
     },
     {
       "id": "feed-5ddc92544bc4117a887cebea",
       "version": "interest-popularity-v2",
-      "score": 45.53,
+      "score": 44.48,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
         "Reported concrete development": 10,
-        "Freshness": 9.53,
+        "Freshness": 8.48,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -2,
         "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-a0d57794473149fd71717bf3",
+      "version": "interest-popularity-v2",
+      "score": 38.33,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 4.33,
+        "Topic already attempted today": -2
       }
     }
   ]
