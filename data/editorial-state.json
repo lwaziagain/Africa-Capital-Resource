@@ -2668,7 +2668,56 @@
     "feed-16d7563dae2fc7d2b1b7b697": "outside_freshness_window",
     "feed-84d544cfffb2d8122d8819d1": "outside_freshness_window",
     "feed-d1931f5b34ed651424f49615": "rejected",
-    "feed-d4d172c36b25e527b90aa066": "rejected"
+    "feed-d4d172c36b25e527b90aa066": "rejected",
+    "feed-643246deb5aaa841e37dcbcc": "source_ineligible",
+    "feed-2da9f7157194ef0fec5dd0d3": "source_ineligible",
+    "feed-56770ad5a399ae7d20cab3fe": "source_ineligible",
+    "feed-5299878b3fbd45178724fe77": "source_ineligible",
+    "feed-5e982fed734c51697afc474c": "source_ineligible",
+    "feed-eff1496a191fa31ba0a2a8e3": "source_ineligible",
+    "feed-7252aa1ea88d8f6a67514e5b": "source_ineligible",
+    "feed-99b32b61c7f121f60ac3088b": "source_ineligible",
+    "feed-43dec0eed3d3b82c90192b65": "outside_freshness_window",
+    "feed-fdadc9ce228420306c0d4124": "outside_freshness_window",
+    "feed-329734c7c616f1ab15ce2d37": "outside_freshness_window",
+    "feed-5ab13bab688333cc620b2fd3": "outside_freshness_window",
+    "feed-4247fc4a35b6b2365721aa37": "outside_freshness_window",
+    "feed-5faa9ef0a8cf88ffb58ceb74": "outside_freshness_window",
+    "feed-d5b27317128df762125cb24f": "outside_freshness_window",
+    "feed-82ab09146492e50afba7b2ff": "outside_freshness_window",
+    "feed-1fac6164bff1c18ae4964e48": "outside_freshness_window",
+    "feed-18aef4890f3d36c7ec81e625": "outside_freshness_window",
+    "feed-ed0a35da2241f11d19b380fd": "outside_freshness_window",
+    "feed-d749b6ebe3ad3bcca401dc34": "outside_freshness_window",
+    "feed-21144bcd8d3030684479f039": "outside_freshness_window",
+    "feed-5599701cbd1c5bba1b3bb98c": "outside_freshness_window",
+    "feed-0f072972f69b06ee867e9e16": "outside_freshness_window",
+    "feed-a4c642be858802303b226dfc": "outside_freshness_window",
+    "feed-9138b2116b3a359af28408d4": "outside_freshness_window",
+    "feed-4d996a9152bb592f36900517": "outside_freshness_window",
+    "feed-715ca3eacea1f526d52cc9ba": "outside_freshness_window",
+    "feed-77c69660561b2bcb84d5ef87": "outside_freshness_window",
+    "feed-c5cb36192cea2219354361cf": "outside_freshness_window",
+    "feed-ff9dfa7faa258ec1d5b23090": "outside_freshness_window",
+    "feed-6b404917d5d7cf92e2dede29": "outside_freshness_window",
+    "feed-b85282e38dd467f5406a8db3": "outside_freshness_window",
+    "feed-0e9795659bbb18dc06ca00e6": "outside_freshness_window",
+    "feed-03cd20a897f643d41cebfa95": "outside_freshness_window",
+    "feed-895a5d5d03a7fbb6e4a40ce7": "outside_freshness_window",
+    "feed-d3a6511c7ff7b3217e4b20e5": "outside_freshness_window",
+    "feed-d2994ec4b81c3aae562dde71": "outside_freshness_window",
+    "feed-92299e773c99897bc259187a": "outside_freshness_window",
+    "feed-1166a2f24efad041dba673c2": "outside_freshness_window",
+    "feed-fc4731f4455d571a24326737": "outside_freshness_window",
+    "feed-2cc6e15812dc33304b37ac47": "outside_freshness_window",
+    "feed-d6943e79286690e881fe0889": "outside_freshness_window",
+    "feed-4df1b9910ac9611859dda517": "outside_freshness_window",
+    "feed-59eb7f63526bddcad0aec00d": "outside_freshness_window",
+    "feed-99aa3b7da450c768141c858e": "outside_freshness_window",
+    "feed-4e3ece90c856ba4804de9fd5": "outside_freshness_window",
+    "feed-1763a6adba77ebdcdcf68b18": "outside_freshness_window",
+    "feed-f411c3150086ab76dcdb1c70": "outside_freshness_window",
+    "feed-97b903e90c86945488728993": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4010,7 +4059,8 @@
     "a8249e65c6911bbff08a01090a4bbe726efd363586d19e16f3a9410238d7c648",
     "351ad0f3c56495e6ca03566195c9e8b0c682d2a17cb62473c896b6aa2247d85f",
     "d1931f5b34ed651424f49615ac121c29f7402c3c6ea1b113457bf3d3378d6268",
-    "d4d172c36b25e527b90aa066e66f40d1d8eb5aa13a654738ca9647dabd2fd46e"
+    "d4d172c36b25e527b90aa066e66f40d1d8eb5aa13a654738ca9647dabd2fd46e",
+    "97b903e90c86945488728993012850a40801d5f242436a543c81b5356a77f57e"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -6431,6 +6481,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-97b903e90c86945488728993": {
+      "started_at": "2026-12-18T12:29:41.391367+00:00",
+      "source_id": "businesspost-ng",
+      "category": "markets",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-97b903e90c86945488728993",
+        "version": "interest-popularity-v2",
+        "score": 47.8,
+        "signals": {
+          "Company performance or market movement": 12,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Freshness": 11.8,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-18T05:51:02.918084+00:00",
@@ -6440,62 +6514,59 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-d4d172c36b25e527b90aa066",
+      "id": "feed-97b903e90c86945488728993",
       "version": "interest-popularity-v2",
-      "score": 41.85,
+      "score": 47.8,
       "signals": {
-        "Rules affecting businesses or customers": 20,
+        "Company performance or market movement": 12,
         "Explicit African relevance": 18,
-        "Freshness": 11.85,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
+        "Reported concrete development": 10,
+        "Freshness": 11.8,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-8033e975dea138bd80a72e1a",
+      "version": "interest-popularity-v2",
+      "score": 47.67,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 11.67
       }
     },
     {
       "id": "feed-5098bce7509f928fbe0bbdbf",
       "version": "interest-popularity-v2",
-      "score": 37.34,
+      "score": 33.68,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
-        "Freshness": 7.34,
+        "Freshness": 5.68,
         "Publisher already attempted today": -4,
-        "Country already attempted today": -2
+        "Country already attempted today": -4
       }
     },
     {
-      "id": "feed-18aef4890f3d36c7ec81e625",
+      "id": "feed-45704affe64e0240e51a9fab",
       "version": "interest-popularity-v2",
-      "score": 37.12,
+      "score": 31.2,
       "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 1.12
+        "Jobs, losses or service disruption": 20,
+        "Freshness": 11.2
       }
     },
     {
-      "id": "feed-9138b2116b3a359af28408d4",
+      "id": "feed-262855b4563946bbcaeaa2bc",
       "version": "interest-popularity-v2",
-      "score": 34.91,
+      "score": 31.12,
       "signals": {
-        "Rules affecting businesses or customers": 20,
+        "Company performance or market movement": 12,
         "Explicit African relevance": 18,
-        "Freshness": 0.91,
+        "Freshness": 11.12,
+        "Publisher already attempted today": -4,
         "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-fdadc9ce228420306c0d4124",
-      "version": "interest-popularity-v2",
-      "score": 34.5,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Quantified financial development": 5,
-        "Freshness": 1.5,
-        "Tentative development or forecast": -8
+        "Country already attempted today": -4
       }
     }
   ]
