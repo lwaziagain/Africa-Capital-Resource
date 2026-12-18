@@ -2719,7 +2719,7 @@
     "feed-f411c3150086ab76dcdb1c70": "outside_freshness_window",
     "feed-97b903e90c86945488728993": "rejected",
     "feed-8033e975dea138bd80a72e1a": "source_unavailable_or_insufficient",
-    "feed-5098bce7509f928fbe0bbdbf": "attempted"
+    "feed-5098bce7509f928fbe0bbdbf": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6522,8 +6522,8 @@
       "source_id": "nairametrics-com",
       "category": "banking",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.005316",
       "actual_usd": "0.005316",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6546,7 +6546,8 @@
           "Publisher already attempted today": -4,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-18T05:51:02.918084+00:00",
