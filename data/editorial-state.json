@@ -6347,11 +6347,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-17T21:07:05.076562+00:00",
+  "last_run": "2026-12-18T00:27:14.825629+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.393656",
-  "daily_attempts": 10,
+  "month_accounted_usd": "2.402982",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-351ad0f3c56495e6ca035661",
