@@ -6367,14 +6367,17 @@
       "country": "Ethiopia",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.01585",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.01585",
+          "input_tokens": 1940,
+          "output_tokens": 1197
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-d1931f5b34ed651424f49615",
         "version": "interest-popularity-v2",
