@@ -6660,11 +6660,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-18T12:30:01.028872+00:00",
+  "last_run": "2026-12-18T17:51:54.849016+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.450066",
-  "daily_attempts": 6,
+  "month_accounted_usd": "2.475086",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-67fbd0e700057eeecd77b9b1",
