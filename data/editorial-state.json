@@ -2654,7 +2654,7 @@
     "feed-29c46a2936cf0d0405c7c575": "source_unavailable_or_insufficient",
     "feed-867978a07fb86d2a01db58e5": "rejected",
     "feed-a8249e65c6911bbff08a0109": "rejected",
-    "feed-351ad0f3c56495e6ca035661": "attempted"
+    "feed-351ad0f3c56495e6ca035661": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6321,8 +6321,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "economy",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004256",
       "actual_usd": "0.004256",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6343,7 +6343,8 @@
           "Essential services or productive capacity": 18,
           "Freshness": 4.42
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-17T21:07:05.076562+00:00",
