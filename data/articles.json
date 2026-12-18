@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-070034b0d8df690d8dc98923",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Belgium seeks legal action against FIFA over Balogun’s World Cup ban",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T22:18:02+00:00",
+    "collectedAt": "2026-12-18T00:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Belgium seeks legal action against FIFA over Balogun’s World Cup ban",
+        "url": "https://businessday.ng/sports/article/belgium-seeks-legal-action-against-fifa-over-baloguns-world-cup-ban/",
+        "date": "2026-12-17",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-1b1d894ddd2fd0da527959da",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CAS rejects Morocco’s appeal against Senegal’s AFCON 2025 title ruling",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T21:31:33+00:00",
+    "collectedAt": "2026-12-18T00:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "CAS rejects Morocco’s appeal against Senegal’s AFCON 2025 title ruling",
+        "url": "https://businessday.ng/sports/article/cas-rejects-moroccos-appeal-against-senegals-afcon-2025-title-ruling/",
+        "date": "2026-12-17",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-3553d42a40894e991af55d32",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The year in African tech told through 12 defining moments",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T21:28:38+00:00",
+    "collectedAt": "2026-12-18T00:25:45+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The year in African tech told through 12 defining moments",
+        "url": "https://techcabal.com/2026/12/17/african-tech-12-defining-moments/",
+        "date": "2026-12-17",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-55425e9e94e85308b0976cf3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bobby Onofiok leverages engineering expertise to drive business, community development",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:55:52+00:00",
+    "collectedAt": "2026-12-18T00:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Bobby Onofiok leverages engineering expertise to drive business, community development",
+        "url": "https://businessday.ng/uncategorized/article/bobby-onofiok-leverages-engineering-expertise-to-drive-business-community-development/",
+        "date": "2026-12-17",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-106343d9ce6d4b0557b48b4e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenya raises stock trading levy by 50%, increasing costs for investors",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:52:01+00:00",
+    "collectedAt": "2026-12-18T00:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Kenya raises stock trading levy by 50%, increasing costs for investors",
+        "url": "https://businessday.ng/africa/article/kenya-raises-stock-trading-levy-by-50-increasing-costs-for-investors/",
+        "date": "2026-12-17",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-c487e5ef6fb9c6d733790f04",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria adopts ECOWAS biometric identity card, becomes seventh member state",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-17T20:47:14+00:00",
+    "collectedAt": "2026-12-18T00:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria adopts ECOWAS biometric identity card, becomes seventh member state",
+        "url": "https://businessday.ng/africa/article/nigeria-adopts-ecowas-biometric-identity-card-becomes-seventh-member-state/",
+        "date": "2026-12-17",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "feed-05c3f6fb4b13e0bb4d86b2ea",
     "kind": "syndicated",
     "status": "published",
