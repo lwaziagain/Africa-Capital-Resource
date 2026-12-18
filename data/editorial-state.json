@@ -6433,11 +6433,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-18T00:27:14.825629+00:00",
+  "last_run": "2026-12-18T05:51:02.918084+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.402982",
-  "daily_attempts": 2,
+  "month_accounted_usd": "2.439720",
+  "daily_attempts": 4,
   "selection_preview": [
     {
       "id": "feed-d4d172c36b25e527b90aa066",
