@@ -1,5 +1,672 @@
 [
   {
+    "id": "feed-91a432c71e5f87a791cffabe",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "DRC blocks Ivanhoe-Zijin copper expansion tender",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "DRC blocks Ivanhoe-Zijin copper expansion tender",
+        "url": "https://miningmx.com/2026-12-18-drc-blocks-ivanhoe-zijin-copper-expansion-tender",
+        "date": "",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-05b3f4fecfa52f48a275b98a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tharisa's underground reserves jump 41%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Tharisa's underground reserves jump 41%",
+        "url": "https://miningmx.com/2026-12-18-tharisa-s-underground-reserves-jump-41",
+        "date": "",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-782eeb4deb231a5652c4da48",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SA rules out critical minerals proposal in US trade talks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "SA rules out critical minerals proposal in US trade talks",
+        "url": "https://miningmx.com/news/2026-12-17-sa-rules-out-critical-minerals-proposal-in-us-trade-talks",
+        "date": "",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-abf26dab8c78aab42ff26692",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "LASERC issues eight licences for electricity generation, distribution in Lagos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T17:43:20+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "LASERC issues eight licences for electricity generation, distribution in Lagos",
+        "url": "https://nairametrics.com/2026/12/18/laserc-issues-eight-licences-for-electricity-generation-distribution-in-lagos/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-9bc594de0067213f55981fca",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "‘Avengers: Doomsday’ records N169 million in advance screenings, sets West African box office record",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T17:27:42+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "‘Avengers: Doomsday’ records N169 million in advance screenings, sets West African box office record",
+        "url": "https://nairametrics.com/2026/12/18/avengers-doomsday-records-n169-million-in-advance-screenings-sets-west-african-box-office-record/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-db64e277ab694a6f5d36fec9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NNPC Urges Investors, States To Tap AKK Pipeline For Industrial Growth",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T17:21:15+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NNPC Urges Investors, States To Tap AKK Pipeline For Industrial Growth",
+        "url": "https://businesspost.ng/economy/nnpc-urges-investors-states-to-tap-akk-pipeline-for-industrial-growth/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-e215bd0917d6a1ec204d7d88",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CMFC, Singaporean Firm Plan Lithium Carbonate Refinery in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T17:16:20+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "CMFC, Singaporean Firm Plan Lithium Carbonate Refinery in Nigeria",
+        "url": "https://businesspost.ng/economy/cmfc-singaporean-firm-plan-lithium-carbonate-refinery-in-nigeria/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-219a02944d9e4e85436602e4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The national grid: Why does it keep collapsing?",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T17:11:55+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "The national grid: Why does it keep collapsing?",
+        "url": "https://businessday.ng/opinion/article/the-national-grid-why-does-it-keep-collapsing/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-d138405d37e845d0b63570e9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria, US deepen ties with $3bn investment pipeline across key sectors",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:40:15+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria, US deepen ties with $3bn investment pipeline across key sectors",
+        "url": "https://businessday.ng/business-economy/article/nigeria-us-deepen-ties-with-3bn-investment-pipeline-across-key-sectors/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-451f4923e816d711d67e6d40",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos Police Invite Burna Boy Over Viral Gun Video",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:37:39+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Lagos Police Invite Burna Boy Over Viral Gun Video",
+        "url": "https://businesspost.ng/showbiz/lagos-police-invite-burna-boy-over-viral-gun-video/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-280cc95b8ae14d8e9378ceaf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Arsenal-Man United Lead Big Weekend of Football on DStv, GOtv",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:32:56+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Arsenal-Man United Lead Big Weekend of Football on DStv, GOtv",
+        "url": "https://businesspost.ng/sports/arsenal-man-united-lead-big-weekend-of-football-on-dstv-gotv/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-d4bbd174cc4f17f4d3789eba",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG extends wheat drive to Kano in push to curb imports",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:29:18+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG extends wheat drive to Kano in push to curb imports",
+        "url": "https://businessday.ng/agriculture/article/fg-extends-wheat-drive-to-kano-in-push-to-curb-imports/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-d97488b6da61dc5a6aee2528",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Appeal Court Affirms Ruling Barring Aiyedatiwa From 2028 Ondo Guber Election",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:26:40+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Appeal Court Affirms Ruling Barring Aiyedatiwa From 2028 Ondo Guber Election",
+        "url": "https://businesspost.ng/general/appeal-court-affirms-ruling-barring-aiyedatiwa-from-2028-ondo-guber-election/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-ed9dfaa2cee275f015a7098b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AIICO launches InsureGo App, paving way for more accessible insurance",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:24:39+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "AIICO launches InsureGo App, paving way for more accessible insurance",
+        "url": "https://businessday.ng/insurance/article/aiico-launches-insurego-app-paving-way-for-more-accessible-insurance/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-86eec51558137f70106acea5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: Court orders fresh APC primary in Benue constituency within 10 days",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T16:17:11+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: Court orders fresh APC primary in Benue constituency within 10 days",
+        "url": "https://businessday.ng/politics/article/2027-court-orders-fresh-apc-primary-in-benue-constituency-within-10-days/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-bab1f43d2dc8c10deb5c4adf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "These listed companies doubled their profit in 9M 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T15:55:10+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "These listed companies doubled their profit in 9M 2026",
+        "url": "https://nairametrics.com/2026/12/18/these-listed-companies-doubled-their-profit-in-9m-2026/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-5859971f5578c91b60682300",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why Lagos needs a Detty December City",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T14:36:10+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Why Lagos needs a Detty December City",
+        "url": "https://nairametrics.com/2026/12/18/why-lagos-needs-a-detty-december-city/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-f7fdd41343922046b29f8113",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why Kenya’s Uber drivers are chasing cash over card payments",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T14:27:41+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Why Kenya’s Uber drivers are chasing cash over card payments",
+        "url": "https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-b3dd81bf72e7f6894b0de615",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mauritius PM says roadmap agreed for Chagos solution within two months",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Mauritius",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T14:05:02+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "cnbcafrica-com",
+    "sources": [
+      {
+        "name": "CNBC Africa",
+        "title": "Mauritius PM says roadmap agreed for Chagos solution within two months",
+        "url": "https://cms.cnbcafrica.com/2026/mauritius-pm-says-roadmap-agreed-for-chagos-solution-within-two-months/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-67fbd0e700057eeecd77b9b1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Jobs, Productivity and Inflation Affect Markets",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T13:34:19+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "How Jobs, Productivity and Inflation Affect Markets",
+        "url": "https://nairametrics.com/2026/12/18/how-jobs-productivity-and-inflation-affect-markets/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-6124f1f912e46e1382c30b9d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bitcoin’s quantum upgrade plan is taking shape",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "crypto",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T13:32:33+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Bitcoin’s quantum upgrade plan is taking shape",
+        "url": "https://techcentral.co.za/bitcoin-quantum-upgrade-waystone/289755/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-0ac1d8c620b4375d65acab17",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pick n Pay asap! back online after six-day security shutdown",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T13:01:09+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Pick n Pay asap! back online after six-day security shutdown",
+        "url": "https://techcentral.co.za/pick-n-pay-asap-back-online/289753/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-19c3929c50d6124873642073",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Banks attract buyers as eight stocks face selling pressure in NGX midday trading",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T12:51:01+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Banks attract buyers as eight stocks face selling pressure in NGX midday trading",
+        "url": "https://nairametrics.com/2026/12/18/banks-attract-buyers-as-eight-stocks-face-selling-pressure-in-ngx-midday-trading/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "feed-9baf900ca1a2b576e1a8c895",
     "kind": "syndicated",
     "status": "published",
@@ -2059,6 +2726,35 @@
     ]
   },
   {
+    "id": "feed-31e7ae6263d9dbc61bd2c244",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lutnick deflects blame over Nvidia as senators turn on him",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T05:58:00+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Lutnick deflects blame over Nvidia as senators turn on him",
+        "url": "https://techcentral.co.za/lutnick-deflects-blame-nvidia-scandal-senate/289759/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "feed-62251965c3b092ce22e91a9b",
     "kind": "syndicated",
     "status": "published",
@@ -2140,6 +2836,35 @@
         "name": "BusinessDay",
         "title": "Moody’s upgrades Ethiopia’s credit rating after $1bn debt restructuring",
         "url": "https://businessday.ng/africa/article/moodys-upgrades-ethiopias-credit-rating-after-1bn-debt-restructuring/",
+        "date": "2026-12-18",
+        "checked": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "feed-5d5eb8fb3743d7b88dfbcc19",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "TikTok fined record $2-billion by EU over harmful addictive designs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-18",
+    "eventDate": "",
+    "publishedAt": "2026-12-18T05:23:00+00:00",
+    "collectedAt": "2026-12-18T17:50:15+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "TikTok fined record $2-billion by EU over harmful addictive designs",
+        "url": "https://techcentral.co.za/tiktok-eu-fine-addictive-design-digital-services-act/289763/",
         "date": "2026-12-18",
         "checked": "2026-12-18"
       }
