@@ -2717,7 +2717,7 @@
     "feed-4e3ece90c856ba4804de9fd5": "outside_freshness_window",
     "feed-1763a6adba77ebdcdcf68b18": "outside_freshness_window",
     "feed-f411c3150086ab76dcdb1c70": "outside_freshness_window",
-    "feed-97b903e90c86945488728993": "attempted"
+    "feed-97b903e90c86945488728993": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6487,8 +6487,8 @@
       "source_id": "businesspost-ng",
       "category": "markets",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.00503",
       "actual_usd": "0.00503",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6511,7 +6511,8 @@
           "Freshness": 11.8,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-18T05:51:02.918084+00:00",
