@@ -2794,7 +2794,7 @@
     "feed-f66dcdb3438339578c2e832a": "outside_freshness_window",
     "feed-ce9c0abad4f95cca505a0dcb": "outside_freshness_window",
     "feed-59741d0d135edc846bcfe787": "rejected",
-    "feed-0ac1d8c620b4375d65acab17": "attempted"
+    "feed-0ac1d8c620b4375d65acab17": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6802,8 +6802,8 @@
       "source_id": "techcentral-co-za",
       "category": "tech",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.036046",
       "actual_usd": "0.036046",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6829,7 +6829,8 @@
           "Jobs, losses or service disruption": 20,
           "Freshness": 7.53
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-19T01:11:57.813351+00:00",
