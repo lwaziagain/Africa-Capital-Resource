@@ -2844,7 +2844,7 @@
     "feed-12a8c1876ef11412d3029ae9": "outside_freshness_window",
     "feed-5877208254186b20ae39f742": "outside_freshness_window",
     "feed-47849cbb8444f5c3d8ac7642": "outside_freshness_window",
-    "feed-acf85f004b1354638c1edb8b": "attempted"
+    "feed-acf85f004b1354638c1edb8b": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6888,8 +6888,8 @@
       "source_id": "nairametrics-com",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.019772",
       "actual_usd": "0.019772",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6912,7 +6912,8 @@
           "Publisher already attempted today": -4,
           "Topic already attempted today": -4
         }
-      }
+      },
+      "reason": "Extracted fact lacks a matching evidence passage."
     }
   },
   "last_run": "2026-12-19T06:54:41.957568+00:00",
