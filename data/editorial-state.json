@@ -2778,7 +2778,8 @@
     "feed-ada381ee078d4bbc95f46948": "outside_freshness_window",
     "feed-f1cfc1f7090c27585f3a0550": "outside_freshness_window",
     "feed-667815e6ff5035e1f91b69c7": "outside_freshness_window",
-    "feed-e215bd0917d6a1ec204d7d88": "rejected"
+    "feed-e215bd0917d6a1ec204d7d88": "rejected",
+    "feed-d7b5e5e6b191e1ac407a3b24": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4125,7 +4126,8 @@
     "5098bce7509f928fbe0bbdbfcbef19da7cfe21497327ed96be2b7633086c0b23",
     "d138405d37e845d0b63570e947bc400ce3d7cc286633845142c54f66fba36bd4",
     "67fbd0e700057eeecd77b9b14641f2a916a7420a57fbde03feabb75c0e1f224c",
-    "e215bd0917d6a1ec204d7d886b7f56ea617c3f178e5da20f5d605ec6e65bc070"
+    "e215bd0917d6a1ec204d7d886b7f56ea617c3f178e5da20f5d605ec6e65bc070",
+    "d7b5e5e6b191e1ac407a3b240c261e4444bb335db4b4c9e62e1d13b364def24c"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -6707,6 +6709,29 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-d7b5e5e6b191e1ac407a3b24": {
+      "started_at": "2026-12-19T01:11:22.759607+00:00",
+      "source_id": "nairametrics-com",
+      "category": "economy",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-d7b5e5e6b191e1ac407a3b24",
+        "version": "interest-popularity-v2",
+        "score": 35.2,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Explicit African relevance": 18,
+          "Freshness": 1.2,
+          "Tentative development or forecast": -8
+        }
+      }
     }
   },
   "last_run": "2026-12-18T21:51:30.358263+00:00",
@@ -6715,38 +6740,6 @@
   "month_accounted_usd": "2.475086",
   "daily_attempts": 8,
   "selection_preview": [
-    {
-      "id": "feed-e215bd0917d6a1ec204d7d88",
-      "version": "interest-popularity-v2",
-      "score": 38.02,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 10.02,
-        "Tentative development or forecast": -8
-      }
-    },
-    {
-      "id": "feed-262855b4563946bbcaeaa2bc",
-      "version": "interest-popularity-v2",
-      "score": 37.95,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 7.95
-      }
-    },
-    {
-      "id": "feed-59741d0d135edc846bcfe787",
-      "version": "interest-popularity-v2",
-      "score": 36.7,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 8.7,
-        "Tentative development or forecast": -8
-      }
-    },
     {
       "id": "feed-d7b5e5e6b191e1ac407a3b24",
       "version": "interest-popularity-v2",
@@ -6759,13 +6752,48 @@
       }
     },
     {
-      "id": "feed-fc5e397454a030146a7d063a",
+      "id": "feed-262855b4563946bbcaeaa2bc",
       "version": "interest-popularity-v2",
-      "score": 34.2,
+      "score": 33.95,
       "signals": {
         "Company performance or market movement": 12,
         "Explicit African relevance": 18,
-        "Freshness": 4.2
+        "Freshness": 7.95,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-59741d0d135edc846bcfe787",
+      "version": "interest-popularity-v2",
+      "score": 32.7,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 8.7,
+        "Tentative development or forecast": -8,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-fc5e397454a030146a7d063a",
+      "version": "interest-popularity-v2",
+      "score": 32.2,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Explicit African relevance": 18,
+        "Freshness": 4.2,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-0ac1d8c620b4375d65acab17",
+      "version": "interest-popularity-v2",
+      "score": 28.96,
+      "signals": {
+        "Jobs, losses or service disruption": 20,
+        "Freshness": 8.96
       }
     }
   ]
