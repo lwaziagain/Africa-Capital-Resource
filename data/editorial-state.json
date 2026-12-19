@@ -7245,11 +7245,11 @@
       "reason": "Draft failed automated factual/editorial review."
     }
   },
-  "last_run": "2026-12-19T20:29:51.095873+00:00",
+  "last_run": "2026-12-19T23:25:10.068244+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.725626",
-  "daily_attempts": 10,
+  "month_accounted_usd": "2.777312",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-262855b4563946bbcaeaa2bc",
