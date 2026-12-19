@@ -2891,7 +2891,7 @@
     "feed-fc5e397454a030146a7d063a": "outside_freshness_window",
     "feed-98a5c56a080519b695f600a1": "outside_freshness_window",
     "feed-5af78587959dcd6361aff0e8": "rejected",
-    "feed-b6dbc75f462205aeea5c726b": "attempted"
+    "feed-b6dbc75f462205aeea5c726b": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -7129,8 +7129,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "economy",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.00492",
       "actual_usd": "0.00492",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -7159,7 +7159,8 @@
           "label": "Most Popular in This Month",
           "observedAt": "2026-12-19T20:28:53.362814+00:00"
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-19T17:34:26.185449+00:00",
