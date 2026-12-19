@@ -1,5 +1,150 @@
 [
   {
+    "id": "feed-6ed74d57c7e6183e41142a4e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Alice Madaki turned 12 packs of lemon products into an export business",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T05:40:57+00:00",
+    "collectedAt": "2026-12-19T06:52:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "How Alice Madaki turned 12 packs of lemon products into an export business",
+        "url": "https://businessday.ng/bd-weekender/article/how-alice-madaki-turned-12-packs-of-lemon-products-into-an-export-business/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-2cad80b42e8e071675d18a12",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hollywood makes history in Lagos as Children of Blood and Bone premieres ahead of 2027 release",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T05:35:15+00:00",
+    "collectedAt": "2026-12-19T06:52:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Hollywood makes history in Lagos as Children of Blood and Bone premieres ahead of 2027 release",
+        "url": "https://businessday.ng/bd-weekender/article/hollywood-makes-history-in-lagos-as-children-of-blood-and-bone-premieres-ahead-of-2027-release/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-cdc83e8f687c8ef41d84f537",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "From Bernabéu to Camp Nou: Spain’s 11 World Cup stadiums",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T05:30:45+00:00",
+    "collectedAt": "2026-12-19T06:52:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "From Bernabéu to Camp Nou: Spain’s 11 World Cup stadiums",
+        "url": "https://businessday.ng/bd-weekender/article/from-bernabeu-to-camp-nou-spains-11-world-cup-stadiums/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-1401c779ae234197da434a09",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Joy of Something New: Why Christmas outfits still matter in Nigerian homes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T05:25:01+00:00",
+    "collectedAt": "2026-12-19T06:52:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "The Joy of Something New: Why Christmas outfits still matter in Nigerian homes",
+        "url": "https://businessday.ng/bd-weekender/article/the-joy-of-something-new-why-christmas-outfits-still-matter-in-nigerian-homes/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-cd766835021a85afcd1d9327",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Recipe of the week: Smoky Nigerian jollof rice for your Christmas menu",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T05:20:46+00:00",
+    "collectedAt": "2026-12-19T06:52:50+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Recipe of the week: Smoky Nigerian jollof rice for your Christmas menu",
+        "url": "https://businessday.ng/bd-weekender/article/recipe-of-the-week-smoky-nigerian-jollof-rice-for-your-christmas-menu/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "feed-8dd32f1ec0c54a397393f4a6",
     "kind": "syndicated",
     "status": "published",
