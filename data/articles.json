@@ -1,5 +1,585 @@
 [
   {
+    "id": "feed-067bcb1dc1bb869bd5d47619",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian Bottling Company equips around 19,500 young Nigerians with skills for employment and entrepreneurship",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T17:13:13+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian Bottling Company equips around 19,500 young Nigerians with skills for employment and entrepreneurship",
+        "url": "https://nairametrics.com/2026/12/19/nigerian-bottling-company-equips-around-19500-young-nigerians-with-skills-for-employment-and-entrepreneurship/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-d33c59366c8defe9547169c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Suez Canal Bank offers small enterprises financing of up to EGP 15m through digital platform",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:51:27+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Suez Canal Bank offers small enterprises financing of up to EGP 15m through digital platform",
+        "url": "https://dailynewsegypt.com/2026/12/19/suez-canal-bank-offers-small-enterprises-financing-of-up-to-egp-15m-through-digital-platform/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-a29e9c941611e21a9ef552b5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "HDB strengthens investment in human capital, develops future leaders",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:46:57+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "HDB strengthens investment in human capital, develops future leaders",
+        "url": "https://dailynewsegypt.com/2026/12/19/hdb-strengthens-investment-in-human-capital-develops-future-leaders/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-690edbed1611d17a64a6d279",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Banque du Caire launches streamlined financing framework for medium-sized enterprises",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:42:22+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Banque du Caire launches streamlined financing framework for medium-sized enterprises",
+        "url": "https://dailynewsegypt.com/2026/12/19/banque-du-caire-launches-streamlined-financing-framework-for-medium-sized-enterprises/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-f87fd647c0ed0f005e182e7c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBE explains decision to keep interest rates unchanged amid inflation risks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:33:48+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "CBE explains decision to keep interest rates unchanged amid inflation risks",
+        "url": "https://dailynewsegypt.com/2026/12/19/cbe-explains-decision-to-keep-interest-rates-unchanged-amid-inflation-risks/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-807d8a3fd28ce1956614dbf0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hospitality leads international investor interest in Egypt: EBRD",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:29:33+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Hospitality leads international investor interest in Egypt: EBRD",
+        "url": "https://dailynewsegypt.com/2026/12/19/hospitality-leads-international-investor-interest-in-egypt-ebrd/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-b6dbc75f462205aeea5c726b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hisham Talaat Moustafa: Noor investment reached EGP 240bn in four years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:14:13+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Hisham Talaat Moustafa: Noor investment reached EGP 240bn in four years",
+        "url": "https://dailynewsegypt.com/2026/12/19/hisham-talaat-moustafa-noor-investment-reached-egp-240bn-in-four-years/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-a5c719f6487083534a24bfb8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:04:28+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Opinion | Beyond the tap: Building a seamless, secure digital economy in Egypt",
+        "url": "https://dailynewsegypt.com/2026/12/19/opinion-beyond-the-tap-building-a-seamless-secure-digital-economy-in-egypt/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-65f7fe0b0ca7bc00f752ed32",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ADC closes southern campaign tour as Atiku escalates clash with Tinubu and Wike",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T15:59:40+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "ADC closes southern campaign tour as Atiku escalates clash with Tinubu and Wike",
+        "url": "https://businessday.ng/politics/article/adc-closes-southern-campaign-tour-as-atiku-escalates-clash-with-tinubu-and-wike/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-924979f7bdd44714cac6d3c8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EV growth will cut Nigeria’s transport costs in 2027 — inDrive Nigeria boss",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T14:40:39+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "EV growth will cut Nigeria’s transport costs in 2027 — inDrive Nigeria boss",
+        "url": "https://nairametrics.com/2026/12/19/ev-growth-will-cut-nigerias-transport-costs-in-2027-indrive-nigeria-boss/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-8d2dc96fa95c81459baeeae2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Police ask ADC to shift Atiku’s Kaduna rally over First Lady’s event",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T14:31:07+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Police ask ADC to shift Atiku’s Kaduna rally over First Lady’s event",
+        "url": "https://businessday.ng/news-2/article/police-ask-adc-to-shift-atikus-kaduna-rally-over-first-ladys-event/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-32b23be40664012ba18498ef",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MGE Realty returns as a sponsor of the Nigerian-British Golf Tournament",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T14:30:27+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "MGE Realty returns as a sponsor of the Nigerian-British Golf Tournament",
+        "url": "https://nairametrics.com/2026/12/19/mge-realty-returns-as-a-sponsor-of-the-nigerian-british-golf-tournament/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-4b272fafdfa43fc38cf719c7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Top Nigerian stocks gainers and losers this week",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T14:24:29+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Top Nigerian stocks gainers and losers this week",
+        "url": "https://nairametrics.com/2026/12/19/top-nigerian-stocks-gainers-and-losers-this-week/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-a07bc5cd3e087e797ba837ca",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Two Lawful U.S. Work-Visa Pathways Still Open to Nigerian Entrepreneurs Despite The Ban",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T14:11:50+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Two Lawful U.S. Work-Visa Pathways Still Open to Nigerian Entrepreneurs Despite The Ban",
+        "url": "https://nairametrics.com/2026/12/19/two-lawful-u-s-work-visa-pathways-still-open-to-nigerian-entrepreneurs-despite-the-ban/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-7e64da56352c6036079f5e69",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Festac gas explosion: 42 cars, 3 tricycles damaged at NIPCO station",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:54:26+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Festac gas explosion: 42 cars, 3 tricycles damaged at NIPCO station",
+        "url": "https://nairametrics.com/2026/12/19/festac-gas-explosion-42-cars-3-tricycles-damaged-at-nipco-station/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-a7b43abae098b970b838e65a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NNPC, NMDPRA sign MoU to operationalise Nigeria’s strategic petroleum reserves",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:43:31+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NNPC, NMDPRA sign MoU to operationalise Nigeria’s strategic petroleum reserves",
+        "url": "https://nairametrics.com/2026/12/19/nnpc-nmdpra-sign-mou-to-operationalise-nigerias-strategic-petroleum-reserves/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-fffd2fc0038ad067c44100eb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Learn Africa bets on new office to boost performance",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:35:17+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Learn Africa bets on new office to boost performance",
+        "url": "https://businessday.ng/education/article/learn-africa-bets-on-new-office-to-boost-performance/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-a940ac81baff3eb771ab9537",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Army rescues six kidnapped victims from bandits’ camp in Kaduna",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:34:05+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Army rescues six kidnapped victims from bandits’ camp in Kaduna",
+        "url": "https://businessday.ng/news-2/article/army-rescues-six-kidnapped-victims-from-bandits-camp-in-kaduna/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-ba845dc17b7aedc5102959a0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: Okorocha asks Supreme Court to overturn Court of Appeal ruling on Imo West ticket",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:30:55+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: Okorocha asks Supreme Court to overturn Court of Appeal ruling on Imo West ticket",
+        "url": "https://businessday.ng/news-2/article/2027-okorocha-asks-supreme-court-to-overturn-court-of-appeal-ruling-on-imo-west-ticket/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-49b083e827bd3195f318a27b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian crude holds near $90 as as Middle East tensions offset surplus fears",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:11:59+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian crude holds near $90 as as Middle East tensions offset surplus fears",
+        "url": "https://nairametrics.com/2026/12/19/nigerian-crude-holds-near-90-as-as-middle-east-tensions-offset-surplus-fears/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "feed-f92da9960d2940683b7311b5",
     "kind": "syndicated",
     "status": "published",
@@ -406,6 +986,35 @@
     ]
   },
   {
+    "id": "feed-5e0ff13d2143bb03921b9be2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Chevrolet Groove launches in Egypt from EGP 879,000",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T08:59:13+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Chevrolet Groove launches in Egypt from EGP 879,000",
+        "url": "https://dailynewsegypt.com/2026/12/19/chevrolet-groove-launches-in-egypt-from-egp-879000/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "feed-1628ac4c9c4f1d5c20af4a28",
     "kind": "syndicated",
     "status": "published",
@@ -429,6 +1038,35 @@
         "name": "Business Post Nigeria",
         "title": "Stock Investors Lose N605bn as Aradel Leads Decliners’ Chart",
         "url": "https://businesspost.ng/economy/stock-investors-lose-n605bn-as-aradel-leads-decliners-chart/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-e99f9f3f50b4dc893193cf8a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dar es Salaam Stock Exchange Week 51 of 2026: Equity Turnover Slips -5.63% to TZS 15.90 Billion as SWIS (+6.69%) Leads as Best Stock Performer",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T08:29:38+00:00",
+    "collectedAt": "2026-12-19T17:32:20+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "Dar es Salaam Stock Exchange Week 51 of 2026: Equity Turnover Slips -5.63% to TZS 15.90 Billion as SWIS (+6.69%) Leads as Best Stock Performer",
+        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-51-2026",
         "date": "2026-12-19",
         "checked": "2026-12-19"
       }
@@ -86357,644 +86995,6 @@
         "title": "Dar es Salaam Stock Exchange (DSE) Market Review October 2026 by Kadoo Securities: All Share Index Down 4.9%, Turnover TZS 96.93 Billion",
         "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-market-review-october-2026",
         "date": "2026-11-11",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-0c4f11810749369bee9dc29d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Exports Grow 19.9% to USD 21.1 Billion in Year Ending September 2026, Led by Gold and Tourism",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-10T04:46:50+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Exports Grow 19.9% to USD 21.1 Billion in Year Ending September 2026, Led by Gold and Tourism",
-        "url": "https://www.tanzaniainvest.com/economy/trade/bot-economic-review-exports-september-2026",
-        "date": "2026-11-10",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-54782e2a19f582b18bd76620",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Banking Sector Profit Rises 17.1% to TZS 2.11 Trillion in Nine Months as Top Two Banks Earn 61.9% of Profit",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-10T02:15:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Banking Sector Profit Rises 17.1% to TZS 2.11 Trillion in Nine Months as Top Two Banks Earn 61.9% of Profit",
-        "url": "https://www.tanzaniainvest.com/finance/banking/banking-sector-results-january-september-2026",
-        "date": "2026-11-10",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f792ea9c7a64ed735bfd5f69",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania-Zambia Oil Pipeline Eyes Expansion as Lobito Corridor Raises Competition",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-10T01:39:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania-Zambia Oil Pipeline Eyes Expansion as Lobito Corridor Raises Competition",
-        "url": "https://www.tanzaniainvest.com/energy/tazama-oil-pipeline-expansion-lobito-corridor-otr",
-        "date": "2026-11-10",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-90963cc3889eb4a0eefe9c56",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Financial Markets Week to 6 November 2026: 2-Year Bond Yield Falls to 8.0919%, Shilling Steady at TZS 2,640.44/USD",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-09T16:46:42+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Financial Markets Week to 6 November 2026: 2-Year Bond Yield Falls to 8.0919%, Shilling Steady at TZS 2,640.44/USD",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-6-november-2026",
-        "date": "2026-11-09",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-1de8d0269cffa5a6596f32c4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzanian Government Reviews PPP Law to Address Project Preparation and Contractual Delays",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-09T02:17:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzanian Government Reviews PPP Law to Address Project Preparation and Contractual Delays",
-        "url": "https://www.tanzaniainvest.com/economy/ppp-law-review-2026",
-        "date": "2026-11-09",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-deb244af7522462f4fc7217f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania’s Largest Telco Net Profit Rises by 182.7% to TZS 117.8 Billion (±USD 44.5 Million) in the First Six Months of 2026 Supported by Mobile Money Revenues",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-09T02:00:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania’s Largest Telco Net Profit Rises by 182.7% to TZS 117.8 Billion (±USD 44.5 Million) in the First Six Months of 2026 Supported by Mobile Money Revenues",
-        "url": "https://www.tanzaniainvest.com/telecoms/vodacom-results-h1-2026",
-        "date": "2026-11-09",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7fa16f5f314b2ff6737ed07e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania’s New Multi Asset ETF Offers S&P 500 and Gold Exposure",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "etfs",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-08T09:29:20+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania’s New Multi Asset ETF Offers S&P 500 and Gold Exposure",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/orbit-multi-asset-etf",
-        "date": "2026-11-08",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-4766cedfa7ecde5f4e010b30",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Launches 2026–2031 Industrial Development Programme with UNIDO to Expand Value Addition",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-08T06:42:54+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Launches 2026–2031 Industrial Development Programme with UNIDO to Expand Value Addition",
-        "url": "https://www.tanzaniainvest.com/industry/industrial-development-programme-unido-2026-2031",
-        "date": "2026-11-08",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7b727d44bc2a857dca8ebbc4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AfDB Approves USD 60 Million Loan for Tanzania Agricultural Bank Recapitalisation Targeting 8,000 Jobs",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-08T04:15:27+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "AfDB Approves USD 60 Million Loan for Tanzania Agricultural Bank Recapitalisation Targeting 8,000 Jobs",
-        "url": "https://www.tanzaniainvest.com/agriculture/afdb-tadb-recapitalisation",
-        "date": "2026-11-08",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-250d388e5af95df5838c043c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Plans 26 Industrial Parks in 2026/27 to Support Industrialisation",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-07T12:49:39+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Plans 26 Industrial Parks in 2026/27 to Support Industrialisation",
-        "url": "https://www.tanzaniainvest.com/industry/tiseza-industrial-parks-2026-2027",
-        "date": "2026-11-07",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7504b349f3b9ad3d8720ae76",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dar es Salaam Stock Exchange Week 45 of 2026: Equity Turnover Drops -10.16% to TZS 37.43 Billion as NICO (+8.82%) Leads as Best Stock Performer",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-07T10:09:12+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Dar es Salaam Stock Exchange Week 45 of 2026: Equity Turnover Drops -10.16% to TZS 37.43 Billion as NICO (+8.82%) Leads as Best Stock Performer",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-45-2026",
-        "date": "2026-11-07",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-8cdc74ca1670a4289dcd9bbb",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Digital Airtime Top-Ups Reach 78% as Scratch-Card Phase-Out Starts January 2027",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-06T02:17:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Digital Airtime Top-Ups Reach 78% as Scratch-Card Phase-Out Starts January 2027",
-        "url": "https://www.tanzaniainvest.com/telecoms/digital-airtime-top-ups-scratch-card-phase-out",
-        "date": "2026-11-06",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-62d2da14c3d5330cc8155272",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Launches Industrial and SME Policies, Targets TZS 4.7 Trillion (USD 1.8 Billion) in SME Loans by 2035",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-05T12:33:20+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Launches Industrial and SME Policies, Targets TZS 4.7 Trillion (USD 1.8 Billion) in SME Loans by 2035",
-        "url": "https://www.tanzaniainvest.com/industry/industrial-sme-policies-launch",
-        "date": "2026-11-05",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-79f575a80834a3a7556dc593",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Why you still need antivirus",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-05T06:51:00+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Why you still need antivirus",
-        "url": "https://www.itweb.co.za/article/why-you-still-need-antivirus/Gb3Bw7Wa9Owq2k6V",
-        "date": "2026-11-05",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d18929284a5b8524140f7089",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Stock Exchange Profit Up 164% to TZS 11.48 Billion (± USD 4.35 Million) in First Nine Months of 2026 as DSE Transaction Fee Income Nearly Triples",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-05T02:58:19+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Stock Exchange Profit Up 164% to TZS 11.48 Billion (± USD 4.35 Million) in First Nine Months of 2026 as DSE Transaction Fee Income Nearly Triples",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-stock-exchange-result-q3-2026",
-        "date": "2026-11-05",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-2592394f343211174b284bc3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TISEZA Investment Projects Hit 3,538 Worth USD 68.6 Billion in Five Years, Most in Manufacturing, China Leads FDI With USD 14.1 Billion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-04T06:26:32+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "TISEZA Investment Projects Hit 3,538 Worth USD 68.6 Billion in Five Years, Most in Manufacturing, China Leads FDI With USD 14.1 Billion",
-        "url": "https://www.tanzaniainvest.com/economy/tiseza-investment-projects-2021-2026",
-        "date": "2026-11-04",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-493ef4ffda6b955a2e1cab2f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Avocado Exports Hit 52,000 Tonnes and USD 97.2 million, Beating 2030 Target",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-03T02:16:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Avocado Exports Hit 52,000 Tonnes and USD 97.2 million, Beating 2030 Target",
-        "url": "https://www.tanzaniainvest.com/agriculture/avocado-exports-hits-52000-tonnes",
-        "date": "2026-11-03",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-167373491a754c6171970738",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Financial Markets Week to 30 October 2026: 20-Year Bond Yield Falls to 10.5214%, Shilling Eases to TZS 2,640.73/USD",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-02T16:30:27+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Financial Markets Week to 30 October 2026: 20-Year Bond Yield Falls to 10.5214%, Shilling Eases to TZS 2,640.73/USD",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-30-october-2026",
-        "date": "2026-11-02",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-c8631e29d0b00dde6065b6e9",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania PPP Centre and TanzaniaInvest Partner to Promote Public-Private Partnership Investment Opportunities",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-02T02:15:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania PPP Centre and TanzaniaInvest Partner to Promote Public-Private Partnership Investment Opportunities",
-        "url": "https://www.tanzaniainvest.com/economy/ppp-centre-tanzaniainvest-partnership",
-        "date": "2026-11-02",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-b861f8a4a66f11d0e654f00c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Public-Private Partnership Centre Launches Newsletter: 129 Projects and TZS 170 Trillion PPP Financing Target",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-02T02:00:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Public-Private Partnership Centre Launches Newsletter: 129 Projects and TZS 170 Trillion PPP Financing Target",
-        "url": "https://www.tanzaniainvest.com/economy/pppc-newsletter-129-projects",
-        "date": "2026-11-02",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f4eccf24c4c0cec1b094e2a1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Financial Markets Week to 23 October 2026: Interbank FX Turnover Triples to USD 60.80 Million, Shilling Eases to TZS 2,636.74/USD",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-01T13:44:17+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Financial Markets Week to 23 October 2026: Interbank FX Turnover Triples to USD 60.80 Million, Shilling Eases to TZS 2,636.74/USD",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-23-october-2026",
-        "date": "2026-11-01",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-41da0509c7a4fc8126e4e98d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dar es Salaam Stock Exchange Week 44 of 2026: Equity Turnover Surges +147.30% to TZS 41.66 Billion as NMG (+30.23%) Leads as Best Stock Performer",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-01T02:40:51+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Dar es Salaam Stock Exchange Week 44 of 2026: Equity Turnover Surges +147.30% to TZS 41.66 Billion as NMG (+30.23%) Leads as Best Stock Performer",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-44-2026",
-        "date": "2026-11-01",
         "checked": "2026-11-25"
       }
     ]
