@@ -6725,9 +6725,12 @@
           "cost_usd": "0.019098",
           "input_tokens": 2619,
           "output_tokens": 1386
+        },
+        "draft": {
+          "status": "reserved"
         }
       },
-      "ambiguous_charge": false,
+      "ambiguous_charge": true,
       "selection": {
         "id": "feed-d7b5e5e6b191e1ac407a3b24",
         "version": "interest-popularity-v2",
