@@ -1,5 +1,614 @@
 [
   {
+    "id": "feed-f92da9960d2940683b7311b5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian equities transactions hit N18.63 trillion in November 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T13:00:47+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian equities transactions hit N18.63 trillion in November 2026",
+        "url": "https://nairametrics.com/2026/12/19/nigerian-equities-transactions-hit-n18-63-trillion-in-november-2026/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-fde0136a23d6cb5cfd746690",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu commits N5 billion to Obudu Mountain Resort revitalisation, says Otu",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T12:46:04+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu commits N5 billion to Obudu Mountain Resort revitalisation, says Otu",
+        "url": "https://nairametrics.com/2026/12/19/tinubu-commits-n5-billion-to-obudu-mountain-resort-revitalisation-says-otu/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-42415387b417b96714641c5b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rabiu, Dangote lead NGX billionaire gains as as Aig-Imoukhuede slides N5.7 billion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T12:09:10+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Rabiu, Dangote lead NGX billionaire gains as as Aig-Imoukhuede slides N5.7 billion",
+        "url": "https://nairametrics.com/2026/12/19/rabiu-dangote-lead-ngx-billionaire-gains-as-as-aig-imoukhuede-slides-n5-7-billion/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-e05455ef3330e841cb1b18ec",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cambridge University chancellor steps back from duties over ‘serious misconduct’ allegations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T11:39:34+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Cambridge University chancellor steps back from duties over ‘serious misconduct’ allegations",
+        "url": "https://businessday.ng/world/article/cambridge-university-chancellor-steps-back-from-duties-over-serious-misconduct-allegations/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-13ad911cd7cd4a34e1fe55d3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bad weather grounds Tinubu’s Kano visit, Shettima to represent President",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T11:17:56+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Bad weather grounds Tinubu’s Kano visit, Shettima to represent President",
+        "url": "https://businessday.ng/politics/article/bad-weather-grounds-tinubus-kano-visit-shettima-to-represent-president/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-90bab14bdf54add4c1362c1a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bad weather grounds Tinubu’s Kano visit, Shettima to represent President",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T10:45:33+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Bad weather grounds Tinubu’s Kano visit, Shettima to represent President",
+        "url": "https://businessday.ng/news-2/article/news-bad-weather-grounds-tinubus-kano-visit-shettima-to-represent-president/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-cacb49437755deadbb2dbd3c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Moniepoint opens Kano office weeks after Abuja HQ launch amid fintechs’ growing physical expansion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T10:18:20+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Moniepoint opens Kano office weeks after Abuja HQ launch amid fintechs’ growing physical expansion",
+        "url": "https://nairametrics.com/2026/12/19/moniepoint-opens-kano-office-weeks-after-abuja-hq-launch-amid-fintechs-growing-physical-expansion/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-8c4f4f1289100a78479a67b6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Airtel Starlink Mobile Satellite-to-Mobile Services Begin in Seychelles",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T10:11:55+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Airtel Starlink Mobile Satellite-to-Mobile Services Begin in Seychelles",
+        "url": "https://businesspost.ng/brands-products/airtel-starlink-mobile-satellite-to-mobile-services-begin-in-seychelles/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-d58161f83320eb60c778f4f8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Maresca confident Man City can attract January signings despite charges",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:58:56+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Maresca confident Man City can attract January signings despite charges",
+        "url": "https://businessday.ng/sports/article/maresca-confident-man-city-can-attract-january-signings-despite-charges/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-466979440f22e4d7510dbb45",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pochettino demands massive January signings to revive Man United season",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:39:04+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Pochettino demands massive January signings to revive Man United season",
+        "url": "https://businessday.ng/sports/article/pochettino-demands-massive-january-signings-to-revive-man-united-season/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-7d5f8537c3a155999a17af45",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Onafriq Provides New Cash-out Options for Nigerian Freelancers, Others",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:33:47+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Onafriq Provides New Cash-out Options for Nigerian Freelancers, Others",
+        "url": "https://businesspost.ng/brands-products/onafriq-provides-new-cash-out-options-for-nigerian-freelancers-others/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-abe9ae7a786e6c346267adcc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s crude oil export earnings hit $27.93 billion in 9M 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:26:48+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s crude oil export earnings hit $27.93 billion in 9M 2026",
+        "url": "https://nairametrics.com/2026/12/19/nigerias-crude-oil-export-earnings-hit-27-93-billion-in-9m-2026/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-acf85f004b1354638c1edb8b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Fidson opens N20 billion bond offer at up to 18.5% interest rate",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:08:12+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Fidson opens N20 billion bond offer at up to 18.5% interest rate",
+        "url": "https://nairametrics.com/2026/12/19/fidson-opens-n20-billion-bond-offer-at-up-to-18-5-interest-rate/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-b1aa4a90f2941f833d2d2cba",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NASD Exchange Extends Bullish Run as Value Rises to N2.73trn",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:03:15+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NASD Exchange Extends Bullish Run as Value Rises to N2.73trn",
+        "url": "https://businesspost.ng/economy/nasd-exchange-extends-bullish-run-as-value-rises-to-n2-73trn/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-1628ac4c9c4f1d5c20af4a28",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Stock Investors Lose N605bn as Aradel Leads Decliners’ Chart",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T08:33:01+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Stock Investors Lose N605bn as Aradel Leads Decliners’ Chart",
+        "url": "https://businesspost.ng/economy/stock-investors-lose-n605bn-as-aradel-leads-decliners-chart/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-6edca6a5581e70823bb6f032",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira Sheds 0.02% to Close N1,396/$1 at Official Market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T08:03:10+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Naira Sheds 0.02% to Close N1,396/$1 at Official Market",
+        "url": "https://businesspost.ng/economy/naira-sheds-0-02-to-close-n1396-1-at-official-market/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-719c497e1239bd5b4729953c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oil Market Faces Conflicting Signals as Tanker Attacks Intensify",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T07:54:19+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Oil Market Faces Conflicting Signals as Tanker Attacks Intensify",
+        "url": "https://businesspost.ng/economy/oil-market-faces-conflicting-signals-as-tanker-attacks-intensify/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-60fad0c203228ed4fed2451e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG Savings Bond allotment jumps 39.9% to N7.08 billion in December, highest in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T07:47:55+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FG Savings Bond allotment jumps 39.9% to N7.08 billion in December, highest in 2026",
+        "url": "https://nairametrics.com/2026/12/19/fg-savings-bond-allotment-jumps-39-9-to-n7-08-billion-in-december-highest-in-2026/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-bf6c25e253693cced35ead56",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX records N17.7 trillion in 2026 capital raising across equities, debt",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T07:37:57+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX records N17.7 trillion in 2026 capital raising across equities, debt",
+        "url": "https://nairametrics.com/2026/12/19/ngx-records-n17-7-trillion-in-2026-capital-raising-across-equities-debt/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-ecff56e450183138ee5809cc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira closes week at N1,399/$ as late-week dip erases midweek gains",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T07:26:05+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Naira closes week at N1,399/$ as late-week dip erases midweek gains",
+        "url": "https://nairametrics.com/2026/12/19/naira-closes-week-at-n1399-as-late-week-dip-erases-midweek-gains/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-83af6f9837ee79d818fd9e73",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lottura Launches a Lottery Nigerians Can Check for Themselves: Every Draw Recorded On-Chain, Every Prize Claimed Straight to Your Wallet",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-19",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T06:53:43+00:00",
+    "collectedAt": "2026-12-19T13:04:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Lottura Launches a Lottery Nigerians Can Check for Themselves: Every Draw Recorded On-Chain, Every Prize Claimed Straight to Your Wallet",
+        "url": "https://businesspost.ng/sports/lottura-launches-a-lottery-nigerians-can-check-for-themselves-every-draw-recorded-on-chain-every-prize-claimed-straight-to-your-wallet/",
+        "date": "2026-12-19",
+        "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
     "id": "feed-6ed74d57c7e6183e41142a4e",
     "kind": "syndicated",
     "status": "published",
@@ -86386,296 +86995,6 @@
         "title": "Dar es Salaam Stock Exchange Week 44 of 2026: Equity Turnover Surges +147.30% to TZS 41.66 Billion as NMG (+30.23%) Leads as Best Stock Performer",
         "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-44-2026",
         "date": "2026-11-01",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-71f50c7db4d759e8e8297671",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania DSE-Listed Agribusiness Resumes Operations After Five-Year",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-31T15:20:42+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania DSE-Listed Agribusiness Resumes Operations After Five-Year",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/jatu-resumes-operations",
-        "date": "2026-10-31",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-776c541c1fffb869d7747495",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Grants TPDC Four Oil and Gas Exploration Licences, Takes Over Songo Songo Gas Field Operations",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-30T10:18:58+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Grants TPDC Four Oil and Gas Exploration Licences, Takes Over Songo Songo Gas Field Operations",
-        "url": "https://www.tanzaniainvest.com/energy/tpdc-oil-gas-exploration-licences",
-        "date": "2026-10-30",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d6ae8153e46856d603cfa436",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania and Angola Sign MOUs for Cooperation in Aviation, Communications, and Meteorology; New Embassy Will Follow",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-30T08:44:11+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania and Angola Sign MOUs for Cooperation in Aviation, Communications, and Meteorology; New Embassy Will Follow",
-        "url": "https://www.tanzaniainvest.com/transport/angola-mous-embassy-luanda-plan",
-        "date": "2026-10-30",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7cdd81d2f3f562ae10830d5f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "FSDT Outlines Steps to Unlock Fisheries Value Chain Finance as 47% of Tanzanian Operators Have Never Borrowed",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-30T08:15:31+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "FSDT Outlines Steps to Unlock Fisheries Value Chain Finance as 47% of Tanzanian Operators Have Never Borrowed",
-        "url": "https://www.tanzaniainvest.com/agriculture/fsdt-fisheries-value-chain-finance",
-        "date": "2026-10-30",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ce69384432dac231412482b7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Makazi 2050 Forum Highlights Tanzania’s 3.8 Million-Unit Housing Shortage and Opportunities in Local Manufacturing of Building Materials",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-29T06:23:50+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Makazi 2050 Forum Highlights Tanzania’s 3.8 Million-Unit Housing Shortage and Opportunities in Local Manufacturing of Building Materials",
-        "url": "https://www.tanzaniainvest.com/construction/makazi-2050-forum-housing-investment",
-        "date": "2026-10-29",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f365f5d369ba3a631fd28c66",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Makes 200+ Billion Cubic Feet Gas Discovery at Mnazi Bay, First Since 2015",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-28T06:42:43+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Makes 200+ Billion Cubic Feet Gas Discovery at Mnazi Bay, First Since 2015",
-        "url": "https://www.tanzaniainvest.com/energy/mnazi-bay-gas-discovery-october-2026",
-        "date": "2026-10-28",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-657d9d6538ac97c836d60e24",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EU Extends GSP to 2036, Keeping Duty-Free Access for Tanzanian Exports",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-28T02:14:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "EU Extends GSP to 2036, Keeping Duty-Free Access for Tanzanian Exports",
-        "url": "https://www.tanzaniainvest.com/economy/trade/eu-duty-free-access-gsp-extension-2036",
-        "date": "2026-10-28",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-4cabccf55471074af9193139",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Interview with Frank Dafa, the New Executive Director of the Confederation of Tanzania Industries (CTI): Lowering Costs to Lift Tanzania’s Manufacturing Sector to 15% of GDP",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-27T08:12:48+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Interview with Frank Dafa, the New Executive Director of the Confederation of Tanzania Industries (CTI): Lowering Costs to Lift Tanzania’s Manufacturing Sector to 15% of GDP",
-        "url": "https://www.tanzaniainvest.com/industry/interview-frank-dafa-cti",
-        "date": "2026-10-27",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d79a9a43ec181333edfdb962",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Develops Swahili Large Language Model, Plans Dodoma Techno Valley",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-27T04:58:12+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Develops Swahili Large Language Model, Plans Dodoma Techno Valley",
-        "url": "https://www.tanzaniainvest.com/telecoms/swahili-large-language-model-llm",
-        "date": "2026-10-27",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-8284142ce4d30ae94376c3c4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Three Pan-African ETFs Open In Tanzania, Set To Double ETF Count To Six",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "etfs",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-10-27T04:38:32+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Three Pan-African ETFs Open In Tanzania, Set To Double ETF Count To Six",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/itrust-pan-african-etfs",
-        "date": "2026-10-27",
         "checked": "2026-11-25"
       }
     ]
