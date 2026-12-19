@@ -7072,11 +7072,11 @@
       "reason": "Draft contains numbers missing from the approved facts."
     }
   },
-  "last_run": "2026-12-19T13:06:21.144757+00:00",
+  "last_run": "2026-12-19T17:34:26.185449+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.605836",
-  "daily_attempts": 6,
+  "month_accounted_usd": "2.681974",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-f87fd647c0ed0f005e182e7c",
