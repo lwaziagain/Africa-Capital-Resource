@@ -7163,11 +7163,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-19T17:34:26.185449+00:00",
+  "last_run": "2026-12-19T20:29:51.095873+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.681974",
-  "daily_attempts": 8,
+  "month_accounted_usd": "2.725626",
+  "daily_attempts": 10,
   "selection_preview": [
     {
       "id": "feed-b6dbc75f462205aeea5c726b",
