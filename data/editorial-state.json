@@ -2793,7 +2793,8 @@
     "feed-e12b905e788931f44756ee6d": "outside_freshness_window",
     "feed-f66dcdb3438339578c2e832a": "outside_freshness_window",
     "feed-ce9c0abad4f95cca505a0dcb": "outside_freshness_window",
-    "feed-59741d0d135edc846bcfe787": "rejected"
+    "feed-59741d0d135edc846bcfe787": "rejected",
+    "feed-0ac1d8c620b4375d65acab17": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4142,7 +4143,8 @@
     "67fbd0e700057eeecd77b9b14641f2a916a7420a57fbde03feabb75c0e1f224c",
     "e215bd0917d6a1ec204d7d886b7f56ea617c3f178e5da20f5d605ec6e65bc070",
     "d7b5e5e6b191e1ac407a3b240c261e4444bb335db4b4c9e62e1d13b364def24c",
-    "59741d0d135edc846bcfe7873532c6456e2c9136ef955e4221e3743c0456ef31"
+    "59741d0d135edc846bcfe7873532c6456e2c9136ef955e4221e3743c0456ef31",
+    "0ac1d8c620b4375d65acab1760d4eb97ac118ea0487366507c683715b2fd7a7f"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -6794,6 +6796,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-0ac1d8c620b4375d65acab17": {
+      "started_at": "2026-12-19T06:54:10.043735+00:00",
+      "source_id": "techcentral-co-za",
+      "category": "tech",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-0ac1d8c620b4375d65acab17",
+        "version": "interest-popularity-v2",
+        "score": 27.53,
+        "signals": {
+          "Jobs, losses or service disruption": 20,
+          "Freshness": 7.53
+        }
+      }
     }
   },
   "last_run": "2026-12-19T01:11:57.813351+00:00",
@@ -6802,32 +6825,6 @@
   "month_accounted_usd": "2.515546",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-59741d0d135edc846bcfe787",
-      "version": "interest-popularity-v2",
-      "score": 31.27,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 7.27,
-        "Tentative development or forecast": -8,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-262855b4563946bbcaeaa2bc",
-      "version": "interest-popularity-v2",
-      "score": 28.52,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 6.52,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      }
-    },
     {
       "id": "feed-0ac1d8c620b4375d65acab17",
       "version": "interest-popularity-v2",
@@ -6838,24 +6835,43 @@
       }
     },
     {
-      "id": "feed-fc5e397454a030146a7d063a",
-      "version": "interest-popularity-v2",
-      "score": 26.77,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 2.77,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -2
-      }
-    },
-    {
       "id": "feed-45704affe64e0240e51a9fab",
       "version": "interest-popularity-v2",
       "score": 26.6,
       "signals": {
         "Jobs, losses or service disruption": 20,
         "Freshness": 6.6
+      }
+    },
+    {
+      "id": "feed-8909dacd90bd2e67e4269b3d",
+      "version": "interest-popularity-v2",
+      "score": 25.04,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Freshness": 7.04
+      }
+    },
+    {
+      "id": "feed-fc5e397454a030146a7d063a",
+      "version": "interest-popularity-v2",
+      "score": 24.77,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Explicit African relevance": 18,
+        "Freshness": 2.77,
+        "Publisher already attempted today": -4,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-e95c176dcf13597bb7c42bc4",
+      "version": "interest-popularity-v2",
+      "score": 24.69,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Cross-border reach": 6,
+        "Freshness": 0.69
       }
     }
   ]
