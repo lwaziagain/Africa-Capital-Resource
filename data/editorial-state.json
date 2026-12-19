@@ -2779,7 +2779,7 @@
     "feed-f1cfc1f7090c27585f3a0550": "outside_freshness_window",
     "feed-667815e6ff5035e1f91b69c7": "outside_freshness_window",
     "feed-e215bd0917d6a1ec204d7d88": "rejected",
-    "feed-d7b5e5e6b191e1ac407a3b24": "attempted"
+    "feed-d7b5e5e6b191e1ac407a3b24": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -6715,8 +6715,8 @@
       "source_id": "nairametrics-com",
       "category": "economy",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.035868",
       "actual_usd": "0.035868",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -6744,7 +6744,8 @@
           "Freshness": 1.2,
           "Tentative development or forecast": -8
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-18T21:51:30.358263+00:00",
