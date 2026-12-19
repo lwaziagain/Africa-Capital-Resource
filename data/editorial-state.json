@@ -2890,7 +2890,8 @@
     "feed-11320d3944cb577c56d4051b": "outside_freshness_window",
     "feed-fc5e397454a030146a7d063a": "outside_freshness_window",
     "feed-98a5c56a080519b695f600a1": "outside_freshness_window",
-    "feed-5af78587959dcd6361aff0e8": "rejected"
+    "feed-5af78587959dcd6361aff0e8": "rejected",
+    "feed-b6dbc75f462205aeea5c726b": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4245,7 +4246,8 @@
     "abe9ae7a786e6c346267adccd91f70faea69013f0fe99ee34f3797cf8f89a2bc",
     "690edbed1611d17a64a6d279f528822a836f31e4ac0cb7c0cf4eb88e6d77654e",
     "f87fd647c0ed0f005e182e7cccd0d6a56814d05a774327db894051aa31df93af",
-    "5af78587959dcd6361aff0e8ab436fcc2d7bd4648216bdb70959f8fca1d580ae"
+    "5af78587959dcd6361aff0e8ab436fcc2d7bd4648216bdb70959f8fca1d580ae",
+    "b6dbc75f462205aeea5c726b13b6a96d5ed4fdc29fb9bd32582bc4a9451287da"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7121,6 +7123,36 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-b6dbc75f462205aeea5c726b": {
+      "started_at": "2026-12-19T20:29:16.893530+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "economy",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-b6dbc75f462205aeea5c726b",
+        "version": "interest-popularity-v2",
+        "score": 34.94,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Freshness": 10.94,
+          "Listed as popular by the publisher": 18,
+          "Publisher already attempted today": -8,
+          "Topic already attempted today": -4
+        },
+        "popularity": {
+          "sourceId": "dailynewsegypt-com",
+          "listUrl": "https://dailynewsegypt.com/",
+          "label": "Most Popular in This Month",
+          "observedAt": "2026-12-19T20:28:53.362814+00:00"
+        }
+      }
     }
   },
   "last_run": "2026-12-19T17:34:26.185449+00:00",
@@ -7129,18 +7161,6 @@
   "month_accounted_usd": "2.681974",
   "daily_attempts": 8,
   "selection_preview": [
-    {
-      "id": "feed-5af78587959dcd6361aff0e8",
-      "version": "interest-popularity-v2",
-      "score": 41.5,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Essential services or productive capacity": 18,
-        "Freshness": 11.5,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2
-      }
-    },
     {
       "id": "feed-b6dbc75f462205aeea5c726b",
       "version": "interest-popularity-v2",
@@ -7184,13 +7204,23 @@
       }
     },
     {
-      "id": "feed-d33c59366c8defe9547169c0",
+      "id": "feed-09c658609e5ce0a2156928b5",
       "version": "interest-popularity-v2",
-      "score": 19.09,
+      "score": 18.8,
       "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 11.09,
-        "Publisher already attempted today": -8,
+        "Essential services or productive capacity": 18,
+        "Freshness": 2.8,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-45704affe64e0240e51a9fab",
+      "version": "interest-popularity-v2",
+      "score": 17.2,
+      "signals": {
+        "Jobs, losses or service disruption": 20,
+        "Freshness": 3.2,
+        "Publisher already attempted today": -4,
         "Topic already attempted today": -2
       }
     }
