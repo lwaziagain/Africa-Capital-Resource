@@ -2903,7 +2903,7 @@
     "feed-3af8b9db7012836a4475a8d4": "outside_freshness_window",
     "feed-0ba102fcd44bec00478e32e8": "outside_freshness_window",
     "feed-1ca0c5e90bb73c9955e69173": "outside_freshness_window",
-    "feed-d33c59366c8defe9547169c0": "attempted"
+    "feed-d33c59366c8defe9547169c0": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -7254,8 +7254,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "banking",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.036578",
       "actual_usd": "0.036578",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -7288,7 +7288,8 @@
           "Freshness": 9.64,
           "Publisher already attempted today": -4
         }
-      }
+      },
+      "reason": "Draft failed automated factual/editorial review."
     }
   },
   "last_run": "2026-12-19T23:25:10.068244+00:00",
