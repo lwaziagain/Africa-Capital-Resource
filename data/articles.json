@@ -1,5 +1,92 @@
 [
   {
+    "id": "feed-ce3c6e5fde14a11aba004096",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "From the Gulf to Singapore: What Families Should Consider When Exploring University Options in Asia",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T01:00:00+00:00",
+    "collectedAt": "2026-12-20T02:15:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "From the Gulf to Singapore: What Families Should Consider When Exploring University Options in Asia",
+        "url": "https://businesspost.ng/media-outreach/from-the-gulf-to-singapore-what-families-should-consider-when-exploring-university-options-in-asia/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-ca8d6f6ffdbf335ce7571ff2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027 polls: NDC raises alarm, alleges deletion of 853,000 voters from strongholds",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T23:48:59+00:00",
+    "collectedAt": "2026-12-20T02:15:47+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027 polls: NDC raises alarm, alleges deletion of 853,000 voters from strongholds",
+        "url": "https://businessday.ng/politics/article/2027-polls-ndc-raises-alarm-alleges-deletion-of-853000-voters-from-strongholds/",
+        "date": "2026-12-19",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-e6181803ddfc5fe29125d794",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "IntaCel Founder Bets on USDT Transfers Across Africa to Challenge M-Pesa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T23:46:10+00:00",
+    "collectedAt": "2026-12-20T02:15:47+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "IntaCel Founder Bets on USDT Transfers Across Africa to Challenge M-Pesa",
+        "url": "https://techmoran.com/2026/12/20/intacel-founder-bets-on-usdt-transfers-across-africa-to-challenge-m-pesa/",
+        "date": "2026-12-19",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "feed-d534ec39f4957373162b9364",
     "kind": "syndicated",
     "status": "published",
@@ -783,6 +870,35 @@
     ]
   },
   {
+    "id": "feed-2a6a015325ea920ac5aaff9b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T15:55:00+00:00",
+    "collectedAt": "2026-12-20T02:15:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care",
+        "url": "https://businesspost.ng/media-outreach/hong-kongs-largest-gerontechnology-expo-a-decade-of-gerontech-a-lifetime-of-thoughtful-care/",
+        "date": "2026-12-19",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "feed-924979f7bdd44714cac6d3c8",
     "kind": "syndicated",
     "status": "published",
@@ -808,6 +924,35 @@
         "url": "https://nairametrics.com/2026/12/19/ev-growth-will-cut-nigerias-transport-costs-in-2027-indrive-nigeria-boss/",
         "date": "2026-12-19",
         "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-d935bc5acd9e1addf5f545fa",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CGTN: China’s economic agenda for 2027 and beyond: New shifts, new opportunities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T14:40:00+00:00",
+    "collectedAt": "2026-12-20T02:15:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "CGTN: China’s economic agenda for 2027 and beyond: New shifts, new opportunities",
+        "url": "https://businesspost.ng/media-outreach/cgtn-chinas-economic-agenda-for-2027-and-beyond-new-shifts-new-opportunities/",
+        "date": "2026-12-19",
+        "checked": "2026-12-20"
       }
     ]
   },
@@ -1446,6 +1591,35 @@
         "url": "https://nairametrics.com/2026/12/19/nigerias-crude-oil-export-earnings-hit-27-93-billion-in-9m-2026/",
         "date": "2026-12-19",
         "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-38bd2df8f369feda27f894de",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T09:15:00+00:00",
+    "collectedAt": "2026-12-20T02:15:47+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures",
+        "url": "https://businesspost.ng/media-outreach/hainan-expands-visa-free-access-adds-6-travel-facilitation-measures/",
+        "date": "2026-12-19",
+        "checked": "2026-12-20"
       }
     ]
   },
@@ -86821,180 +86995,6 @@
         "title": "Beyond the pitch deck: how reward-based crowdfunding is funding SA’s next generation of innovators",
         "url": "https://disruptafrica.com/2026/11/20/beyond-the-pitch-deck-how-reward-based-crowdfunding-is-funding-sas-next-generation-of-innovators/",
         "date": "2026-11-20",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7d936c584d0c3a5e09f7a86a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Invites Investors to Gold Refining, Nickel and Copper Processing, Heavy Mineral Sands and Niobium as Mining Conference 2026 Opens",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-20T06:14:26+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Invites Investors to Gold Refining, Nickel and Copper Processing, Heavy Mineral Sands and Niobium as Mining Conference 2026 Opens",
-        "url": "https://www.tanzaniainvest.com/mining/tmic-2026-mining-conference-opening",
-        "date": "2026-11-20",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e27d0e0e6241c75ddf62daa5",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "The governance shift in cyber accountability",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-19T07:10:39+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "The governance shift in cyber accountability",
-        "url": "https://www.itweb.co.za/article/the-governance-shift-in-cyber-accountability/KA3WwMdzbg5vrydZ",
-        "date": "2026-11-19",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-dcc107f36316dd344082ad33",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Where there’s Coke, there's a supply chain",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-19T06:30:00+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Where there’s Coke, there's a supply chain",
-        "url": "https://www.itweb.co.za/article/where-theres-coke-theres-a-supply-chain/O2rQGqAE1Dlqd1ea",
-        "date": "2026-11-19",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-925a48e76c038274eef2fb4a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Invites RMB and IFC to Finance Public Enterprises, Publishes Audited Accounts",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-19T05:46:52+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Invites RMB and IFC to Finance Public Enterprises, Publishes Audited Accounts",
-        "url": "https://www.tanzaniainvest.com/economy/rmb-ifc-otr-public-enterprise-financing-discussion",
-        "date": "2026-11-19",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d53a7bd68fbb7745aaceb3cf",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Likes are lovely. Here's what actually grows your brand.",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-18T08:54:00+00:00",
-    "collectedAt": "2026-11-25T21:44:02+00:00",
-    "sourceId": "bizcommunity-com",
-    "sources": [
-      {
-        "name": "Bizcommunity",
-        "title": "Likes are lovely. Here's what actually grows your brand.",
-        "url": "https://www.bizcommunity.com/article/likes-are-lovely-here-what-actually-grows-your-brand-740642a",
-        "date": "2026-11-18",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-5f7e68109bfdd6e8072d43d4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Real-time visibility keeps sales moving",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-18T07:51:39+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Real-time visibility keeps sales moving",
-        "url": "https://www.itweb.co.za/article/real-time-visibility-keeps-sales-moving/KA3Ww7dzbe9qrydZ",
-        "date": "2026-11-18",
         "checked": "2026-11-25"
       }
     ]
