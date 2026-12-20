@@ -7630,11 +7630,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-20T15:12:48.395980+00:00",
+  "last_run": "2026-12-20T19:33:01.004133+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.916346",
-  "daily_attempts": 8,
+  "month_accounted_usd": "2.923350",
+  "daily_attempts": 10,
   "selection_preview": [
     {
       "id": "feed-53ac438fa984e9e5286d6218",
