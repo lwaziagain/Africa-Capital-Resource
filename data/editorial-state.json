@@ -2899,7 +2899,11 @@
     "feed-106343d9ce6d4b0557b48b4e": "outside_freshness_window",
     "feed-c487e5ef6fb9c6d733790f04": "outside_freshness_window",
     "feed-2ad9f6156646096701851739": "rejected",
-    "feed-262855b4563946bbcaeaa2bc": "rejected"
+    "feed-262855b4563946bbcaeaa2bc": "rejected",
+    "feed-3af8b9db7012836a4475a8d4": "outside_freshness_window",
+    "feed-0ba102fcd44bec00478e32e8": "outside_freshness_window",
+    "feed-1ca0c5e90bb73c9955e69173": "outside_freshness_window",
+    "feed-d33c59366c8defe9547169c0": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4257,7 +4261,8 @@
     "5af78587959dcd6361aff0e8ab436fcc2d7bd4648216bdb70959f8fca1d580ae",
     "b6dbc75f462205aeea5c726b13b6a96d5ed4fdc29fb9bd32582bc4a9451287da",
     "2ad9f61566460967018517392e6147043edbeb7ee058ad277b91f79816ef74ca",
-    "262855b4563946bbcaeaa2bcbb00b34fe15181d5fd5bda6a13cf7eb8c3bb7e3b"
+    "262855b4563946bbcaeaa2bcbb00b34fe15181d5fd5bda6a13cf7eb8c3bb7e3b",
+    "d33c59366c8defe9547169c0b7114cb7a5aaae8e1de875e348237a0f5a883d75"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7243,6 +7248,28 @@
         }
       },
       "reason": "Draft failed automated factual/editorial review."
+    },
+    "feed-d33c59366c8defe9547169c0": {
+      "started_at": "2026-12-20T02:16:58.991789+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "banking",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-d33c59366c8defe9547169c0",
+        "version": "interest-popularity-v2",
+        "score": 23.64,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Freshness": 9.64,
+          "Publisher already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-19T23:25:10.068244+00:00",
@@ -7252,53 +7279,53 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-262855b4563946bbcaeaa2bc",
-      "version": "interest-popularity-v2",
-      "score": 32.39,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 2.39
-      }
-    },
-    {
       "id": "feed-d33c59366c8defe9547169c0",
       "version": "interest-popularity-v2",
-      "score": 24.36,
+      "score": 23.64,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 10.36,
+        "Freshness": 9.64,
         "Publisher already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-a4f5cfebfc4545284cb8951e",
-      "version": "interest-popularity-v2",
-      "score": 24.26,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Reported concrete development": 10,
-        "Freshness": 2.26
       }
     },
     {
       "id": "feed-d704497102b3e00326ba000e",
       "version": "interest-popularity-v2",
-      "score": 22.62,
+      "score": 21.9,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 10.62,
+        "Freshness": 9.9,
         "Publisher already attempted today": -4,
         "Country already attempted today": -2
       }
     },
     {
-      "id": "feed-abf26dab8c78aab42ff26692",
+      "id": "feed-45704affe64e0240e51a9fab",
       "version": "interest-popularity-v2",
-      "score": 22.58,
+      "score": 21.75,
+      "signals": {
+        "Jobs, losses or service disruption": 20,
+        "Freshness": 1.75
+      }
+    },
+    {
+      "id": "feed-a4f5cfebfc4545284cb8951e",
+      "version": "interest-popularity-v2",
+      "score": 21.54,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Reported concrete development": 10,
+        "Freshness": 1.54,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-8909dacd90bd2e67e4269b3d",
+      "version": "interest-popularity-v2",
+      "score": 20.19,
       "signals": {
         "Essential services or productive capacity": 18,
-        "Freshness": 4.58
+        "Freshness": 2.19
       }
     }
   ]
