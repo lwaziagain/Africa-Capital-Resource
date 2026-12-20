@@ -2994,7 +2994,7 @@
     "feed-ed9dfaa2cee275f015a7098b": "outside_freshness_window",
     "feed-86eec51558137f70106acea5": "outside_freshness_window",
     "feed-bab1f43d2dc8c10deb5c4adf": "outside_freshness_window",
-    "feed-164e9e1a729265d8b9d6c9ec": "attempted"
+    "feed-164e9e1a729265d8b9d6c9ec": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -7568,8 +7568,8 @@
       "source_id": "businessday-ng",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.003622",
       "actual_usd": "0.003622",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -7591,7 +7591,8 @@
           "Freshness": 11.74,
           "Topic already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-20T15:12:48.395980+00:00",
