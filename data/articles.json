@@ -1,5 +1,556 @@
 [
   {
+    "id": "feed-b8a0f15e31abaf3f1f8aa586",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Anglo ordered to suspend Chile copper mine for 10 days",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Anglo ordered to suspend Chile copper mine for 10 days",
+        "url": "https://miningmx.com/2026-12-20-anglo-ordered-to-suspend-chile-copper-mine-for-10-days",
+        "date": "",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-f77ddd16dd0c3db11b9b9ac3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt revises foreign exporter registration rules to ease import procedures",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:58:53+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt revises foreign exporter registration rules to ease import procedures",
+        "url": "https://dailynewsegypt.com/2026/12/20/egypt-revises-foreign-exporter-registration-rules-to-ease-import-procedures/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-53ac438fa984e9e5286d6218",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, France discuss financing guarantee mechanism for infrastructure projects",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:51:57+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, France discuss financing guarantee mechanism for infrastructure projects",
+        "url": "https://dailynewsegypt.com/2026/12/20/egypt-france-discuss-financing-guarantee-mechanism-for-infrastructure-projects/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-520a6c44ffab1876c9ae6ac2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egyptian delegation visits Mauritania to explore industrial, investment partnerships",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:43:26+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egyptian delegation visits Mauritania to explore industrial, investment partnerships",
+        "url": "https://dailynewsegypt.com/2026/12/20/egyptian-delegation-visits-mauritania-to-explore-industrial-investment-partnerships/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-f481dbfd087ce85689adb276",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Publish the forms, “shut us up”, Premium Times challenges Peter Obi over fake bank account allegation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:40:55+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Publish the forms, “shut us up”, Premium Times challenges Peter Obi over fake bank account allegation",
+        "url": "https://businessday.ng/politics/article/publish-the-forms-shut-us-up-premium-times-challenges-peter-obi-over-fake-bank-account-allegation/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-164e9e1a729265d8b9d6c9ec",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kano tomato factory turns to energy storage to cut diesel costs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:29:48+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Kano tomato factory turns to energy storage to cut diesel costs",
+        "url": "https://businessday.ng/news-2/article/kano-tomato-factory-turns-to-energy-storage-to-cut-diesel-costs/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-43503c2faced6d22578009f9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sanwo-Olu appoints new SSG to replace Salu-Hundeyin",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:29:43+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Sanwo-Olu appoints new SSG to replace Salu-Hundeyin",
+        "url": "https://businessday.ng/news-2/article/sanwo-olu-appoints-new-ssg-to-replace-salu-hundeyin/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-7113f01cb7a54640a92a2037",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Crisis looms in Nigerian airspace as workers threaten strike over NAMA welfare, safety concerns",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:22:45+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Crisis looms in Nigerian airspace as workers threaten strike over NAMA welfare, safety concerns",
+        "url": "https://businessday.ng/aviation/article/crisis-looms-in-nigerian-airspace-as-workers-threaten-strike-over-nama-welfare-safety-concerns/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-e54df59996481ce392d1eb36",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG targets CNG infrastructure expansion with 300 new refuelling units",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:20:45+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG targets CNG infrastructure expansion with 300 new refuelling units",
+        "url": "https://businessday.ng/bd-weekender/article/fg-targets-cng-infrastructure-expansion-with-300-new-refuelling-units/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-b186292a62dfe70190bad7f0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ARDIC Developments to deliver 800 units at Zizinia El Mostakbal by end-2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:15:38+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "ARDIC Developments to deliver 800 units at Zizinia El Mostakbal by end-2026",
+        "url": "https://dailynewsegypt.com/2026/12/20/ardic-developments-to-deliver-800-units-at-zizinia-el-mostakbal-by-end-2026/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-035a977291fe20e1553500f2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Social Brix, Saudi Wathba Alzamil partner on 42-feddan East Cairo project",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:11:01+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Social Brix, Saudi Wathba Alzamil partner on 42-feddan East Cairo project",
+        "url": "https://dailynewsegypt.com/2026/12/20/social-brix-saudi-wathba-alzamil-partner-on-42-feddan-east-cairo-project/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-ace80d983f68aee509647b00",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Qatari Diar, Hassan Allam Construction sign EGP 16.04bn contracts for CityGate",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:06:01+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Qatari Diar, Hassan Allam Construction sign EGP 16.04bn contracts for CityGate",
+        "url": "https://dailynewsegypt.com/2026/12/20/qatari-diar-hassan-allam-construction-sign-egp-16-04bn-contracts-for-citygate/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-36e7fd0585d0996371b497c9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s leading developers offer zero-down-payment deals, discounts of up to 50%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T18:00:44+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s leading developers offer zero-down-payment deals, discounts of up to 50%",
+        "url": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-bf0eb2858347f1453fd6ccbe",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s real estate developers eye alternative financing, partnerships, and asset management in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T17:56:39+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s real estate developers eye alternative financing, partnerships, and asset management in 2027",
+        "url": "https://dailynewsegypt.com/2026/12/20/egypts-real-estate-developers-eye-alternative-financing-partnerships-and-asset-management-in-2027/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-776b762e941209678d4872e7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Open letter to President Bola Tinubu: Nigeria’s refineries and the lessons we must not forget",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T17:00:01+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Open letter to President Bola Tinubu: Nigeria’s refineries and the lessons we must not forget",
+        "url": "https://nairametrics.com/2026/12/20/open-letter-to-president-bola-tinubu-nigerias-refineries-and-the-lessons-we-must-not-forget/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-5649fb51023f88476e50f0d7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria records 181 security incidents in November as election-related violence rises 56% – Report",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T16:51:23+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria records 181 security incidents in November as election-related violence rises 56% – Report",
+        "url": "https://nairametrics.com/2026/12/20/nigeria-records-181-security-incidents-in-november-as-election-related-violence-rises-56-report/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-c5f4fce3ce8f35c8c1de9eae",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "UNIFIL to begin withdrawal from Lebanon in January after Security Council decision",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T16:50:04+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "UNIFIL to begin withdrawal from Lebanon in January after Security Council decision",
+        "url": "https://dailynewsegypt.com/2026/12/20/unifil-to-begin-withdrawal-from-lebanon-in-january-after-security-council-decision/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-6b8cff2fd5410eff060fbf76",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Abel Aboh appointed Practitioner Fellow at University of Edinburgh Business School – Scaling Business Impact in Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T16:01:07+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Abel Aboh appointed Practitioner Fellow at University of Edinburgh Business School – Scaling Business Impact in Africa",
+        "url": "https://nairametrics.com/2026/12/20/abel-aboh-appointed-practitioner-fellow-at-university-of-edinburgh-business-school-scaling-business-impact-in-africa/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-92dffe7b9951aa03c70dcb55",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MDGIF, IPMAN sign MoU to deploy 300 CNG refuelling units across Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T15:49:19+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "MDGIF, IPMAN sign MoU to deploy 300 CNG refuelling units across Nigeria",
+        "url": "https://nairametrics.com/2026/12/20/mdgif-ipman-sign-mou-to-deploy-300-cng-refuelling-units-across-nigeria/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "feed-97caca64d898095f56152d41",
     "kind": "syndicated",
     "status": "published",
@@ -1301,6 +1852,35 @@
         "url": "https://dailynewsegypt.com/2026/12/19/suez-canal-bank-offers-small-enterprises-financing-of-up-to-egp-15m-through-digital-platform/",
         "date": "2026-12-19",
         "checked": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "feed-2df865d39dd5cce495b1fe7e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dataphyte launches KolaBit to help African publishers track AI content scraping",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-19T16:48:53+00:00",
+    "collectedAt": "2026-12-20T19:31:42+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Dataphyte launches KolaBit to help African publishers track AI content scraping",
+        "url": "https://nairametrics.com/2026/12/19/dataphyte-launches-kolabit-to-help-african-publishers-track-ai-content-scraping/",
+        "date": "2026-12-19",
+        "checked": "2026-12-20"
       }
     ]
   },
@@ -86415,586 +86995,6 @@
         "title": "IMF Projects 5.9% GDP Growth for Tanzania in 2026/27, Calls for Monetary Tightening and Faster Business Reforms and",
         "url": "https://www.tanzaniainvest.com/economy/imf-2026-article-iv-growth-forecast-business-reforms",
         "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e5a98e8092317089550dbaf1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Rogue AI is a governance problem for South Africa’s banks",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T09:20:26+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Rogue AI is a governance problem for South Africa’s banks",
-        "url": "https://techcentral.co.za/ai-accountability-south-africa-banks/288648/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d15735eddb4e63dbf3155267",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South African township delivery startup Gobuddy gets $121k working capital facility",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T09:00:34+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "South African township delivery startup Gobuddy gets $121k working capital facility",
-        "url": "https://disruptafrica.com/2026/11/24/south-african-township-delivery-startup-gobuddy-gets-121k-working-capital-facility/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-c7119527ec7e7b6682a47cd4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "2026 Africa Tech Festival puts spotlight on continent's digital economy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T08:20:00+00:00",
-    "collectedAt": "2026-11-25T21:44:02+00:00",
-    "sourceId": "bizcommunity-com",
-    "sources": [
-      {
-        "name": "Bizcommunity",
-        "title": "2026 Africa Tech Festival puts spotlight on continent's digital economy",
-        "url": "https://www.bizcommunity.com/article/2026-africa-tech-festival-puts-spotlight-on-continent-digital-economy-962394a",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ea670de5333565e71a65260e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Officials leave MPs in the dark on South Africa’s AI policy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T08:08:08+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Officials leave MPs in the dark on South Africa’s AI policy",
-        "url": "https://techcentral.co.za/officials-mps-dark-south-africa-ai-policy/288639/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ca4781a01ef03de8d208dbc4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Jensen Huang is ‘too big to fire,’ putting Nvidia’s governance in focus: analysts",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:31:08+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Jensen Huang is ‘too big to fire,’ putting Nvidia’s governance in focus: analysts",
-        "url": "https://cms.cnbcafrica.com/2026/jensen-huang-is-too-big-to-fire-putting-nvidias-governance-in-focus-analysts/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-98d78ffe51a81ba147b6763b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Creating an intelligent identity infrastructure layer",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:26:57+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Creating an intelligent identity infrastructure layer",
-        "url": "https://www.itweb.co.za/article/creating-an-intelligent-identity-infrastructure-layer/LPp6VMrBl6RMDKQz",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-768af89576c308f1201612f2",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Value of Uganda gold shipments more than doubles in year to June",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Uganda",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:21:01+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Value of Uganda gold shipments more than doubles in year to June",
-        "url": "https://cms.cnbcafrica.com/2026/value-of-uganda-gold-shipments-more-than-doubles-in-year-to-june/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-17d4c027b9836fcb5657afbd",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South Africa’s Pepkor warns port disruptions to weigh on festive trading",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:18:45+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "South Africa’s Pepkor warns port disruptions to weigh on festive trading",
-        "url": "https://cms.cnbcafrica.com/2026/south-africas-pepkor-warns-port-disruptions-to-weigh-on-festive-trading/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-dceb4accf2572661c4196151",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South African rand steady ahead of leading indicator data",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:16:28+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "South African rand steady ahead of leading indicator data",
-        "url": "https://cms.cnbcafrica.com/2026/south-african-rand-steady-ahead-of-leading-indicator-data-2/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-bebce3fb80c587298e6d6eeb",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ethiopian shelling of Tigray town should be investigated as possible war crimes, Amnesty says",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:14:54+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Ethiopian shelling of Tigray town should be investigated as possible war crimes, Amnesty says",
-        "url": "https://cms.cnbcafrica.com/2026/ethiopian-shelling-of-tigray-town-should-be-investigated-as-possible-war-crimes-amnesty-says/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-8a93acc1fb20179acd133f1c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Namib Minerals revives Zimbabwe’s Redwing mine with first gold pour",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Zimbabwe",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:11:01+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Namib Minerals revives Zimbabwe’s Redwing mine with first gold pour",
-        "url": "https://cms.cnbcafrica.com/2026/namib-minerals-revives-zimbabwes-redwing-mine-with-first-gold-pour/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-c7330a5ed12a71c455b228c4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "12 startups named winners at 2026 South African Startup Awards",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T07:00:02+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "12 startups named winners at 2026 South African Startup Awards",
-        "url": "https://disruptafrica.com/2026/11/24/12-startups-named-winners-at-2026-south-african-startup-awards/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-626122e14d0e8e2ddea22a50",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s OnIt brings structure, trust to Africa’s informal service economy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T06:00:38+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Nigeria’s OnIt brings structure, trust to Africa’s informal service economy",
-        "url": "https://disruptafrica.com/2026/11/24/nigerias-onit-brings-structure-trust-to-africas-informal-service-economy/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7f9d6079314de62959a19fe1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Inside Jensen Huang’s 11-day comeback that stunned the world",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T05:23:01+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Inside Jensen Huang’s 11-day comeback that stunned the world",
-        "url": "https://techcentral.co.za/inside-jensen-huang-11-day-comeback/288632/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-c69750f4cd7b03f8c8e5ccc6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Vodacom and Huawei unveil upper 6GHz innovations",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T04:55:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Vodacom and Huawei unveil upper 6GHz innovations",
-        "url": "https://techcentral.co.za/vodacom-huawei-upper-6ghz/288671/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-37f7a6db03a1cb36bcc8eb8c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "GradStar 2026: the employers students most want to work for",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T04:40:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "GradStar 2026: the employers students most want to work for",
-        "url": "https://techcentral.co.za/gradstar-students-choice-awards-2026/288668/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-2b78bc6140616f35f307083d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "GradStar Awards 2026: meet South Africa’s 100 most employable students",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T04:15:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "GradStar Awards 2026: meet South Africa’s 100 most employable students",
-        "url": "https://techcentral.co.za/gradstar-awards-2026-most-employable-students/288641/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-8a15b98421f332bd969432f4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AvePoint’s new platform puts AI agents under governance",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T04:15:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "AvePoint’s new platform puts AI agents under governance",
-        "url": "https://techcentral.co.za/avepoint-platform-ai-agents-governance/288635/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-5b4bd3d2241a5edce56af130",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "DSE and AFRINEX Sign MoU to Promote Cross-Border Investment",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T02:00:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "DSE and AFRINEX Sign MoU to Promote Cross-Border Investment",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-afrinex-mou",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f7e56abe835c46933ebdcc66",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nvidia Reinstates Jensen Huang as CEO After 11-Day Exit Amid Security Concerns",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T20:15:40+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Nvidia Reinstates Jensen Huang as CEO After 11-Day Exit Amid Security Concerns",
-        "url": "https://techmoran.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-after-11-day-exit-amid-security-concerns/",
-        "date": "2026-11-23",
         "checked": "2026-11-25"
       }
     ]

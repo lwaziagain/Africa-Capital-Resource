@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T15:12:05.092960+00:00",
+  "checkedAt": "2026-12-20T19:32:25.929712+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
     },
     "https://techmoran.com/2026/12/20/intacel-founder-bets-on-usdt-transfers-across-africa-to-challenge-m-pesa/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
     },
     "https://techmoran.com/2026/12/17/villgro-africa-exits-zuri-health-in-rare-african-healthtech-buyback-deal/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/19/egypts-pm-reviews-pharmaceutical-industry-expansion-plans-to-cut-imports-boost-exports/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/19/adtic-rebrands-hurghada-resort-as-movenpick-under-50m-investment-programme/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/19/al-sisi-calls-for-localising-water-pump-manufacturing-cutting-consumption/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/16/government-committed-to-halting-new-national-investment-bank-lending-to-state-entities-minister/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
     },
     "https://dailynewsegypt.com/2026/12/19/opinion-beyond-the-tap-building-a-seamless-secure-digital-economy-in-egypt/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
     },
     "https://dailynewsegypt.com/2026/12/19/chevrolet-groove-launches-in-egypt-from-egp-879000/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/19/hisham-talaat-moustafa-noor-investment-reached-egp-240bn-in-four-years/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/16/ramadan-2027-egypts-top-singers-compete-for-drama-soundtrack-spotlight/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/16/egypt-invests-over-egp-50bn-in-preventive-healthcare-early-detection-initiatives/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/16/egypt-exxonmobil-discuss-progress-on-project-to-transport-cypriot-gas-to-egyptian-facilities/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T15:12:05.092960+00:00"
+      "observedAt": "2026-12-20T19:32:25.929712+00:00"
     }
   }
 }
