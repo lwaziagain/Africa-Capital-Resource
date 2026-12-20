@@ -2994,7 +2994,8 @@
     "feed-ed9dfaa2cee275f015a7098b": "outside_freshness_window",
     "feed-86eec51558137f70106acea5": "outside_freshness_window",
     "feed-bab1f43d2dc8c10deb5c4adf": "outside_freshness_window",
-    "feed-164e9e1a729265d8b9d6c9ec": "rejected"
+    "feed-164e9e1a729265d8b9d6c9ec": "rejected",
+    "feed-53ac438fa984e9e5286d6218": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4359,7 +4360,8 @@
     "d704497102b3e00326ba000e861faf42b22af0d73f2b198a3312c3044798998f",
     "0e27b5855bcac121a911be75ccd17d3ce26fd39db4f2493b110852ea0f939e73",
     "e6181803ddfc5fe29125d794bbf617dd40d9ad37bdfba0074b95b961a01b64d6",
-    "164e9e1a729265d8b9d6c9eca71046a9cb81177775982b8fe8344a9f5f770076"
+    "164e9e1a729265d8b9d6c9eca71046a9cb81177775982b8fe8344a9f5f770076",
+    "53ac438fa984e9e5286d621877d313de035175d15f652d71549e2ddf884986af"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7593,6 +7595,31 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-53ac438fa984e9e5286d6218": {
+      "started_at": "2026-12-20T19:32:46.869579+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "banking",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-53ac438fa984e9e5286d6218",
+        "version": "interest-popularity-v2",
+        "score": 29.83,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 11.83,
+          "Publisher already attempted today": -12,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-20T15:12:48.395980+00:00",
@@ -7601,17 +7628,6 @@
   "month_accounted_usd": "2.916346",
   "daily_attempts": 8,
   "selection_preview": [
-    {
-      "id": "feed-164e9e1a729265d8b9d6c9ec",
-      "version": "interest-popularity-v2",
-      "score": 35.74,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Reported concrete development": 10,
-        "Freshness": 11.74,
-        "Topic already attempted today": -4
-      }
-    },
     {
       "id": "feed-53ac438fa984e9e5286d6218",
       "version": "interest-popularity-v2",
@@ -7668,6 +7684,18 @@
         "listUrl": "https://dailynewsegypt.com/",
         "label": "Most Popular in This Month",
         "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      }
+    },
+    {
+      "id": "feed-a29e9c941611e21a9ef552b5",
+      "version": "interest-popularity-v2",
+      "score": 3.31,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Freshness": 5.31,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -4,
+        "Country already attempted today": -4
       }
     }
   ]
