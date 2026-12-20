@@ -2976,7 +2976,8 @@
     "feed-d380035a5c5fee03ff4bf6f0": "outside_freshness_window",
     "feed-4c5cd3b3b638ac2f104e89b3": "outside_freshness_window",
     "feed-448729ea197a6e2f4fddd498": "outside_freshness_window",
-    "feed-0e27b5855bcac121a911be75": "rejected"
+    "feed-0e27b5855bcac121a911be75": "rejected",
+    "feed-e6181803ddfc5fe29125d794": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4339,7 +4340,8 @@
     "45704affe64e0240e51a9fab9e28dddeea00f290fee2328505ae537384595ced",
     "90ee0bc8c90d62d6dbe8d2b7d7d6b352a7d34a991310360ce8c0a95b9431bf79",
     "d704497102b3e00326ba000e861faf42b22af0d73f2b198a3312c3044798998f",
-    "0e27b5855bcac121a911be75ccd17d3ce26fd39db4f2493b110852ea0f939e73"
+    "0e27b5855bcac121a911be75ccd17d3ce26fd39db4f2493b110852ea0f939e73",
+    "e6181803ddfc5fe29125d794bbf617dd40d9ad37bdfba0074b95b961a01b64d6"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7505,6 +7507,35 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-e6181803ddfc5fe29125d794": {
+      "started_at": "2026-12-20T15:12:25.200556+00:00",
+      "source_id": "techmoran-com",
+      "category": "tech",
+      "country": "Kenya",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-e6181803ddfc5fe29125d794",
+        "version": "interest-popularity-v2",
+        "score": 9.14,
+        "signals": {
+          "No clear business-impact signal": -15,
+          "Freshness": 8.14,
+          "Listed as popular by the publisher": 18,
+          "Topic already attempted today": -2
+        },
+        "popularity": {
+          "sourceId": "techmoran-com",
+          "listUrl": "https://techmoran.com/",
+          "label": "Most Popular",
+          "observedAt": "2026-12-20T15:12:05.092960+00:00"
+        }
+      }
     }
   },
   "last_run": "2026-12-20T08:42:33.194406+00:00",
@@ -7513,19 +7544,6 @@
   "month_accounted_usd": "2.885626",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-0e27b5855bcac121a911be75",
-      "version": "interest-popularity-v2",
-      "score": 14.92,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Freshness": 10.92,
-        "Tentative development or forecast": -8,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      }
-    },
     {
       "id": "feed-e6181803ddfc5fe29125d794",
       "version": "interest-popularity-v2",
@@ -7544,38 +7562,49 @@
       }
     },
     {
-      "id": "feed-abf26dab8c78aab42ff26692",
-      "version": "interest-popularity-v2",
-      "score": 8.63,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Freshness": 0.63,
-        "Publisher already attempted today": -8,
-        "Country already attempted today": -2
-      }
-    },
-    {
       "id": "feed-b78b9ec4ad2fbd808a449f10",
       "version": "interest-popularity-v2",
-      "score": 6.76,
+      "score": 4.76,
       "signals": {
         "Essential services or productive capacity": 18,
         "Freshness": 6.76,
         "Publisher already attempted today": -12,
-        "Topic already attempted today": -2,
+        "Topic already attempted today": -4,
         "Country already attempted today": -4
       }
     },
     {
       "id": "feed-a29e9c941611e21a9ef552b5",
       "version": "interest-popularity-v2",
-      "score": 6.39,
+      "score": 4.39,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Freshness": 6.39,
         "Publisher already attempted today": -12,
-        "Topic already attempted today": -2,
+        "Topic already attempted today": -4,
         "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-abf26dab8c78aab42ff26692",
+      "version": "interest-popularity-v2",
+      "score": 2.63,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Freshness": 0.63,
+        "Publisher already attempted today": -12,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-bab1f43d2dc8c10deb5c4adf",
+      "version": "interest-popularity-v2",
+      "score": -3.82,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Freshness": 0.18,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -4
       }
     }
   ]
