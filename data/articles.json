@@ -1,5 +1,324 @@
 [
   {
+    "id": "feed-97caca64d898095f56152d41",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NDC alleges police looked away as machete wielding gang attacked campaigners in Lagos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T14:23:42+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NDC alleges police looked away as machete wielding gang attacked campaigners in Lagos",
+        "url": "https://businessday.ng/politics/article/ndc-alleges-police-looked-away-as-machete-wielding-gang-attacked-campaigners-in-lagos/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-b8bfd5d39ccf9dbfd6df3aeb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Asia-bound man excretes 67 wraps of cocaine as NDLEA arrests airline staff",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T14:14:50+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Asia-bound man excretes 67 wraps of cocaine as NDLEA arrests airline staff",
+        "url": "https://businessday.ng/news-2/article/asia-bound-man-excretes-67-wraps-of-cocaine-as-ndlea-arrests-airline-staff/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-94955c97e284300b69a0027a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Redefining a democracy that impoverishes the people",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T14:12:34+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Redefining a democracy that impoverishes the people",
+        "url": "https://businessday.ng/life/article/redefining-a-democracy-that-impoverishes-the-people/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-020540f545b96bf15ec78114",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Yuletide with the arts",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T14:12:24+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Yuletide with the arts",
+        "url": "https://businessday.ng/life/article/yuletide-with-the-arts/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-f8703f6d2d10bab4930ab579",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The Next Wave: African tech ran out of excuses in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T14:07:40+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The Next Wave: African tech ran out of excuses in 2026",
+        "url": "https://techcabal.com/2026/12/20/african-tech-ran-out-of-excuses-2026/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-e8a5d0294df13be4f19fd00d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN says AI, cyber security risks are raising demand for new skills in financial sector",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T14:02:31+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "CBN says AI, cyber security risks are raising demand for new skills in financial sector",
+        "url": "https://nairametrics.com/2026/12/20/cbn-says-ai-cyber-security-risks-are-raising-demand-for-new-skills-in-financial-sector/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-7fbb94f4f70e7fe7dadaeb41",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "DeGG technologies unveils Cinepazz, rewards three content creators",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T13:52:45+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "DeGG technologies unveils Cinepazz, rewards three content creators",
+        "url": "https://businessday.ng/news-2/article/degg-technologies-unveils-cinepazz-rewards-three-content-creators/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-f1d9b70a5da746c32bda833c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Meet the founders, owners and managers of 13 Nigerian airlines",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T12:33:48+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Meet the founders, owners and managers of 13 Nigerian airlines",
+        "url": "https://nairametrics.com/2026/12/20/meet-the-founders-owners-and-managers-of-13-nigerian-airlines/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-9df3c3bcc67ca6eee46cbde0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NDLEA arrests Businessman with 67 cocaine wraps swallowed for smuggling to Laos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T12:16:23+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NDLEA arrests Businessman with 67 cocaine wraps swallowed for smuggling to Laos",
+        "url": "https://nairametrics.com/2026/12/20/ndlea-arrests-businessman-with-67-cocaine-wraps-swallowed-for-smuggling-to-laos/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-0e27b5855bcac121a911be75",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN may delay rate cuts despite easing inflation, Experts say",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T10:53:32+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "CBN may delay rate cuts despite easing inflation, Experts say",
+        "url": "https://nairametrics.com/2026/12/20/cbn-may-delay-rate-cuts-despite-easing-inflation-experts-say/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-1ebbb440d449a54b88676256",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu commissions N10 billion TETFund research laboratory at Bayero University Kano",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T10:08:13+00:00",
+    "collectedAt": "2026-12-20T15:11:14+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu commissions N10 billion TETFund research laboratory at Bayero University Kano",
+        "url": "https://nairametrics.com/2026/12/20/tinubu-commissions-n10-billion-tetfund-research-laboratory-at-bayero-university-kano/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "feed-c756d7877105c06962ec7c04",
     "kind": "syndicated",
     "status": "published",
@@ -86675,325 +86994,6 @@
         "name": "TechMoran",
         "title": "Nvidia Reinstates Jensen Huang as CEO After 11-Day Exit Amid Security Concerns",
         "url": "https://techmoran.com/2026/11/23/nvidia-reinstates-jensen-huang-as-ceo-after-11-day-exit-amid-security-concerns/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-18cf41ba416ee090bc70b48c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kenya’s Cloud9 Money Buys Canadian Payments Firm Monix Pay in Push Beyond Africa",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T19:56:34+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Kenya’s Cloud9 Money Buys Canadian Payments Firm Monix Pay in Push Beyond Africa",
-        "url": "https://techmoran.com/2026/11/23/kenyas-cloud9-money-buys-canadian-payments-firm-monix-pay-in-push-beyond-africa/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f44de4068f52657f02b4b04e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TOURISE and Skift Release New Global Report on Building Tourism’s Next Generation Workforce",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T19:45:00+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "TOURISE and Skift Release New Global Report on Building Tourism’s Next Generation Workforce",
-        "url": "https://www.itweb.co.za/article/tourise-and-skift-release-new-global-report-on-building-tourisms-next-generation-workforce/VgZeyvJlDe6MdjX9",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e802cfd861b05d9d8486e6ae",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Absa skips the MVNO route, partners with Vodacom instead",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T18:14:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Absa skips the MVNO route, partners with Vodacom instead",
-        "url": "https://techcentral.co.za/absa-skips-mvno-partners-vodacom/288619/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-22914a1d2922985c07c46042",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Empowering Women, Elevating the Experience: Mary Kay Celebrates Entrepreneurship With Forbes Earning #4 Spot Recognition for Best Customer Service",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T13:00:00+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Empowering Women, Elevating the Experience: Mary Kay Celebrates Entrepreneurship With Forbes Earning #4 Spot Recognition for Best Customer Service",
-        "url": "https://www.itweb.co.za/article/empowering-women-elevating-the-experience-mary-kay-celebrates-entrepreneurship-with-forbes-earning-4-spot-recognition-for-best-customer-service/Pero3qZ3NEKvQb6m",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e84726b7f897505a7867d450",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "3 events, 2 days, 1 talent pipeline: GradStar 2026 connects top students with employers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T12:25:00+00:00",
-    "collectedAt": "2026-11-25T21:44:02+00:00",
-    "sourceId": "bizcommunity-com",
-    "sources": [
-      {
-        "name": "Bizcommunity",
-        "title": "3 events, 2 days, 1 talent pipeline: GradStar 2026 connects top students with employers",
-        "url": "https://www.bizcommunity.com/article/3-events-2-days-1-talent-pipeline-gradstar-2026-connects-top-students-with-employers-962444a",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-bff60442545ea06223a50296",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TECNO Launches KSh29,000 MEGAPAD 2 Tablet in Kenya, Targets Smartphone Users",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T10:25:36+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "TECNO Launches KSh29,000 MEGAPAD 2 Tablet in Kenya, Targets Smartphone Users",
-        "url": "https://techmoran.com/2026/11/23/tecno-launches-ksh29000-megapad-2-tablet-in-kenya-targets-smartphone-users/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-6ee400ddfef9970df230ea23",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Qualcomm Awards $75,000 to African Livestock AI Startup Qualikeeper as 2026 Accelerator Concludes",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T09:40:50+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Qualcomm Awards $75,000 to African Livestock AI Startup Qualikeeper as 2026 Accelerator Concludes",
-        "url": "https://techmoran.com/2026/11/23/qualcomm-awards-75000-to-african-livestock-ai-startup-qualikeeper-as-2026-accelerator-concludes/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f7bd950de3c3956b4451dbe3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Zipline Hires Uber Executive Anthony le Roux to Lead Major Africa Expansion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T09:37:49+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Zipline Hires Uber Executive Anthony le Roux to Lead Major Africa Expansion",
-        "url": "https://techmoran.com/2026/11/23/zipline-hires-uber-executive-anthony-le-roux-to-lead-major-africa-expansion/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-061e439db2fb94376d7f6e7d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Safaricom, Huawei Expand Family Share Internet Service to Mombasa",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T09:29:09+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Safaricom, Huawei Expand Family Share Internet Service to Mombasa",
-        "url": "https://techmoran.com/2026/11/23/safaricom-huawei-expand-family-share-internet-service-to-mombasa/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-0492806669b770a920ada723",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Francophone Africa-focused VC Saviu closes 2nd fund at $44m",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T09:00:02+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Francophone Africa-focused VC Saviu closes 2nd fund at $44m",
-        "url": "https://disruptafrica.com/2026/11/23/francophone-africa-focused-vc-saviu-closes-2nd-fund-at-44m/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-3b75a943c523759acd79cb43",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Free Tanzania Investment Guide Reaches 20,000 Downloads Across 137 Countries",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T08:50:57+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Free Tanzania Investment Guide Reaches 20,000 Downloads Across 137 Countries",
-        "url": "https://www.tanzaniainvest.com/economy/investment-guide-20000-downloads",
         "date": "2026-11-23",
         "checked": "2026-11-25"
       }
