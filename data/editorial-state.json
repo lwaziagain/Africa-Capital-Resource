@@ -2938,7 +2938,7 @@
     "feed-da367f10b98ab3ebe31a509f": "outside_freshness_window",
     "feed-42bb2db981febeea12ed6c59": "outside_freshness_window",
     "feed-90ee0bc8c90d62d6dbe8d2b7": "rejected",
-    "feed-d704497102b3e00326ba000e": "attempted"
+    "feed-d704497102b3e00326ba000e": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -7408,8 +7408,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "startups",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.003794",
       "actual_usd": "0.003794",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -7431,7 +7431,8 @@
           "Publisher already attempted today": -8,
           "Country already attempted today": -2
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-20T02:17:50.453545+00:00",
