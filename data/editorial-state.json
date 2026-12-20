@@ -2977,7 +2977,24 @@
     "feed-4c5cd3b3b638ac2f104e89b3": "outside_freshness_window",
     "feed-448729ea197a6e2f4fddd498": "outside_freshness_window",
     "feed-0e27b5855bcac121a911be75": "rejected",
-    "feed-e6181803ddfc5fe29125d794": "rejected"
+    "feed-e6181803ddfc5fe29125d794": "rejected",
+    "feed-d0d036d5248634b1fa97efaa": "outside_freshness_window",
+    "feed-241df90b93bd2ce1632d7337": "outside_freshness_window",
+    "feed-91a432c71e5f87a791cffabe": "outside_freshness_window",
+    "feed-05b3f4fecfa52f48a275b98a": "outside_freshness_window",
+    "feed-782eeb4deb231a5652c4da48": "outside_freshness_window",
+    "feed-abf26dab8c78aab42ff26692": "outside_freshness_window",
+    "feed-9bc594de0067213f55981fca": "outside_freshness_window",
+    "feed-db64e277ab694a6f5d36fec9": "outside_freshness_window",
+    "feed-219a02944d9e4e85436602e4": "outside_freshness_window",
+    "feed-451f4923e816d711d67e6d40": "outside_freshness_window",
+    "feed-280cc95b8ae14d8e9378ceaf": "outside_freshness_window",
+    "feed-d4bbd174cc4f17f4d3789eba": "outside_freshness_window",
+    "feed-d97488b6da61dc5a6aee2528": "outside_freshness_window",
+    "feed-ed9dfaa2cee275f015a7098b": "outside_freshness_window",
+    "feed-86eec51558137f70106acea5": "outside_freshness_window",
+    "feed-bab1f43d2dc8c10deb5c4adf": "outside_freshness_window",
+    "feed-164e9e1a729265d8b9d6c9ec": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4341,7 +4358,8 @@
     "90ee0bc8c90d62d6dbe8d2b7d7d6b352a7d34a991310360ce8c0a95b9431bf79",
     "d704497102b3e00326ba000e861faf42b22af0d73f2b198a3312c3044798998f",
     "0e27b5855bcac121a911be75ccd17d3ce26fd39db4f2493b110852ea0f939e73",
-    "e6181803ddfc5fe29125d794bbf617dd40d9ad37bdfba0074b95b961a01b64d6"
+    "e6181803ddfc5fe29125d794bbf617dd40d9ad37bdfba0074b95b961a01b64d6",
+    "164e9e1a729265d8b9d6c9eca71046a9cb81177775982b8fe8344a9f5f770076"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7544,6 +7562,29 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-164e9e1a729265d8b9d6c9ec": {
+      "started_at": "2026-12-20T19:32:46.869579+00:00",
+      "source_id": "businessday-ng",
+      "category": "companies",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-164e9e1a729265d8b9d6c9ec",
+        "version": "interest-popularity-v2",
+        "score": 35.74,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Reported concrete development": 10,
+          "Freshness": 11.74,
+          "Topic already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-20T15:12:48.395980+00:00",
@@ -7553,66 +7594,72 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-e6181803ddfc5fe29125d794",
+      "id": "feed-164e9e1a729265d8b9d6c9ec",
       "version": "interest-popularity-v2",
-      "score": 9.14,
+      "score": 35.74,
       "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 8.14,
-        "Listed as popular by the publisher": 18,
-        "Topic already attempted today": -2
-      },
-      "popularity": {
-        "sourceId": "techmoran-com",
-        "listUrl": "https://techmoran.com/",
-        "label": "Most Popular",
-        "observedAt": "2026-12-20T15:12:05.092960+00:00"
+        "Essential services or productive capacity": 18,
+        "Reported concrete development": 10,
+        "Freshness": 11.74,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-53ac438fa984e9e5286d6218",
+      "version": "interest-popularity-v2",
+      "score": 29.83,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 11.83,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-bf0eb2858347f1453fd6ccbe",
+      "version": "interest-popularity-v2",
+      "score": 29.6,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 11.6,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-520a6c44ffab1876c9ae6ac2",
+      "version": "interest-popularity-v2",
+      "score": 27.79,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 11.79,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -4,
+        "Country already attempted today": -4
       }
     },
     {
       "id": "feed-b78b9ec4ad2fbd808a449f10",
       "version": "interest-popularity-v2",
-      "score": 4.76,
+      "score": 21.68,
       "signals": {
         "Essential services or productive capacity": 18,
-        "Freshness": 6.76,
+        "Freshness": 5.68,
+        "Listed as popular by the publisher": 18,
         "Publisher already attempted today": -12,
         "Topic already attempted today": -4,
         "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-a29e9c941611e21a9ef552b5",
-      "version": "interest-popularity-v2",
-      "score": 4.39,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 6.39,
-        "Publisher already attempted today": -12,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-abf26dab8c78aab42ff26692",
-      "version": "interest-popularity-v2",
-      "score": 2.63,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Freshness": 0.63,
-        "Publisher already attempted today": -12,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-bab1f43d2dc8c10deb5c4adf",
-      "version": "interest-popularity-v2",
-      "score": -3.82,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Freshness": 0.18,
-        "Publisher already attempted today": -12,
-        "Topic already attempted today": -4
+      },
+      "popularity": {
+        "sourceId": "dailynewsegypt-com",
+        "listUrl": "https://dailynewsegypt.com/",
+        "label": "Most Popular in This Month",
+        "observedAt": "2026-12-20T19:32:25.929712+00:00"
       }
     }
   ]
