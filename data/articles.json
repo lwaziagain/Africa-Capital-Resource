@@ -1,5 +1,324 @@
 [
   {
+    "id": "feed-c756d7877105c06962ec7c04",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Abia Governor signs 6,005 certificates of occupancy in less than four years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T08:00:31+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Abia Governor signs 6,005 certificates of occupancy in less than four years",
+        "url": "https://businessday.ng/life/article/abia-governor-signs-6005-certificates-of-occupancy-in-less-than-four-years/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-667657db336c0e62ff5ca9e0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Otti rewards academic excellence, grants scholarships for top polytechnic graduates",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T07:50:02+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Otti rewards academic excellence, grants scholarships for top polytechnic graduates",
+        "url": "https://businessday.ng/life/article/otti-rewards-academic-excellence-grants-scholarships-for-top-polytechnic-graduates/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-de2fb1ea6ba2376fbdae9ff9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG moves to document Keana salt festival for UNESCO heritage recognition",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T07:24:05+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FG moves to document Keana salt festival for UNESCO heritage recognition",
+        "url": "https://nairametrics.com/2026/12/20/fg-moves-to-document-keana-salt-festival-for-unesco-heritage-recognition/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-49097e48d7cbe9074f357ee0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Revolving Art Incubator marks 10 years with ‘Ecology of Possibilities’ exhibition",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T07:00:59+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Revolving Art Incubator marks 10 years with ‘Ecology of Possibilities’ exhibition",
+        "url": "https://businessday.ng/life/article/revolving-art-incubator-marks-10-years-with-ecology-of-possibilities-exhibition/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-a4e037c941516eab67af7a2d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MGE Realty returns as sponsor of Nigerian-British Golf Tournament",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T06:59:31+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "MGE Realty returns as sponsor of Nigerian-British Golf Tournament",
+        "url": "https://businessday.ng/life/article/mge-realty-returns-as-sponsor-of-nigerian-british-golf-tournament/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-90ee0bc8c90d62d6dbe8d2b7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FirstBank CEO urges Nigerians to buy local fashion, beauty products to create jobs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T06:57:42+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FirstBank CEO urges Nigerians to buy local fashion, beauty products to create jobs",
+        "url": "https://nairametrics.com/2026/12/20/firstbank-ceo-urges-nigerians-to-buy-local-fashion-beauty-products-to-create-jobs/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-8e1f4ed4ca60bfd113f334bc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "US indicts Nigerian over multiple marriages in citizenship fraud case",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T06:43:39+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "US indicts Nigerian over multiple marriages in citizenship fraud case",
+        "url": "https://nairametrics.com/2026/12/20/us-indicts-nigerian-over-multiple-marriages-in-citizenship-fraud-case/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-13ab10692d77f8a13205da6b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T06:36:52+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing",
+        "url": "https://nairametrics.com/2026/12/20/tinubu-obi-atikus-plans-to-tackle-power-crisis-estimated-billing/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-4611326e02d1ec3be23b68e3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Can State Police end the deadly attacks, killings in North-Central Nigeria?",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T06:16:45+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Can State Police end the deadly attacks, killings in North-Central Nigeria?",
+        "url": "https://businessday.ng/life/article/can-state-police-end-the-deadly-attacks-killings-in-north-central-nigeria/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-45aa90b914eea45eb48e4048",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "APHPN, UNFPA sign MoU to strengthen public healthcare delivery in Nigeria",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T05:48:05+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "APHPN, UNFPA sign MoU to strengthen public healthcare delivery in Nigeria",
+        "url": "https://nairametrics.com/2026/12/20/aphpn-unfpa-sign-mou-to-strengthen-public-healthcare-delivery-in-nigeria/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-10b2c29426be1f76022653f5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "US moves to deport 4,440 Somali refugees without green cards",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T05:38:28+00:00",
+    "collectedAt": "2026-12-20T08:40:52+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "US moves to deport 4,440 Somali refugees without green cards",
+        "url": "https://nairametrics.com/2026/12/20/us-moves-to-deport-4440-somali-refugees-without-green-cards/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "feed-ce3c6e5fde14a11aba004096",
     "kind": "syndicated",
     "status": "published",
@@ -86676,325 +86995,6 @@
         "title": "Free Tanzania Investment Guide Reaches 20,000 Downloads Across 137 Countries",
         "url": "https://www.tanzaniainvest.com/economy/investment-guide-20000-downloads",
         "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-8c3da13baa8cd8ece9d1adc2",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Launch Africa Leads $500,000 Investment in AI Commerce Startup Khaime",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T08:46:02+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Launch Africa Leads $500,000 Investment in AI Commerce Startup Khaime",
-        "url": "https://techmoran.com/2026/11/23/launch-africa-leads-500000-investment-in-ai-commerce-startup-khaime/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-6f866a4f15bad804d5d8470b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "$180m for a slice of Anglo American’s De Beers stake",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Angola",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T08:39:00+00:00",
-    "collectedAt": "2026-11-25T21:44:02+00:00",
-    "sourceId": "bizcommunity-com",
-    "sources": [
-      {
-        "name": "Bizcommunity",
-        "title": "$180m for a slice of Anglo American’s De Beers stake",
-        "url": "https://www.bizcommunity.com/article/180m-for-a-slice-of-anglo-americans-de-beers-stake-306898a",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-9a1c2973cfdc4f54599c9b4b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Her Startup selects 12 women-led startups for 2nd accelerator cohort",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Morocco",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T07:00:56+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Her Startup selects 12 women-led startups for 2nd accelerator cohort",
-        "url": "https://disruptafrica.com/2026/11/23/her-startup-selects-12-women-led-startups-for-2nd-accelerator-cohort/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-32a27409c14d4db225d962cc",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AI did not invent slop, it’s industrialising it",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T06:43:03+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "AI did not invent slop, it’s industrialising it",
-        "url": "https://www.itweb.co.za/article/ai-did-not-invent-slop-its-industrialising-it/P3gQ2MGAVWJvnRD1",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-0a44e32abc35e20bf4da8d97",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "SA’s Lumepay is helping African businesses move money across borders",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T06:00:55+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "SA’s Lumepay is helping African businesses move money across borders",
-        "url": "https://disruptafrica.com/2026/11/23/sas-lumepay-is-helping-african-businesses-move-money-across-borders/",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e32ef0d3866c00c31e303618",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Bank of Tanzania to Regulate Zanzibar’s Non-Deposit-Taking Microfinance Providers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-23T02:16:00+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Bank of Tanzania to Regulate Zanzibar’s Non-Deposit-Taking Microfinance Providers",
-        "url": "https://www.tanzaniainvest.com/finance/banking/bot-zanzibar-microfinance-regulation",
-        "date": "2026-11-23",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-6d7cd76fc1cd6c8cdc94c98c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EU Ambassadors to Visit Tanga for Green Growth and Blue Economy Talks",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-22T11:24:51+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "EU Ambassadors to Visit Tanga for Green Growth and Blue Economy Talks",
-        "url": "https://www.tanzaniainvest.com/economy/eu-ambassadors-tanga-blue-economy-visit",
-        "date": "2026-11-22",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ac685bb5742949ea07880473",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Financial Markets Week to 13 November 2026: 10-Year Bond Yield Falls to 10.1406%, Shilling Eases to TZS 2,644.49/USD",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-21T14:53:32+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Financial Markets Week to 13 November 2026: 10-Year Bond Yield Falls to 10.1406%, Shilling Eases to TZS 2,644.49/USD",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-13-november-2026",
-        "date": "2026-11-21",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f671045832a8251e8dc6bc80",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dar es Salaam Stock Exchange Week 47 of 2026: Equity Turnover Drops -26.64% to TZS 26.42 Billion as TTP (+11.48%) Leads as Best Stock Performer",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-21T04:52:06+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Dar es Salaam Stock Exchange Week 47 of 2026: Equity Turnover Drops -26.64% to TZS 26.42 Billion as TTP (+11.48%) Leads as Best Stock Performer",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/dse-exchange-report-week-47-2026",
-        "date": "2026-11-21",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-a1a203eb122a3d030a66fb81",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Picsart Opens the AI Behind Its Platform to Developers & Businesses",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-20T19:54:00+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Picsart Opens the AI Behind Its Platform to Developers & Businesses",
-        "url": "https://www.itweb.co.za/article/picsart-opens-the-ai-behind-its-platform-to-developers-businesses/wbrpOqg2dpAMDLZn",
-        "date": "2026-11-20",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-2e92e38945e7ea2b6d14c11b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Beyond the pitch deck: how reward-based crowdfunding is funding SA’s next generation of innovators",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-20T09:00:22+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Beyond the pitch deck: how reward-based crowdfunding is funding SA’s next generation of innovators",
-        "url": "https://disruptafrica.com/2026/11/20/beyond-the-pitch-deck-how-reward-based-crowdfunding-is-funding-sas-next-generation-of-innovators/",
-        "date": "2026-11-20",
         "checked": "2026-11-25"
       }
     ]
