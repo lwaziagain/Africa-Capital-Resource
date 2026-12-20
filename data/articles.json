@@ -1,5 +1,469 @@
 [
   {
+    "id": "feed-939cfa77b950684a94299ec8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sanwo-Olu Appoints Oyeyemi Ayoola as New Lagos Secretary to State Government",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T21:53:08+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Sanwo-Olu Appoints Oyeyemi Ayoola as New Lagos Secretary to State Government",
+        "url": "https://nairametrics.com/2026/12/20/sanwo-olu-appoints-oyeyemi-ayoola-as-new-lagos-secretary-to-state-government/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-d8a649843a5c2715f5501b3a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi launches Egypt’s second national human rights strategy for 2027-2031",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T21:06:42+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi launches Egypt’s second national human rights strategy for 2027-2031",
+        "url": "https://dailynewsegypt.com/2026/12/20/al-sisi-launches-egypts-second-national-human-rights-strategy-for-2027-2031/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-37c15e50174cc96dba6ab35a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egyptian archaeological mission uncovers new burial shaft at Saqqara",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T21:01:25+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egyptian archaeological mission uncovers new burial shaft at Saqqara",
+        "url": "https://dailynewsegypt.com/2026/12/20/egyptian-archaeological-mission-uncovers-new-burial-shaft-at-saqqara/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-0cc492722d0d51f4b5a5c4f8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NBE starts operations at five branches acquired from Banque Misr in UAE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:55:56+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "NBE starts operations at five branches acquired from Banque Misr in UAE",
+        "url": "https://dailynewsegypt.com/2026/12/20/nbe-starts-operations-at-five-branches-acquired-from-banque-misr-in-uae/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-d73f119bb75822c94e479b09",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, UK to establish joint working group on water project financing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:44:03+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, UK to establish joint working group on water project financing",
+        "url": "https://dailynewsegypt.com/2026/12/20/egypt-uk-to-establish-joint-working-group-on-water-project-financing/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-10602579440bcaffe7056535",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt explores investment opportunities, power supply for Gargoub Economic Zone",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:39:27+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt explores investment opportunities, power supply for Gargoub Economic Zone",
+        "url": "https://dailynewsegypt.com/2026/12/20/egypt-explores-investment-opportunities-power-supply-for-gargoub-economic-zone/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-3348fa7083e8df358d6a3594",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Winch Logistics targets greater efficiency as road transport handles 96% of freight",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:36:05+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Winch Logistics targets greater efficiency as road transport handles 96% of freight",
+        "url": "https://dailynewsegypt.com/2026/12/20/winch-logistics-targets-greater-efficiency-as-road-transport-handles-96-of-freight/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-fc81c0410ef39175f7fcb083",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Planning minister delegated oversight of MSMEDA",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:29:56+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Planning minister delegated oversight of MSMEDA",
+        "url": "https://dailynewsegypt.com/2026/12/20/planning-minister-delegated-oversight-of-msmeda/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-761f6b88153883080f08fbe3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Saib Bank completes inaugural EGP 5bn bond issuance in collaboration with EFG Hermes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:25:34+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Saib Bank completes inaugural EGP 5bn bond issuance in collaboration with EFG Hermes",
+        "url": "https://dailynewsegypt.com/2026/12/20/saib-bank-completes-inaugural-egp-5bn-bond-issuance-in-collaboration-with-efg-hermes/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-78c8d8a0fff7446e9b794f6b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Madbouly inspects industrial, agricultural storage, and education projects in Menoufeya",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:22:10+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Madbouly inspects industrial, agricultural storage, and education projects in Menoufeya",
+        "url": "https://dailynewsegypt.com/2026/12/20/madbouly-inspects-industrial-agricultural-storage-and-education-projects-in-menoufeya/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-ba7f8b9baa3a64d64ce96bf6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ondo tricycle operators commend Aiyedatiwa on infrastructural transformation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T20:03:19+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Ondo tricycle operators commend Aiyedatiwa on infrastructural transformation",
+        "url": "https://businessday.ng/news-2/article/ondo-tricycle-operators-commend-aiyedatiwa-on-infrastructural-transformation/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-ed7557766ad8a91c58b56429",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Police commend Kano residents for peaceful conduct during Shettima’s visit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T19:56:35+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Police commend Kano residents for peaceful conduct during Shettima’s visit",
+        "url": "https://businessday.ng/politics/article/police-commend-kano-residents-for-peaceful-conduct-during-shettimas-visit/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-f5b6933bf097a51e14ac7bf0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Igbo leaders urge Tinubu to address political violence",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T19:53:33+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Igbo leaders urge Tinubu to address political violence",
+        "url": "https://businessday.ng/politics/article/igbo-leaders-urge-tinubu-to-address-2027-poll-violence/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-81edbf7270f0b26c259b51d0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Military production companies exceed revenue targets by 21% in FY2025/2026: Minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T19:48:53+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Military production companies exceed revenue targets by 21% in FY2025/2026: Minister",
+        "url": "https://dailynewsegypt.com/2026/12/20/military-production-companies-exceed-revenue-targets-by-21-in-fy2025-2026-minister/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-05d3317e5499154ed1699df0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Accord adopts Tinubu for 2027 presidential election",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T19:48:36+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Accord adopts Tinubu for 2027 presidential election",
+        "url": "https://businessday.ng/politics/article/accord-adopts-tinubu-for-2027-presidential-election/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "feed-0c9c390587cf203ff2da3045",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Accord Party endorses Tinubu’s re-election bid, vows 3.2m votes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-20",
+    "eventDate": "",
+    "publishedAt": "2026-12-20T19:43:13+00:00",
+    "collectedAt": "2026-12-20T22:42:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Accord Party endorses Tinubu’s re-election bid, vows 3.2m votes",
+        "url": "https://businessday.ng/news-2/article/accord-party-endorses-tinubus-re-election-bid-vows-3-2m-votes/",
+        "date": "2026-12-20",
+        "checked": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "feed-b8a0f15e31abaf3f1f8aa586",
     "kind": "syndicated",
     "status": "published",
@@ -86530,470 +86994,6 @@
         "name": "CNBC Africa",
         "title": "HIV infections could rise from historic lows starting next year, UN says",
         "url": "https://cms.cnbcafrica.com/2026/hiv-infections-could-rise-from-historic-lows-starting-next-year-un-says/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-79f25b13f7f15eef41b3a071",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s Tinubu asks lawmakers to trim 2026 budget spending",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T14:16:07+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Nigeria’s Tinubu asks lawmakers to trim 2026 budget spending",
-        "url": "https://cms.cnbcafrica.com/2026/nigerias-tinubu-asks-lawmakers-to-trim-2026-budget-spending/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7da2afaaee0c3aea89b49c35",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s central bank keeps key rate on hold at last meeting before election",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T14:13:30+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Nigeria’s central bank keeps key rate on hold at last meeting before election",
-        "url": "https://cms.cnbcafrica.com/2026/nigerias-central-bank-keeps-key-rate-on-hold-at-last-meeting-before-election/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d97c635e8d4eeff6a5311326",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Meta’s privacy scandal leaves Kenya chasing the wrong defendants",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T13:30:17+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcabal-com",
-    "sources": [
-      {
-        "name": "TechCabal",
-        "title": "Meta’s privacy scandal leaves Kenya chasing the wrong defendants",
-        "url": "https://techcabal.com/2026/11/24/meta-and-sama-privacy-probe-kenya/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-24c41f0785dc0fa634523a46",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Cell C buys Melon Mobile",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T12:51:12+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Cell C buys Melon Mobile",
-        "url": "https://techcentral.co.za/cell-c-buys-melon-mobile/288659/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-fc27274b5c6718c953c75d91",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kenya Pipeline to Scale Inuka Tech Fellowship After Attracting Over 1,000 Applicants",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T12:19:40+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Kenya Pipeline to Scale Inuka Tech Fellowship After Attracting Over 1,000 Applicants",
-        "url": "https://techmoran.com/2026/11/24/kenya-pipeline-to-scale-tech-fellowship-after-attracting-over-1000-applicants/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-9f255689e242da3cd49a664f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Apis Partners Acquires Majority Stake in African Logistics Fintech Korridor",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Mauritius",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T12:01:34+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Apis Partners Acquires Majority Stake in African Logistics Fintech Korridor",
-        "url": "https://techmoran.com/2026/11/24/apis-partners-acquires-majority-stake-in-african-logistics-fintech-korridor/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-90e5c6a034517a61a07be225",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Pepkor’s phone sales stall as rentals take off",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T11:27:52+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Pepkor’s phone sales stall as rentals take off",
-        "url": "https://techcentral.co.za/pepkor-phone-sales-stall-foneyam-rentals/288657/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-34a50f1fb43851246dbbcd3e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "By South African standards, Nvidia’s board would fail",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:45:59+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "By South African standards, Nvidia’s board would fail",
-        "url": "https://techcentral.co.za/south-african-standards-nvidia-board-fail/288654/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-57e83063d6ad64ccccd5e298",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Visa, Transsion Partner to Expand Visa Tap-to-Pay to Smartphones",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:42:50+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Visa, Transsion Partner to Expand Visa Tap-to-Pay to Smartphones",
-        "url": "https://techmoran.com/2026/11/24/visa-transsion-partner-to-expand-visa-tap-to-pay-to-smartphones/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-a5acdeacc72d9470686220d1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Horror, Horror: Peace Is at Hand",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:33:36+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Horror, Horror: Peace Is at Hand",
-        "url": "https://cms.cnbcafrica.com/2026/horror-horror-peace-is-at-hand/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-4e8873a3694c6024e8a15f5e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ghanaian entrepreneur turns orange peel waste into a plant-based pesticide",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Ghana",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:25:00+00:00",
-    "collectedAt": "2026-11-25T21:44:02+00:00",
-    "sourceId": "bizcommunity-com",
-    "sources": [
-      {
-        "name": "Bizcommunity",
-        "title": "Ghanaian entrepreneur turns orange peel waste into a plant-based pesticide",
-        "url": "https://www.bizcommunity.africa/article/ghanaian-entrepreneur-turns-orange-peel-waste-into-a-plant-based-pesticide-306748a",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-6ca24fa890838f4d6064c6b7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Africa should act now to prepare for a historic TB vaccine",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Zimbabwe",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:21:12+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Africa should act now to prepare for a historic TB vaccine",
-        "url": "https://cms.cnbcafrica.com/2026/africa-should-act-now-to-prepare-for-a-historic-tb-vaccine/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-0f962adf5fbf33b562d32def",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Six key questions raised by Jensen Huang’s return to Nvidia",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:15:37+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Six key questions raised by Jensen Huang’s return to Nvidia",
-        "url": "https://cms.cnbcafrica.com/2026/six-key-questions-raised-by-jensen-huangs-return-to-nvidia/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-c5d009863191d35217f12f81",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Global vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Ethiopia",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:10:39+00:00",
-    "collectedAt": "2026-11-25T21:36:41+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Global vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo",
-        "url": "https://cms.cnbcafrica.com/2026/global-vaccine-group-aims-to-buy-1-5-million-doses-of-new-ebola-bundibugyo-shot-for-congo/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-0d7b6f3cae55e936970c68f8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Safaricom’s Shiriki Pay Attracts 3.7 Million Users as M-PESA Expands Into Shared Spending",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T10:09:01+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Safaricom’s Shiriki Pay Attracts 3.7 Million Users as M-PESA Expands Into Shared Spending",
-        "url": "https://techmoran.com/2026/11/24/safaricoms-shiriki-pay-attracts-3-7-million-users-as-m-pesa-expands-into-shared-spending/",
-        "date": "2026-11-24",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-dcad84ec7a2d6c32c8386895",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "IMF Projects 5.9% GDP Growth for Tanzania in 2026/27, Calls for Monetary Tightening and Faster Business Reforms and",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-24T09:52:25+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "IMF Projects 5.9% GDP Growth for Tanzania in 2026/27, Calls for Monetary Tightening and Faster Business Reforms and",
-        "url": "https://www.tanzaniainvest.com/economy/imf-2026-article-iv-growth-forecast-business-reforms",
         "date": "2026-11-24",
         "checked": "2026-11-25"
       }

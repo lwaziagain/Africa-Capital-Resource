@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T19:32:25.929712+00:00",
+  "checkedAt": "2026-12-20T22:43:23.604539+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
     },
     "https://techmoran.com/2026/12/20/intacel-founder-bets-on-usdt-transfers-across-africa-to-challenge-m-pesa/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
     },
     "https://techmoran.com/2026/12/17/villgro-africa-exits-zuri-health-in-rare-african-healthtech-buyback-deal/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
     },
-    "https://dailynewsegypt.com/2026/12/19/egypts-pm-reviews-pharmaceutical-industry-expansion-plans-to-cut-imports-boost-exports/": {
+    "https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/20/egypt-revises-foreign-exporter-registration-rules-to-ease-import-procedures/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/20/egypt-ge-healthcare-explore-expanding-medical-imaging-manufacturing-exports/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
     },
     "https://dailynewsegypt.com/2026/12/19/adtic-rebrands-hurghada-resort-as-movenpick-under-50m-investment-programme/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
+    },
+    "https://dailynewsegypt.com/2026/12/19/egypt-reviews-national-economic-transformation-programme-with-international-partners/": {
+      "sourceId": "dailynewsegypt-com",
+      "listUrl": "https://dailynewsegypt.com/",
+      "label": "Most Popular in This Month",
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
     },
     "https://dailynewsegypt.com/2026/12/19/al-sisi-calls-for-localising-water-pump-manufacturing-cutting-consumption/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/16/government-committed-to-halting-new-national-investment-bank-lending-to-state-entities-minister/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/19/opinion-beyond-the-tap-building-a-seamless-secure-digital-economy-in-egypt/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
-    },
-    "https://dailynewsegypt.com/2026/12/19/chevrolet-groove-launches-in-egypt-from-egp-879000/": {
-      "sourceId": "dailynewsegypt-com",
-      "listUrl": "https://dailynewsegypt.com/",
-      "label": "Most Popular in This Month",
-      "observedAt": "2026-12-20T19:32:25.929712+00:00"
+      "observedAt": "2026-12-20T22:43:23.604539+00:00"
     }
   }
 }
