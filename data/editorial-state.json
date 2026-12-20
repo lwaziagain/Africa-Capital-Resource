@@ -7701,11 +7701,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-20T19:33:01.004133+00:00",
+  "last_run": "2026-12-20T22:44:00.494975+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.923350",
-  "daily_attempts": 10,
+  "month_accounted_usd": "2.929532",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-10602579440bcaffe7056535",
