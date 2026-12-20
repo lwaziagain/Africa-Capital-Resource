@@ -7546,11 +7546,11 @@
       "reason": "Event date is future or too old for automatic reporting."
     }
   },
-  "last_run": "2026-12-20T08:42:33.194406+00:00",
+  "last_run": "2026-12-20T15:12:48.395980+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.885626",
-  "daily_attempts": 6,
+  "month_accounted_usd": "2.916346",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-e6181803ddfc5fe29125d794",
