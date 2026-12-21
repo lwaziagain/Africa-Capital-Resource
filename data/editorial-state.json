@@ -7777,11 +7777,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-20T22:44:00.494975+00:00",
+  "last_run": "2026-12-21T01:59:05.068715+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.929532",
-  "daily_attempts": 2,
+  "month_accounted_usd": "2.960196",
+  "daily_attempts": 4,
   "selection_preview": [
     {
       "id": "feed-bf0eb2858347f1453fd6ccbe",
