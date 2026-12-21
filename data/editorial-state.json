@@ -7982,11 +7982,11 @@
       "reason": "Event date is future or too old for automatic reporting."
     }
   },
-  "last_run": "2026-12-21T08:44:40.093577+00:00",
+  "last_run": "2026-12-21T18:51:26.878612+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "2.987662",
-  "daily_attempts": 6,
+  "month_accounted_usd": "3.049368",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-c00a122abe8c0a40aff7c0c9",
