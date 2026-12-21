@@ -3004,7 +3004,29 @@
     "feed-d73f119bb75822c94e479b09": "rejected",
     "feed-10602579440bcaffe7056535": "rejected",
     "feed-520a6c44ffab1876c9ae6ac2": "rejected",
-    "feed-bf0eb2858347f1453fd6ccbe": "rejected"
+    "feed-bf0eb2858347f1453fd6ccbe": "rejected",
+    "feed-5cafbc7d3f4b77c0ae432a52": "source_ineligible",
+    "feed-2f7244912ca12878446bb620": "source_ineligible",
+    "feed-0aa7af6956e117cd5d8b69f6": "source_ineligible",
+    "feed-403f601846ff28253e732ed6": "source_ineligible",
+    "feed-54214d1a798c38acb5c222e5": "source_ineligible",
+    "feed-d4067e68250f71665ac3b113": "source_ineligible",
+    "feed-0a1c125719708b06d0e5423d": "source_ineligible",
+    "feed-f03191703bf8bedf2ae5b162": "source_ineligible",
+    "feed-1628ac4c9c4f1d5c20af4a28": "outside_freshness_window",
+    "feed-e99f9f3f50b4dc893193cf8a": "outside_freshness_window",
+    "feed-6edca6a5581e70823bb6f032": "outside_freshness_window",
+    "feed-719c497e1239bd5b4729953c": "outside_freshness_window",
+    "feed-60fad0c203228ed4fed2451e": "outside_freshness_window",
+    "feed-bf6c25e253693cced35ead56": "outside_freshness_window",
+    "feed-ecff56e450183138ee5809cc": "outside_freshness_window",
+    "feed-83af6f9837ee79d818fd9e73": "outside_freshness_window",
+    "feed-6ed74d57c7e6183e41142a4e": "outside_freshness_window",
+    "feed-2cad80b42e8e071675d18a12": "outside_freshness_window",
+    "feed-cdc83e8f687c8ef41d84f537": "outside_freshness_window",
+    "feed-1401c779ae234197da434a09": "outside_freshness_window",
+    "feed-cd766835021a85afcd1d9327": "outside_freshness_window",
+    "feed-6ac4cba83b8fb35ce23c30db": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4374,7 +4396,8 @@
     "d73f119bb75822c94e479b092395e57c1ac3c993ba480800d741a3f51068a464",
     "10602579440bcaffe70565351ea77a8422e0457aa8de7d791b6dee46e67da0d6",
     "520a6c44ffab1876c9ae6ac220b88540726de21f7c9030cee0ab7da2e3f688ae",
-    "bf0eb2858347f1453fd6ccbe6e2755605304385ecf1bb7b005aa00cb3d28a31d"
+    "bf0eb2858347f1453fd6ccbe6e2755605304385ecf1bb7b005aa00cb3d28a31d",
+    "6ac4cba83b8fb35ce23c30dbc940d95896a8771dbe72fff1edfdb43542cb875d"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7775,6 +7798,28 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-6ac4cba83b8fb35ce23c30db": {
+      "started_at": "2026-12-21T08:44:12.349480+00:00",
+      "source_id": "businessday-ng",
+      "category": "companies",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-6ac4cba83b8fb35ce23c30db",
+        "version": "interest-popularity-v2",
+        "score": 41.82,
+        "signals": {
+          "Company performance or market movement": 12,
+          "Explicit African relevance": 18,
+          "Freshness": 11.82
+        }
+      }
     }
   },
   "last_run": "2026-12-21T01:59:05.068715+00:00",
@@ -7784,70 +7829,52 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-bf0eb2858347f1453fd6ccbe",
+      "id": "feed-6ac4cba83b8fb35ce23c30db",
       "version": "interest-popularity-v2",
-      "score": 27.99,
+      "score": 41.82,
       "signals": {
-        "Investment, funding or ownership change": 18,
+        "Company performance or market movement": 12,
         "Explicit African relevance": 18,
-        "Freshness": 9.99,
-        "Publisher already attempted today": -12,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -4
+        "Freshness": 11.82
       }
     },
     {
-      "id": "feed-0cc492722d0d51f4b5a5c4f8",
+      "id": "feed-8aca0094122823b0d8ac1029",
       "version": "interest-popularity-v2",
-      "score": 22.74,
+      "score": 41.76,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Reported concrete development": 10,
+        "Freshness": 11.76
+      }
+    },
+    {
+      "id": "feed-68ff793ae6e87f34db70bb16",
+      "version": "interest-popularity-v2",
+      "score": 39.76,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 10.74,
-        "Publisher already attempted today": -12,
-        "Country already attempted today": -4
+        "Freshness": 11.76
       }
     },
     {
-      "id": "feed-b78b9ec4ad2fbd808a449f10",
+      "id": "feed-7b85d46bb016c63a5be0ac6c",
       "version": "interest-popularity-v2",
-      "score": 20.07,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Freshness": 4.07,
-        "Listed as popular by the publisher": 18,
-        "Publisher already attempted today": -12,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
-      },
-      "popularity": {
-        "sourceId": "dailynewsegypt-com",
-        "listUrl": "https://dailynewsegypt.com/",
-        "label": "Most Popular in This Month",
-        "observedAt": "2026-12-21T01:58:17.172584+00:00"
-      }
-    },
-    {
-      "id": "feed-81edbf7270f0b26c259b51d0",
-      "version": "interest-popularity-v2",
-      "score": 6.46,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Freshness": 10.46,
-        "Publisher already attempted today": -12,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-a29e9c941611e21a9ef552b5",
-      "version": "interest-popularity-v2",
-      "score": 1.7,
+      "score": 25.8,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 3.7,
-        "Publisher already attempted today": -12,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
+        "Freshness": 11.8,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-65e128201b0dc1f83b3fd3f7",
+      "version": "interest-popularity-v2",
+      "score": 23.79,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Freshness": 11.79
       }
     }
   ]
