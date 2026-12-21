@@ -3004,7 +3004,7 @@
     "feed-d73f119bb75822c94e479b09": "rejected",
     "feed-10602579440bcaffe7056535": "rejected",
     "feed-520a6c44ffab1876c9ae6ac2": "rejected",
-    "feed-bf0eb2858347f1453fd6ccbe": "attempted"
+    "feed-bf0eb2858347f1453fd6ccbe": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -7748,8 +7748,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "banking",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.006638",
       "actual_usd": "0.006638",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -7773,7 +7773,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-20T22:44:00.494975+00:00",
