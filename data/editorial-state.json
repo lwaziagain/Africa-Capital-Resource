@@ -3026,7 +3026,8 @@
     "feed-cdc83e8f687c8ef41d84f537": "outside_freshness_window",
     "feed-1401c779ae234197da434a09": "outside_freshness_window",
     "feed-cd766835021a85afcd1d9327": "outside_freshness_window",
-    "feed-6ac4cba83b8fb35ce23c30db": "rejected"
+    "feed-6ac4cba83b8fb35ce23c30db": "rejected",
+    "feed-8aca0094122823b0d8ac1029": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -7837,16 +7838,6 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-6ac4cba83b8fb35ce23c30db",
-      "version": "interest-popularity-v2",
-      "score": 41.82,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 11.82
-      }
-    },
-    {
       "id": "feed-8aca0094122823b0d8ac1029",
       "version": "interest-popularity-v2",
       "score": 41.76,
@@ -7859,21 +7850,12 @@
     {
       "id": "feed-68ff793ae6e87f34db70bb16",
       "version": "interest-popularity-v2",
-      "score": 39.76,
+      "score": 37.76,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 11.76
-      }
-    },
-    {
-      "id": "feed-7b85d46bb016c63a5be0ac6c",
-      "version": "interest-popularity-v2",
-      "score": 25.8,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 11.8,
-        "Topic already attempted today": -4
+        "Freshness": 11.76,
+        "Topic already attempted today": -2
       }
     },
     {
@@ -7883,6 +7865,31 @@
       "signals": {
         "Company performance or market movement": 12,
         "Freshness": 11.79
+      }
+    },
+    {
+      "id": "feed-7b85d46bb016c63a5be0ac6c",
+      "version": "interest-popularity-v2",
+      "score": 19.8,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Freshness": 11.8,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-0cc492722d0d51f4b5a5c4f8",
+      "version": "interest-popularity-v2",
+      "score": 19.05,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 9.05,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
       }
     }
   ]
