@@ -3027,7 +3027,8 @@
     "feed-1401c779ae234197da434a09": "outside_freshness_window",
     "feed-cd766835021a85afcd1d9327": "outside_freshness_window",
     "feed-6ac4cba83b8fb35ce23c30db": "rejected",
-    "feed-8aca0094122823b0d8ac1029": "source_unavailable_or_insufficient"
+    "feed-8aca0094122823b0d8ac1029": "source_unavailable_or_insufficient",
+    "feed-68ff793ae6e87f34db70bb16": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4398,7 +4399,8 @@
     "10602579440bcaffe70565351ea77a8422e0457aa8de7d791b6dee46e67da0d6",
     "520a6c44ffab1876c9ae6ac220b88540726de21f7c9030cee0ab7da2e3f688ae",
     "bf0eb2858347f1453fd6ccbe6e2755605304385ecf1bb7b005aa00cb3d28a31d",
-    "6ac4cba83b8fb35ce23c30dbc940d95896a8771dbe72fff1edfdb43542cb875d"
+    "6ac4cba83b8fb35ce23c30dbc940d95896a8771dbe72fff1edfdb43542cb875d",
+    "68ff793ae6e87f34db70bb16dbeccb8e2d5a0194f559a4576d50fa02d95f3a93"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -7829,6 +7831,29 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-68ff793ae6e87f34db70bb16": {
+      "started_at": "2026-12-21T08:44:12.349480+00:00",
+      "source_id": "businesspost-ng",
+      "category": "companies",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-68ff793ae6e87f34db70bb16",
+        "version": "interest-popularity-v2",
+        "score": 37.76,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Reported concrete development": 10,
+          "Freshness": 11.76,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-21T01:59:05.068715+00:00",
@@ -7837,16 +7862,6 @@
   "month_accounted_usd": "2.960196",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-8aca0094122823b0d8ac1029",
-      "version": "interest-popularity-v2",
-      "score": 41.76,
-      "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Reported concrete development": 10,
-        "Freshness": 11.76
-      }
-    },
     {
       "id": "feed-68ff793ae6e87f34db70bb16",
       "version": "interest-popularity-v2",
@@ -7890,6 +7905,25 @@
         "Publisher already attempted today": -12,
         "Topic already attempted today": -2,
         "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-b78b9ec4ad2fbd808a449f10",
+      "version": "interest-popularity-v2",
+      "score": 18.38,
+      "signals": {
+        "Essential services or productive capacity": 18,
+        "Freshness": 2.38,
+        "Listed as popular by the publisher": 18,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -4,
+        "Country already attempted today": -4
+      },
+      "popularity": {
+        "sourceId": "dailynewsegypt-com",
+        "listUrl": "https://dailynewsegypt.com/",
+        "label": "Most Popular in This Month",
+        "observedAt": "2026-12-21T08:43:48.601951+00:00"
       }
     }
   ]
