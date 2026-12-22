@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T07:54:20.268025+00:00",
+  "checkedAt": "2026-12-22T15:45:52.715766+00:00",
   "sources": [
     {
       "id": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "status": "unavailable",
-      "error": "Cannot check robots.txt (HTTP 301)"
+      "status": "ok",
+      "entries": 3
     },
     {
       "id": "dailynewsegypt-com",
@@ -18,41 +18,59 @@
     }
   ],
   "articles": {
+    "https://techmoran.com/2013/10/10/it-guru-attempts-to-crack-secret-safaricom-scratch-card-code/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
+    },
+    "https://techmoran.com/2026/12/22/kaspersky-warns-of-iphone-attacks-targeting-crypto-and-social-media-accounts/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
+    },
+    "https://techmoran.com/2026/12/22/kcb-completes-pesapal-stake-acquisition-in-push-into-africas-digital-payments-market/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
+    },
     "https://dailynewsegypt.com/2026/12/20/al-sisi-launches-egypts-second-national-human-rights-strategy-for-2027-2031/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-22T07:54:20.268025+00:00"
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
     },
     "https://dailynewsegypt.com/2026/12/20/egyptian-archaeological-mission-uncovers-new-burial-shaft-at-saqqara/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-22T07:54:20.268025+00:00"
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
     },
     "https://dailynewsegypt.com/2026/12/21/mohamed-mounir-the-king-of-egyptian-music-dies-at-72/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-22T07:54:20.268025+00:00"
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
     },
     "https://dailynewsegypt.com/2026/12/20/egypt-revises-foreign-exporter-registration-rules-to-ease-import-procedures/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-22T07:54:20.268025+00:00"
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
     },
     "https://dailynewsegypt.com/2026/12/20/al-mokhtabar-founder-moamena-kamel-launches-memoir-at-cairo-reception/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-22T07:54:20.268025+00:00"
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
     },
     "https://dailynewsegypt.com/2026/12/20/egypt-ge-healthcare-explore-expanding-medical-imaging-manufacturing-exports/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-22T07:54:20.268025+00:00"
+      "observedAt": "2026-12-22T15:45:52.715766+00:00"
     }
   }
 }
