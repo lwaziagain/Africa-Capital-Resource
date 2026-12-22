@@ -3149,7 +3149,8 @@
     "feed-c5f4fce3ce8f35c8c1de9eae": "outside_freshness_window",
     "feed-6b8cff2fd5410eff060fbf76": "outside_freshness_window",
     "feed-92dffe7b9951aa03c70dcb55": "outside_freshness_window",
-    "feed-2e64a245047a265fd896f759": "rejected"
+    "feed-2e64a245047a265fd896f759": "rejected",
+    "feed-4c721ff7cfabb570a1f130ee": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4530,7 +4531,8 @@
     "5cfd4ff1b2679d6bc3e6f3604bbaaf5170ae071022783a90cd42d3ba72f53b09",
     "58f37829fb3a7766a5c00e39c640e0ac894806500f9e1c1ee15b2de5b034f72b",
     "ea9479b2aeab7d898aac88e28e0fd700b36d626bff0934c546832bbeecc59306",
-    "2e64a245047a265fd896f7596d5400150ff3a1995c47c599f55c8f6dc2d139df"
+    "2e64a245047a265fd896f7596d5400150ff3a1995c47c599f55c8f6dc2d139df",
+    "4c721ff7cfabb570a1f130ee97dfbac27ba1ecebe96df247e01d5a9b6b0c4bf2"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8313,6 +8315,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-4c721ff7cfabb570a1f130ee": {
+      "started_at": "2026-12-22T21:23:18.369601+00:00",
+      "source_id": "techcentral-co-za",
+      "category": "tech",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-4c721ff7cfabb570a1f130ee",
+        "version": "interest-popularity-v2",
+        "score": 29.77,
+        "signals": {
+          "Rules affecting businesses or customers": 20,
+          "Freshness": 9.77
+        }
+      }
     }
   },
   "last_run": "2026-12-22T15:47:04.376076+00:00",
@@ -8322,47 +8345,25 @@
   "daily_attempts": 6,
   "selection_preview": [
     {
-      "id": "feed-2e64a245047a265fd896f759",
-      "version": "interest-popularity-v2",
-      "score": 43.91,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 9.91,
-        "Topic already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-432949a07749de4562f2a155",
-      "version": "interest-popularity-v2",
-      "score": 32.88,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 10.88,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-c22b7faf157690a447560a39",
-      "version": "interest-popularity-v2",
-      "score": 31.11,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 9.11,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -4
-      }
-    },
-    {
       "id": "feed-4c721ff7cfabb570a1f130ee",
       "version": "interest-popularity-v2",
       "score": 29.77,
       "signals": {
         "Rules affecting businesses or customers": 20,
         "Freshness": 9.77
+      }
+    },
+    {
+      "id": "feed-432949a07749de4562f2a155",
+      "version": "interest-popularity-v2",
+      "score": 28.88,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 10.88,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
       }
     },
     {
@@ -8376,6 +8377,28 @@
         "Publisher already attempted today": -8,
         "Topic already attempted today": -2,
         "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-c22b7faf157690a447560a39",
+      "version": "interest-popularity-v2",
+      "score": 25.11,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 9.11,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-f97a39d342c492776b5b0ed7",
+      "version": "interest-popularity-v2",
+      "score": 23.85,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Freshness": 3.85
       }
     }
   ]
