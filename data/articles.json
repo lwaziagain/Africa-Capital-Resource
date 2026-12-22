@@ -1,5 +1,846 @@
 [
   {
+    "id": "feed-6948e40514cb059578d84c30",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sudan gold mine collapse kills more than 30 workers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Sudan gold mine collapse kills more than 30 workers",
+        "url": "https://miningmx.com/2026-12-22-sudan-gold-mine-collapse-kills-more-than-30-workers",
+        "date": "",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-2bfc2e36714930fd82dc2616",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Anglo CEO heads to Chile amid mine pollution crisis",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Anglo CEO heads to Chile amid mine pollution crisis",
+        "url": "https://miningmx.com/2026-12-22-anglo-ceo-heads-to-chile-amid-mine-pollution-crisis",
+        "date": "",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-fa2b761e9391465834c1f8a7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FCCPC Cautions Organisers Over Lagos Concert ‘Rip Off’",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:53:42+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FCCPC Cautions Organisers Over Lagos Concert ‘Rip Off’",
+        "url": "https://nairametrics.com/2026/12/22/fccpc-cautions-organisers-over-lagos-concert-rip-off/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-24d6c3d6c37b185b601dd4ad",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mabel Adeteye Brings Generations of Leadership Experience Together at MAA Insight Room Live",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:52:54+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Mabel Adeteye Brings Generations of Leadership Experience Together at MAA Insight Room Live",
+        "url": "https://nairametrics.com/2026/12/22/mabel-adeteye-brings-generations-of-leadership-experience-together-at-maa-insight-room-live/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-860c6f38638d6de6bf957420",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:48:06+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills",
+        "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-202b8391f5ea8de645bd2021",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oyo State seeks N200 billion, offers investors up to 19% annually",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:46:43+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Oyo State seeks N200 billion, offers investors up to 19% annually",
+        "url": "https://nairametrics.com/2026/12/22/oyo-state-seeks-n200-billion-offers-investors-up-to-19-annually/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-fee676879f1d27f66ef9baf0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NASD Index Reverses Gains, Drops 0.92%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:46:29+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NASD Index Reverses Gains, Drops 0.92%",
+        "url": "https://businesspost.ng/economy/nasd-index-reverses-gains-drops-0-92/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-6a380966fbe666cc459392ae",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Best AI models get locked away from most users",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:45:38+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Best AI models get locked away from most users",
+        "url": "https://techcentral.co.za/frontier-ai-access-restricted-openai-anthropic/289798/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-2c486cce810c6016b257f889",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Benue reduces domestic debt by N74.3 billion, proposes N720.3 billion 2027 budget",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:38:20+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Benue reduces domestic debt by N74.3 billion, proposes N720.3 billion 2027 budget",
+        "url": "https://nairametrics.com/2026/12/22/benue-reduces-domestic-debt-by-n74-3-billion-proposes-n720-3-billion-2027-budget/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-cf9be9c556bddbea55ea72c4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "KCB Group Completes Minority Stake Acquisition in Pesapal",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:35:07+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "KCB Group Completes Minority Stake Acquisition in Pesapal",
+        "url": "https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-2705ffdc7a60d79f748681ac",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MTN, Airtel secure additional spectrum as NCC targets improved network quality",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:31:39+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "MTN, Airtel secure additional spectrum as NCC targets improved network quality",
+        "url": "https://nairametrics.com/2026/12/22/mtn-airtel-secure-additional-spectrum-as-ncc-targets-improved-network-quality/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-4c17370f05d3add99f9899fd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian Stocks Gain 0.21%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:31:19+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigerian Stocks Gain 0.21%",
+        "url": "https://businesspost.ng/economy/nigerian-stocks-gain-0-21/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-fb2d0788f51c2f70f1464fc8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira Crashes to N1,398/$1 at NAFEM, Firms to N1,505/$1 at Black Market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:26:46+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Naira Crashes to N1,398/$1 at NAFEM, Firms to N1,505/$1 at Black Market",
+        "url": "https://businesspost.ng/economy/naira-crashes-to-n1398-1-at-nafem-firms-to-n1505-1-at-black-market/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-ae8a8871f1e9c0149eb1e42a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NCC Approves Airtel, MTN Nigeria Spectrum Acquisition Deals",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:23:49+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "techafricanews-com",
+    "sources": [
+      {
+        "name": "TechAfrica News",
+        "title": "NCC Approves Airtel, MTN Nigeria Spectrum Acquisition Deals",
+        "url": "https://techafricanews.com/2026/12/22/ncc-approves-airtel-mtn-nigeria-spectrum-acquisition-deals/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-865c32b397edbe041b3c0f44",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Can Presco Mill its way back to N111 per share?",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:20:34+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Can Presco Mill its way back to N111 per share?",
+        "url": "https://businessday.ng/pro/article/can-presco-mill-its-way-back-to-n111-per-share/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-42cddb28313e04401dea7af1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Banks’ lending to private sector rises to N86.61 trillion as credit grows 16%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T07:18:29+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Banks’ lending to private sector rises to N86.61 trillion as credit grows 16%",
+        "url": "https://nairametrics.com/2026/12/22/banks-lending-to-private-sector-rises-to-n86-61-trillion-as-credit-grows-16/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-39d0053ef91528aabdc41306",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bembeya Jazz National: When Guinea put its history on the dance floor",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:58:22+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Bembeya Jazz National: When Guinea put its history on the dance floor",
+        "url": "https://businessday.ng/arts-and-life/article/bembeya-jazz-national-when-guinea-put-its-history-on-the-dance-floor/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-f4d9e3eb53961dcc86341d53",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira weakens to N1,399.50/$, sheds 1.27% in December",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:54:34+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Naira weakens to N1,399.50/$, sheds 1.27% in December",
+        "url": "https://nairametrics.com/2026/12/22/naira-weakens-to-n1399-50-sheds-1-27-in-december/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-b325f5cb70aa06ec0d4370c1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NCC gives three telecom operators more capacity to improve phone, internet services",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:50:11+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NCC gives three telecom operators more capacity to improve phone, internet services",
+        "url": "https://businessday.ng/bd-weekender/tech/article/ncc-gives-three-telecom-operators-more-capacity-to-improve-phone-internet-services/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-ae9512a87ce6eab77304eee4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu accuses Atiku of selling Nigeria’s public assets below value",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:47:12+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Tinubu accuses Atiku of selling Nigeria’s public assets below value",
+        "url": "https://businessday.ng/politics/article/tinubu-accuses-atiku-of-selling-nigerias-public-assets-below-value/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-f1b96d2e0a4ecef443a74dd8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria produces world-class players easily but how van it keep the value they create?",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:42:23+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria produces world-class players easily but how van it keep the value they create?",
+        "url": "https://businessday.ng/pro/article/nigeria-produces-world-class-players-easily-but-how-van-it-keep-the-value-they-create/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-62e2316077e40d089a59ab65",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Access Bank appoints Abraham Aziegbe Executive Director, Global Operations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:32:11+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Access Bank appoints Abraham Aziegbe Executive Director, Global Operations",
+        "url": "https://nairametrics.com/2026/12/22/access-bank-appoints-abraham-aziegbe-executive-director-global-operations/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-da98ebc3b6a627a7c5fd9c41",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "5 of the best African accelerator programmes in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "startups",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T06:00:32+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "5 of the best African accelerator programmes in 2026",
+        "url": "https://disruptafrica.com/2026/12/22/5-of-the-best-african-accelerator-programmes-in-2026/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-fcf7981d0e268e74cea3b4ab",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "PenCom disburses N2.8 billion enhanced pensions to 14,883 retired police officers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "personal-finance",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T04:55:25+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "PenCom disburses N2.8 billion enhanced pensions to 14,883 retired police officers",
+        "url": "https://nairametrics.com/2026/12/22/pencom-disburses-n2-8-billion-enhanced-pensions-to-14883-retired-police-officers/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-2b1ddeddd54428a546caf3c5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Wisdom Tooth Extraction: 7 Tips for a Smoother Recovery",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T03:48:24+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Wisdom Tooth Extraction: 7 Tips for a Smoother Recovery",
+        "url": "https://businesspost.ng/health/wisdom-tooth-extraction-recovery-tips/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-920b2ddef7f6b7b2e358c21c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Crude Oil Soars as Middle East Tensions Offset Supply Glut Concerns",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T03:32:38+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Crude Oil Soars as Middle East Tensions Offset Supply Glut Concerns",
+        "url": "https://businesspost.ng/economy/crude-oil-soars-as-middle-east-tensions-offset-supply-glut-concerns/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-cb914a0fca269b052229ee81",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "U.S. TRAIL Bill Seeks Rail and Port Investment in Tanzania, Long-Term Mineral Supply Deals, and Reduced Reliance on Chinese-Controlled Infrastructure",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Tanzania",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T02:16:00+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "tanzaniainvest-com",
+    "sources": [
+      {
+        "name": "TanzaniaInvest",
+        "title": "U.S. TRAIL Bill Seeks Rail and Port Investment in Tanzania, Long-Term Mineral Supply Deals, and Reduced Reliance on Chinese-Controlled Infrastructure",
+        "url": "https://www.tanzaniainvest.com/transport/trail-act-transport-trade-partnership",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-c10db72b9ff9abbdba170422",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "OTP Bank Strengthens Its International Capital Market Presence Through Another Successful Bond Issuance",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T01:00:00+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "OTP Bank Strengthens Its International Capital Market Presence Through Another Successful Bond Issuance",
+        "url": "https://businesspost.ng/media-outreach/otp-bank-strengthens-its-international-capital-market-presence-through-another-successful-bond-issuance/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-d68d0ae8ba2cd3fae03e0d2c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "UK Reaffirms Support for Nigeria’s Digital Economy at UN Forum",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T00:33:38+00:00",
+    "collectedAt": "2026-12-22T07:53:46+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "UK Reaffirms Support for Nigeria’s Digital Economy at UN Forum",
+        "url": "https://businesspost.ng/general/uk-reaffirms-support-for-nigerias-digital-economy-at-un-forum/",
+        "date": "2026-12-22",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "feed-896acefbfb0104bd4d0c30f6",
     "kind": "syndicated",
     "status": "published",
@@ -86154,847 +86995,6 @@
         "title": "Asante Gold expedites mine review amid \"unsolicited interest\"",
         "url": "https://miningmx.com/news/2026-11-19-asante-gold-expedites-mine-review-amid-unsolicited-interest",
         "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-37cfe5457afb60fbb23a26d5",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Sibanye-Stillwater to close out $500m bond as targets gross debt",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Sibanye-Stillwater to close out $500m bond as targets gross debt",
-        "url": "https://miningmx.com/news/2026-11-18-sibanye-stillwater-to-close-out-500m-bond-as-targets-gross-debt",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ad2c6b86afd89280551e5179",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Will Gold Fields still sweeten its pitch for Northern Star?",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Ghana",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Will Gold Fields still sweeten its pitch for Northern Star?",
-        "url": "https://miningmx.com/news/2026-11-18-will-gold-fields-still-sweeten-its-pitch-for-aussie-miner-northern-star",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e886e02666fb4818e780d2c1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Brazil challenges EU scrutiny of Anglo American nickel sale",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Brazil challenges EU scrutiny of Anglo American nickel sale",
-        "url": "https://miningmx.com/2026-11-18-brazil-challenges-eu-scrutiny-of-anglo-american-nickel-sale",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-519e90a679abb07f29a96aa4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Gold drops below $3,800 on Fed hike signals",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Gold drops below $3,800 on Fed hike signals",
-        "url": "https://miningmx.com/2026-11-18-gold-drops-below-3-800-on-fed-hike-signals",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-51e7d5e0b0b755901d6573ed",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South African development financier confirms CEO departure",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "South African development financier confirms CEO departure",
-        "url": "https://miningmx.com/2026-11-18-south-african-development-financier-confirms-ceo-departure",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e3a9bfa544bb1d583ba9fc68",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AI boom could add 300,000 oz to platinum demand",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "AI boom could add 300,000 oz to platinum demand",
-        "url": "https://miningmx.com/news/2026-11-18-ai-boom-could-add-300-000-oz-to-platinum-demand",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-155129bc8141bc17a5928165",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "PDI Gold wins final permit for Guinea’s Bankan",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "PDI Gold wins final permit for Guinea’s Bankan",
-        "url": "https://miningmx.com/2026-11-17-pdi-gold-wins-final-permit-for-guinea-s-bankan",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-3216fe9ebbf910483c668998",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Shanghai exchange steps in to ease copper squeeze",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Shanghai exchange steps in to ease copper squeeze",
-        "url": "https://miningmx.com/2026-11-17-shanghai-exchange-steps-in-to-ease-copper-squeeze",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-28f7f4de7b64f054e9bfb3ce",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "ERG to split African assets from Kazakh operations",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "ERG to split African assets from Kazakh operations",
-        "url": "https://miningmx.com/2026-11-17-erg-to-split-african-assets-from-kazakh-operations",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-dee05902b65cb14cc0fa1d58",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Cost inflation to test global mining in 2027, study warns",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Cost inflation to test global mining in 2027, study warns",
-        "url": "https://miningmx.com/news/2026-11-17-cost-inflation-to-test-global-mining-in-2027-study-warns",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-eed0f7fffc34d2b4d1eb6033",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kenmare Resources granted more time to seal IRH takeover",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Kenmare Resources granted more time to seal IRH takeover",
-        "url": "https://miningmx.com/2026-11-17-kenmare-resources-granted-more-time-to-seal-irh-takeover",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d82bc8ac3421231f7c54946f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "China state buyer could cost Australian miners $8bn",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "China state buyer could cost Australian miners $8bn",
-        "url": "https://miningmx.com/2026-11-16-china-state-buyer-could-cost-australian-miners-8bn",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-3b7dc3c83ef94a7ee8f099a8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Guinea seeks financiers for $1.9 billion deep-water port",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Guinea seeks financiers for $1.9 billion deep-water port",
-        "url": "https://miningmx.com/2026-11-16-guinea-seeks-financiers-for-1-9-billion-deep-water-port",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7929543b6f49db2fe3f81a6e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Asante Gold shares in meltdown after nightmare report",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Ghana",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Asante Gold shares in meltdown after nightmare report",
-        "url": "https://miningmx.com/news/2026-11-16-asante-gold-shares-in-meltdown-after-nightmare-report",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-f0e2a073bb924addbf9ec685",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Guinea gold crackdown kills 10 in clashes with police",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Guinea gold crackdown kills 10 in clashes with police",
-        "url": "https://miningmx.com/2026-11-16-guinea-gold-crackdown-kills-10-in-clashes-with-police",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-66eb2af35be180c3cbe15dd3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "ZCCM-IH unveils $2.7bn plan ahead of shareholder vote",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Zambia",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "ZCCM-IH unveils $2.7bn plan ahead of shareholder vote",
-        "url": "https://miningmx.com/news/2026-11-16-zccm-ih-unveils-2-7bn-plan-ahead-of-shareholder-vote",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-6c3c918144266c778a6327a3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Why this gold price 'weakness' is a good thing",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Why this gold price 'weakness' is a good thing",
-        "url": "https://miningmx.com/news/2026-11-13-why-this-gold-price-weakness-is-a-good-thing",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-213c99cff77822e1ce05bdad",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Silver faces sixth annual deficit despite weaker solar demand",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Silver faces sixth annual deficit despite weaker solar demand",
-        "url": "https://miningmx.com/2026-11-13-silver-faces-sixth-annual-deficit-despite-weaker-solar-demand",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-5033972ad7365b589279807a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "De Beers suitor targets natural diamond revival",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Botswana",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "De Beers suitor targets natural diamond revival",
-        "url": "https://miningmx.com/2026-11-13-de-beers-suitor-targets-natural-diamond-revival",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ca5e881a8966bd6b4b134143",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Barrick cuts Kibali workforce after nearby Ebola deaths",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Barrick cuts Kibali workforce after nearby Ebola deaths",
-        "url": "https://miningmx.com/2026-11-13-barrick-cuts-kibali-workforce-after-nearby-ebola-deaths",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-5028dc3a1536abd325111fbd",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Gold slumps 3% to lowest since October 2025",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Gold slumps 3% to lowest since October 2025",
-        "url": "https://miningmx.com/2026-11-12-gold-slumps-3-to-lowest-since-october-2025",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-a6ac750c2184d54699468133",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ferroglobe mothballs SA furnaces despite Eskom offer",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Ferroglobe mothballs SA furnaces despite Eskom offer",
-        "url": "https://miningmx.com/2026-11-12-ferroglobe-mothballs-sa-furnaces-despite-eskom-offer",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-257907a61020aa8f105f0d47",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "BHP promotes Wood to CFO as Pant departs",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "BHP promotes Wood to CFO as Pant departs",
-        "url": "https://miningmx.com/2026-11-12-bhp-promotes-wood-to-cfo-as-pant-departs",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-a90ab59aaf5e05730a146481",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "MMG to revise remedies for Anglo nickel bid",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "MMG to revise remedies for Anglo nickel bid",
-        "url": "https://miningmx.com/2026-11-12-mmg-to-revise-remedies-for-anglo-nickel-bid",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-9283adca9cd4bb0838c04fec",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Endeavour flags weaker gold output on Mana shutdown",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Endeavour flags weaker gold output on Mana shutdown",
-        "url": "https://miningmx.com/news/2026-11-12-endeavour-flags-weaker-gold-output-on-mana-shutdown",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-ec10646a6b2272350d95a577",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Why South Africa's platinum miners are piling into chrome",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Why South Africa's platinum miners are piling into chrome",
-        "url": "https://miningmx.com/news/2026-11-11-why-south-africa-s-platinum-miners-are-piling-into-chrome",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-0bed859881058c20a45857d2",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Connected mining turns intelligence into business impact",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Connected mining turns intelligence into business impact",
-        "url": "https://miningmx.com/news/2026-11-11-connected-mining-turns-intelligence-into-business-impact",
-        "date": "",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-e4dab2fc3cb5470db68ee162",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AI impersonation could become Nigeria’s biggest banking fraud threat in 2027",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T20:06:57+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "AI impersonation could become Nigeria’s biggest banking fraud threat in 2027",
-        "url": "https://businessday.ng/technology/article/ai-impersonation-could-become-nigerias-biggest-banking-fraud-threat-in-2027/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-d11c6dff3926e781a735b35c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kidnapping leads security incidents as Nigeria records 101 deaths in a week",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:49:29+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Kidnapping leads security incidents as Nigeria records 101 deaths in a week",
-        "url": "https://businessday.ng/news/article/kidnapping-leads-security-incidents-as-nigeria-records-101-deaths-in-a-week/",
-        "date": "2026-11-25",
         "checked": "2026-11-25"
       }
     ]
