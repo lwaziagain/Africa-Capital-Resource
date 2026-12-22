@@ -3097,7 +3097,8 @@
     "feed-10b2c29426be1f76022653f5": "outside_freshness_window",
     "feed-cb914a0fca269b052229ee81": "rejected",
     "feed-ae8a8871f1e9c0149eb1e42a": "source_unavailable_or_insufficient",
-    "feed-cf9be9c556bddbea55ea72c4": "source_unavailable_or_insufficient"
+    "feed-cf9be9c556bddbea55ea72c4": "source_unavailable_or_insufficient",
+    "feed-5cfd4ff1b2679d6bc3e6f360": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4474,7 +4475,8 @@
     "c00a122abe8c0a40aff7c0c96f774cb606a461361d0958c4b0f706e980f549b2",
     "184992b9088d25abba6f05f86c591ca5343b071522c969f8686ce476f7857151",
     "e35489acc8974de4448065610e97aac9236dd177d5bf145e4a33a16bad910a2f",
-    "cb914a0fca269b052229ee81daacf1549cd29f5cffd9f1d757d1e5a58b75bcec"
+    "cb914a0fca269b052229ee81daacf1549cd29f5cffd9f1d757d1e5a58b75bcec",
+    "5cfd4ff1b2679d6bc3e6f3604bbaaf5170ae071022783a90cd42d3ba72f53b09"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8111,6 +8113,31 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-5cfd4ff1b2679d6bc3e6f360": {
+      "started_at": "2026-12-22T07:54:40.739818+00:00",
+      "source_id": "nairametrics-com",
+      "category": "infrastructure",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-5cfd4ff1b2679d6bc3e6f360",
+        "version": "interest-popularity-v2",
+        "score": 37.03,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 9.03,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-22T01:19:03.712465+00:00",
@@ -8119,16 +8146,6 @@
   "month_accounted_usd": "3.105198",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-cf9be9c556bddbea55ea72c4",
-      "version": "interest-popularity-v2",
-      "score": 39.92,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 11.92
-      }
-    },
     {
       "id": "feed-5cfd4ff1b2679d6bc3e6f360",
       "version": "interest-popularity-v2",
@@ -8173,6 +8190,16 @@
         "Reported concrete development": 10,
         "Freshness": 3.26,
         "Publisher already attempted today": -4,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-7b85d46bb016c63a5be0ac6c",
+      "version": "interest-popularity-v2",
+      "score": 22.0,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Freshness": 6.0,
         "Country already attempted today": -2
       }
     }
