@@ -3095,7 +3095,7 @@
     "feed-4611326e02d1ec3be23b68e3": "outside_freshness_window",
     "feed-45aa90b914eea45eb48e4048": "outside_freshness_window",
     "feed-10b2c29426be1f76022653f5": "outside_freshness_window",
-    "feed-cb914a0fca269b052229ee81": "attempted"
+    "feed-cb914a0fca269b052229ee81": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8083,8 +8083,8 @@
       "source_id": "tanzaniainvest-com",
       "category": "infrastructure",
       "country": "Tanzania",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.015162",
       "actual_usd": "0.015162",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8107,7 +8107,8 @@
           "Freshness": 10.59,
           "Tentative development or forecast": -8
         }
-      }
+      },
+      "reason": "Event date is future or too old for automatic reporting."
     }
   },
   "last_run": "2026-12-22T01:19:03.712465+00:00",
