@@ -3117,7 +3117,7 @@
     "feed-9df3c3bcc67ca6eee46cbde0": "outside_freshness_window",
     "feed-1ebbb440d449a54b88676256": "outside_freshness_window",
     "feed-c756d7877105c06962ec7c04": "outside_freshness_window",
-    "feed-58f37829fb3a7766a5c00e39": "attempted"
+    "feed-58f37829fb3a7766a5c00e39": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8172,8 +8172,8 @@
       "source_id": "techmoran-com",
       "category": "banking",
       "country": "Kenya",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.024072",
       "actual_usd": "0.024072",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8208,7 +8208,8 @@
           "label": "Most Popular",
           "observedAt": "2026-12-22T15:45:52.715766+00:00"
         }
-      }
+      },
+      "reason": "Draft contains numbers missing from the approved facts."
     }
   },
   "last_run": "2026-12-22T07:55:10.015756+00:00",
