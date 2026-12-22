@@ -1,5 +1,353 @@
 [
   {
+    "id": "feed-896acefbfb0104bd4d0c30f6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How We Recover Loans From Deceased Clients—FairMoney’s Chief Risk Officer",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T23:50:40+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "How We Recover Loans From Deceased Clients—FairMoney’s Chief Risk Officer",
+        "url": "https://businesspost.ng/banking/how-we-recover-loans-from-deceased-clients-fairmoneys-chief-risk-officer/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-829449ed597c246bed431045",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Wike links faster Abuja projects to TSA exit, targets APC victory in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T22:40:19+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Wike links faster Abuja projects to TSA exit, targets APC victory in 2027",
+        "url": "https://businessday.ng/politics/article/wike-links-faster-abuja-projects-to-tsa-exit-targets-apc-victory-in-2027/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-20cd085134387c8888980ec1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "All 36 Nigerian states score zero in citizen responsiveness, digital governance index finds",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T22:34:54+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "All 36 Nigerian states score zero in citizen responsiveness, digital governance index finds",
+        "url": "https://businessday.ng/news-2/article/all-36-nigerian-states-score-zero-in-citizen-responsiveness-digital-governance-index-finds/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-97958bcd50973ab2845fa3af",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "States risk losing $29bn power market opportunity over slow reforms",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T22:32:39+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "States risk losing $29bn power market opportunity over slow reforms",
+        "url": "https://businessday.ng/energy/article/states-risk-losing-29bn-power-market-opportunity-over-slow-reforms/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-ee14717f4052c3b9f0703199",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "WORLD IN BRIEF: China warns US over AI chip curbs, Greek archaeologists uncover ancient mosaic, Equatorial Guinea president’s son freed and other stories",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T22:27:35+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "WORLD IN BRIEF: China warns US over AI chip curbs, Greek archaeologists uncover ancient mosaic, Equatorial Guinea president’s son freed and other stories",
+        "url": "https://businessday.ng/africa/article/world-in-brief-china-warns-us-over-ai-chip-curbs-greek-archaeologists-uncover-ancient-mosaic-equatorial-guinea-presidents-son-freed-and-other-stories/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-076d479c96a3a46f8bf0e4d3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Segilola steps up community investments with healthcare, infrastructure projects in Osun",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T22:25:39+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Segilola steps up community investments with healthcare, infrastructure projects in Osun",
+        "url": "https://businessday.ng/news-2/article/segilola-steps-up-community-investments-with-healthcare-infrastructure-projects-in-osun/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-5cfd4ff1b2679d6bc3e6f360",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s electricity generation recovers to nearly 5,000MW after grid disturbance – Minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T20:01:27+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s electricity generation recovers to nearly 5,000MW after grid disturbance – Minister",
+        "url": "https://nairametrics.com/2026/12/21/nigerias-electricity-generation-recovers-to-nearly-5000mw-after-grid-disturbance-minister/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-8045a6978f0e6196042aefb5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hashem opens Egyptian-Mauritanian business forum in Nouakchott to push industrial cooperation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T19:30:50+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Hashem opens Egyptian-Mauritanian business forum in Nouakchott to push industrial cooperation",
+        "url": "https://dailynewsegypt.com/2026/12/21/hashem-opens-egyptian-mauritanian-business-forum-in-nouakchott-to-push-industrial-cooperation/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-2e75bd488ab4850b36da6e4d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Madbouly visits Saqqara dig that uncovered burial chambers linked to Ramses II’s son",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T19:26:35+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Madbouly visits Saqqara dig that uncovered burial chambers linked to Ramses II’s son",
+        "url": "https://dailynewsegypt.com/2026/12/21/madbouly-visits-saqqara-dig-that-uncovered-burial-chambers-linked-to-ramses-iis-son/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-184992b9088d25abba6f05f8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian stock market opens week with N470.76 billion gain",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T19:26:33+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian stock market opens week with N470.76 billion gain",
+        "url": "https://nairametrics.com/2026/12/21/nigerian-stock-market-opens-week-with-n470-76-billion-gain/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-6c3bed36a032ceb465b1c096",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Al-Sisi urges Israeli PM Eisenkot to implement Gaza plan and avoid escalation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T19:17:46+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Al-Sisi urges Israeli PM Eisenkot to implement Gaza plan and avoid escalation",
+        "url": "https://dailynewsegypt.com/2026/12/21/al-sisi-urges-israeli-pm-eisenkot-to-implement-gaza-plan-and-avoid-escalation/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "feed-3d8c1c92ef16f2d18510b931",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu orders immediate closure of selected Nigeria-Niger borders",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T19:01:48+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu orders immediate closure of selected Nigeria-Niger borders",
+        "url": "https://nairametrics.com/2026/12/21/tinubu-orders-immediate-closure-of-selected-nigeria-niger-borders/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  {
     "id": "feed-7421a427e33e3755fa057bb2",
     "kind": "syndicated",
     "status": "published",
@@ -286,6 +634,35 @@
         "url": "https://nairametrics.com/2026/12/21/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/",
         "date": "2026-12-21",
         "checked": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "feed-e63e08037dc4c9bfe5740ad8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Feathers reveal the far-reaching toll of the Middle East’s bird trade",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-22",
+    "eventDate": "",
+    "publishedAt": "2026-12-21T18:10:46+00:00",
+    "collectedAt": "2026-12-22T01:17:00+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Feathers reveal the far-reaching toll of the Middle East’s bird trade",
+        "url": "https://dailynewsegypt.com/2026/12/21/feathers-reveal-the-far-reaching-toll-of-the-middle-easts-bird-trade/",
+        "date": "2026-12-21",
+        "checked": "2026-12-22"
       }
     ]
   },
@@ -86617,383 +86994,6 @@
         "name": "BusinessDay",
         "title": "Kidnapping leads security incidents as Nigeria records 101 deaths in a week",
         "url": "https://businessday.ng/news/article/kidnapping-leads-security-incidents-as-nigeria-records-101-deaths-in-a-week/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-7e2222bacab348a7b0c86d77",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "New face of cinema: Creative freedom in age of algorithmic control",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:38:15+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "New face of cinema: Creative freedom in age of algorithmic control",
-        "url": "https://dailynewsegypt.com/2026/11/25/new-face-of-cinema-creative-freedom-in-age-of-algorithmic-control/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-12362c143835e09e86c893e8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Abdelatty and Qatar’s prime minister discuss Iran mediation and economic ties in Cairo",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:31:25+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Abdelatty and Qatar’s prime minister discuss Iran mediation and economic ties in Cairo",
-        "url": "https://dailynewsegypt.com/2026/11/25/abdelatty-and-qatars-prime-minister-discuss-iran-mediation-and-economic-ties-in-cairo/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-c1b236576d97c4cb55d800ea",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dangote Cement rewards 35 drivers as road accidents decline by 60%",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:29:35+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Dangote Cement rewards 35 drivers as road accidents decline by 60%",
-        "url": "https://businessday.ng/news/article/dangote-cement-rewards-35-drivers-as-road-accidents-decline-by-60/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-8d1691e36e141998ff73e67b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Obi urges Nigerians to guard against repeat of 2023 election irregularities",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:29:07+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Obi urges Nigerians to guard against repeat of 2023 election irregularities",
-        "url": "https://businessday.ng/politics/article/obi-urges-nigerians-to-guard-against-repeat-of-2023-election-irregularities/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-571f7d9c71a3ea3492948f3e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Cabinet opens EGP 30bn industrial finance scheme to working capital, approves Alexandria cruise terminal concession",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:27:06+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Cabinet opens EGP 30bn industrial finance scheme to working capital, approves Alexandria cruise terminal concession",
-        "url": "https://dailynewsegypt.com/2026/11/25/cabinet-opens-egp-30bn-industrial-finance-scheme-to-working-capital-approves-alexandria-cruise-terminal-concession/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-db193091de6e9cf77e6b0400",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Olutimilehin assumes RICS Nigeria leadership, prioritises housing development",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:25:43+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Olutimilehin assumes RICS Nigeria leadership, prioritises housing development",
-        "url": "https://businessday.ng/news/article/olutimilehin-assumes-rics-nigeria-leadership-prioritises-housing-development/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-714acf11edbb4cccb2b276d6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s CSR index to rank companies on social impact, transparency and accountability",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:23:51+00:00",
-    "collectedAt": "2026-11-25T20:42:06+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Nigeria’s CSR index to rank companies on social impact, transparency and accountability",
-        "url": "https://businessday.ng/technology/article/nigerias-csr-index-to-rank-companies-on-social-impact-transparency-and-accountability/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-3b2667315db1921cf36ae4c6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Madbouly launches 48 amendments to Egypt’s Companies Law regulations",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:22:55+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Madbouly launches 48 amendments to Egypt’s Companies Law regulations",
-        "url": "https://dailynewsegypt.com/2026/11/25/madbouly-launches-48-amendments-to-egypts-companies-law-regulations/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-11944904bee1630100b32e35",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Al-Sisi discusses Maersk’s full return to Suez Canal, Scatec’s $5bn investment plans",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:18:10+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Al-Sisi discusses Maersk’s full return to Suez Canal, Scatec’s $5bn investment plans",
-        "url": "https://dailynewsegypt.com/2026/11/25/al-sisi-discusses-maersks-full-return-to-suez-canal-scatecs-5bn-investment-plans/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-29dbe86dd95b0b819735eeae",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "MSMEDA provides EGP 585m in financing to 10,800 businesses in Suez since 2014",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:10:37+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "MSMEDA provides EGP 585m in financing to 10,800 businesses in Suez since 2014",
-        "url": "https://dailynewsegypt.com/2026/11/25/msmeda-provides-egp-585m-in-financing-to-10800-businesses-in-suez-since-2014/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-b4fcfa8a868cdf7073176dfe",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Deepening local manufacturing, expanding exports top Military Production Ministry’s priorities",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:07:08+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Deepening local manufacturing, expanding exports top Military Production Ministry’s priorities",
-        "url": "https://dailynewsegypt.com/2026/11/25/deepening-local-manufacturing-expanding-exports-top-military-production-ministrys-priorities/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-302ec35036d50c8c8e413c13",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Telecom Egypt signs deals to expand paediatric dialysis, remote burn care",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T19:02:32+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Telecom Egypt signs deals to expand paediatric dialysis, remote burn care",
-        "url": "https://dailynewsegypt.com/2026/11/25/telecom-egypt-signs-deals-to-expand-paediatric-dialysis-remote-burn-care/",
-        "date": "2026-11-25",
-        "checked": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "feed-a6df9caf043b56dde863b086",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Egypt Post, Air Cairo partner to offer flight bookings through post offices nationwide",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-25",
-    "eventDate": "",
-    "publishedAt": "2026-11-25T18:58:55+00:00",
-    "collectedAt": "2026-11-25T20:32:54+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Egypt Post, Air Cairo partner to offer flight bookings through post offices nationwide",
-        "url": "https://dailynewsegypt.com/2026/11/25/egypt-post-air-cairo-partner-to-offer-flight-bookings-through-post-offices-nationwide/",
         "date": "2026-11-25",
         "checked": "2026-11-25"
       }
