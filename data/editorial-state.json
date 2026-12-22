@@ -3098,7 +3098,26 @@
     "feed-cb914a0fca269b052229ee81": "rejected",
     "feed-ae8a8871f1e9c0149eb1e42a": "source_unavailable_or_insufficient",
     "feed-cf9be9c556bddbea55ea72c4": "source_unavailable_or_insufficient",
-    "feed-5cfd4ff1b2679d6bc3e6f360": "rejected"
+    "feed-5cfd4ff1b2679d6bc3e6f360": "rejected",
+    "feed-8767712a3e7afd0b07bb27bd": "source_ineligible",
+    "feed-2279701a16dab6de946fadd3": "source_ineligible",
+    "feed-588a4e480e2da3384071398e": "source_ineligible",
+    "feed-e92ce10f5da02e6d73309abf": "source_ineligible",
+    "feed-06ced438370ac005dc3d9837": "source_ineligible",
+    "feed-2081afe4eee572501b9d41f1": "source_ineligible",
+    "feed-d23623a18ac7e40e5e179d5f": "source_ineligible",
+    "feed-97caca64d898095f56152d41": "outside_freshness_window",
+    "feed-b8bfd5d39ccf9dbfd6df3aeb": "outside_freshness_window",
+    "feed-94955c97e284300b69a0027a": "outside_freshness_window",
+    "feed-020540f545b96bf15ec78114": "outside_freshness_window",
+    "feed-f8703f6d2d10bab4930ab579": "outside_freshness_window",
+    "feed-e8a5d0294df13be4f19fd00d": "outside_freshness_window",
+    "feed-7fbb94f4f70e7fe7dadaeb41": "outside_freshness_window",
+    "feed-f1d9b70a5da746c32bda833c": "outside_freshness_window",
+    "feed-9df3c3bcc67ca6eee46cbde0": "outside_freshness_window",
+    "feed-1ebbb440d449a54b88676256": "outside_freshness_window",
+    "feed-c756d7877105c06962ec7c04": "outside_freshness_window",
+    "feed-58f37829fb3a7766a5c00e39": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4476,7 +4495,8 @@
     "184992b9088d25abba6f05f86c591ca5343b071522c969f8686ce476f7857151",
     "e35489acc8974de4448065610e97aac9236dd177d5bf145e4a33a16bad910a2f",
     "cb914a0fca269b052229ee81daacf1549cd29f5cffd9f1d757d1e5a58b75bcec",
-    "5cfd4ff1b2679d6bc3e6f3604bbaaf5170ae071022783a90cd42d3ba72f53b09"
+    "5cfd4ff1b2679d6bc3e6f3604bbaaf5170ae071022783a90cd42d3ba72f53b09",
+    "58f37829fb3a7766a5c00e39c640e0ac894806500f9e1c1ee15b2de5b034f72b"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8146,6 +8166,36 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-58f37829fb3a7766a5c00e39": {
+      "started_at": "2026-12-22T15:46:16.758175+00:00",
+      "source_id": "techmoran-com",
+      "category": "banking",
+      "country": "Kenya",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-58f37829fb3a7766a5c00e39",
+        "version": "interest-popularity-v2",
+        "score": 74.96,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Freshness": 10.96,
+          "Listed as popular by the publisher": 18
+        },
+        "popularity": {
+          "sourceId": "techmoran-com",
+          "listUrl": "https://techmoran.com/",
+          "label": "Most Popular",
+          "observedAt": "2026-12-22T15:45:52.715766+00:00"
+        }
+      }
     }
   },
   "last_run": "2026-12-22T07:55:10.015756+00:00",
@@ -8155,60 +8205,63 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-5cfd4ff1b2679d6bc3e6f360",
+      "id": "feed-58f37829fb3a7766a5c00e39",
       "version": "interest-popularity-v2",
-      "score": 37.03,
+      "score": 74.96,
       "signals": {
-        "Essential services or productive capacity": 18,
+        "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
-        "Freshness": 9.03,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
+        "Reported concrete development": 10,
+        "Freshness": 10.96,
+        "Listed as popular by the publisher": 18
+      },
+      "popularity": {
+        "sourceId": "techmoran-com",
+        "listUrl": "https://techmoran.com/",
+        "label": "Most Popular",
+        "observedAt": "2026-12-22T15:45:52.715766+00:00"
       }
     },
     {
-      "id": "feed-f709bbf462ea9f33a6271d57",
+      "id": "feed-ea9479b2aeab7d898aac88e2",
       "version": "interest-popularity-v2",
-      "score": 28.99,
+      "score": 50.85,
       "signals": {
-        "Essential services or productive capacity": 18,
+        "Jobs, losses or service disruption": 20,
         "Explicit African relevance": 18,
-        "Freshness": 6.99,
-        "Tentative development or forecast": -8,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -2
+        "Quantified financial development": 5,
+        "Freshness": 11.85,
+        "Country already attempted today": -4
       }
     },
     {
-      "id": "feed-f97a39d342c492776b5b0ed7",
+      "id": "feed-2e64a245047a265fd896f759",
       "version": "interest-popularity-v2",
-      "score": 27.22,
+      "score": 47.31,
       "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Freshness": 7.22
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 11.31
       }
     },
     {
-      "id": "feed-0cc492722d0d51f4b5a5c4f8",
+      "id": "feed-c22b7faf157690a447560a39",
       "version": "interest-popularity-v2",
-      "score": 25.26,
+      "score": 34.51,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 3.26,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -2
+        "Freshness": 10.51,
+        "Country already attempted today": -4
       }
     },
     {
-      "id": "feed-7b85d46bb016c63a5be0ac6c",
+      "id": "feed-4c721ff7cfabb570a1f130ee",
       "version": "interest-popularity-v2",
-      "score": 22.0,
+      "score": 31.17,
       "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 6.0,
-        "Country already attempted today": -2
+        "Rules affecting businesses or customers": 20,
+        "Freshness": 11.17
       }
     }
   ]
