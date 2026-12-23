@@ -1,5 +1,1078 @@
 [
   {
+    "id": "feed-280a309140c764d4545f8504",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Glencore explores cobalt refining in Congo amid export curbs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Glencore explores cobalt refining in Congo amid export curbs",
+        "url": "https://miningmx.com/2026-12-23-glencore-explores-cobalt-refining-in-congo-amid-export-curbs",
+        "date": "",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-cc851020a7c173d075bb21b5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sibanye cuts debt by $500m through bond conversion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Sibanye cuts debt by $500m through bond conversion",
+        "url": "https://miningmx.com/2026-12-23-sibanye-cuts-debt-by-500m-through-bond-conversion",
+        "date": "",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-a713d6d59948cea333c92853",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Hybrid Motors appoints four-member board as it plans local vehicle assembly",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T16:23:09+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Hybrid Motors appoints four-member board as it plans local vehicle assembly",
+        "url": "https://businessday.ng/news-2/article/hybrid-motors-appoints-four-member-board-as-it-plans-local-vehicle-assembly/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-a1159231ddd26bf74f2d35ff",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: Appeal Court nullifies David Mark-led ADC leadership, voids its decisions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T16:19:25+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: Appeal Court nullifies David Mark-led ADC leadership, voids its decisions",
+        "url": "https://businessday.ng/news-2/article/2027-appeal-court-nullifies-david-mark-led-adc-leadership-voids-its-decisions/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-a07448de0f35fe267e4a23c7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "PZ Cussons 2026 HY Profit Declines 52% Amid 13% Rise in Earnings",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T16:09:42+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "PZ Cussons 2026 HY Profit Declines 52% Amid 13% Rise in Earnings",
+        "url": "https://businesspost.ng/economy/pz-cussons-2026-hy-profit-declines-52-amid-13-rise-in-earnings/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-e2d77da0b7626bda47464186",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "First Bank Board Approves Three-Year Extension for CEO Olusegun Alebiosu",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T15:51:26+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "First Bank Board Approves Three-Year Extension for CEO Olusegun Alebiosu",
+        "url": "https://businesspost.ng/banking/first-bank-board-approves-three-year-extension-for-ceo-olusegun-alebiosu/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-8c20af8a4d24c66d8f120c85",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s data sovereignty drive accelerates data centre modernisatio The recently released directive from the",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T15:38:21+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s data sovereignty drive accelerates data centre modernisatio The recently released directive from the",
+        "url": "https://businessday.ng/analysis/article/nigerias-data-sovereignty-drive-accelerates-data-centre-modernisatio-the-recently-released-directive-from-the/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-e8cbc58b4c8588c3214fc0cc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Court fixes December 24 ruling on Nestoil chairman’s bid to stop prosecution",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T15:25:36+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Court fixes December 24 ruling on Nestoil chairman’s bid to stop prosecution",
+        "url": "https://businessday.ng/news/legal-business/article/court-fixes-december-24-ruling-on-nestoil-chairmans-bid-to-stop-prosecution/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-e8ef75a4bec143fec9a5a0f5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027 Polls: INEC trains Kogi Journalists on fact -checking, electoral technology",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T15:25:24+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027 Polls: INEC trains Kogi Journalists on fact -checking, electoral technology",
+        "url": "https://businessday.ng/politics/article/2027-polls-inec-trains-kogi-journalists-on-fact-checking-electoral-technology/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-d65b2296d351bee82feea3ac",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BREAKING: FirstBank extends CEO Olusegun Alebiosu’s tenure by three years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T15:22:19+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "BREAKING: FirstBank extends CEO Olusegun Alebiosu’s tenure by three years",
+        "url": "https://nairametrics.com/2026/12/23/firstbank-extends-ceo-olusegun-alebiosus-tenure-by-three-years/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-d29f52972f3a54b053a2fae6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why Kenya Should Strengthen Its Financial Security Framework",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T14:53:30+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "techmoran-com",
+    "sources": [
+      {
+        "name": "TechMoran",
+        "title": "Why Kenya Should Strengthen Its Financial Security Framework",
+        "url": "https://techmoran.com/2026/12/23/why-kenya-should-strengthen-its-financial-security-framework/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-90f426ad338e73ed5a548f42",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The powerful people controlling Nigeria’s listed insurance companies",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T14:47:08+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "The powerful people controlling Nigeria’s listed insurance companies",
+        "url": "https://nairametrics.com/2026/12/23/the-powerful-people-controlling-nigerias-listed-insurance-companies/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-9691d305e5ae743d1e3dde00",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Small business ombud finally created, but it cannot hear complaints",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T13:12:28+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Small business ombud finally created, but it cannot hear complaints",
+        "url": "https://techcentral.co.za/small-business-ombud-exists-cant-hear-complaints/289841/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-a2ba614eee79a40dc54e8026",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Yemisi Shyllon Museum of Art Appoints Michael Oseghale as Director",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T12:29:45+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Yemisi Shyllon Museum of Art Appoints Michael Oseghale as Director",
+        "url": "https://businesspost.ng/jobs/yemisi-shyllon-museum-of-art-appoints-michael-oseghale-as-director/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-c8a9210e1a95d2caf0765ac3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote Refinery Faces New NGX Free Float Hurdle, Reviews Compliance Plan",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T12:15:12+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Dangote Refinery Faces New NGX Free Float Hurdle, Reviews Compliance Plan",
+        "url": "https://businesspost.ng/economy/dangote-refinery-faces-new-ngx-free-float-hurdle-reviews-compliance-plan/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-b23a69b144686f1b2e71d391",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Aradel offered at half its peak as selling pressure persists in NGX midday trading",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T12:10:32+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Aradel offered at half its peak as selling pressure persists in NGX midday trading",
+        "url": "https://nairametrics.com/2026/12/23/aradel-offered-at-half-its-peak-as-selling-pressure-persists-in-ngx-midday-trading/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-b38888c50f3c53d2357545b4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "A Board Memo Needs Three Readings Before It Needs More Pages",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T12:02:49+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "A Board Memo Needs Three Readings Before It Needs More Pages",
+        "url": "https://businesspost.ng/technology/a-board-memo-needs-three-readings-before-it-needs-more-pages/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-10e6be80eec2a1229e3fdcfc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote Refinery to raise free float to meet new NGX rules",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T12:01:28+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Dangote Refinery to raise free float to meet new NGX rules",
+        "url": "https://nairametrics.com/2026/12/23/dangote-refinery-to-raise-free-float-to-meet-new-ngx-rules/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-680b3bc3900d23208a9e9959",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Airtel Africa’s Barclays share buyback deal reaches 8.29 million shares",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:56:13+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Airtel Africa’s Barclays share buyback deal reaches 8.29 million shares",
+        "url": "https://nairametrics.com/2026/12/23/airtel-africas-barclays-share-buyback-deal-reaches-8-29-million-shares/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-029cd9594e27677ab9f7edcc",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SpaceX catches Starship, completing first-ever full rocket recovery",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:50:32+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "SpaceX catches Starship, completing first-ever full rocket recovery",
+        "url": "https://techcentral.co.za/starship-lands-first-full-recovery-orbital-rocket/289833/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-da2171a159c0004430bde71e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "OmniRetail Targets Informal Retail Data With Pika Acquisition",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:47:04+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "OmniRetail Targets Informal Retail Data With Pika Acquisition",
+        "url": "https://businesspost.ng/brands-products/omniretail-targets-informal-retail-data-with-pika-acquisition/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-4bf46c0f19201740d32ea0ab",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "What Network Transparency Could Mean for Nigeria’s Telecoms Business",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:43:15+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "What Network Transparency Could Mean for Nigeria’s Telecoms Business",
+        "url": "https://businesspost.ng/technology/what-network-transparency-could-mean-for-nigerias-telecoms-business/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-aacfe912fda9ba0e4eb1c409",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu to Present 2027 Budget to National Assembly December 29",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:38:23+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Tinubu to Present 2027 Budget to National Assembly December 29",
+        "url": "https://businesspost.ng/general/tinubu-to-present-2027-budget-to-national-assembly-december-29/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-0c3efdb2c7f2c1831bb841a4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kenya declares end to Ebola outbreak after 42 days without new cases",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:37:15+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Kenya declares end to Ebola outbreak after 42 days without new cases",
+        "url": "https://nairametrics.com/2026/12/23/kenya-declares-end-to-ebola-outbreak-after-42-days-without-new-cases/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-c066e18631edb7748fa6989a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SAP plans Pigment acquisition to strengthen AI capabilities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:33:00+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "SAP plans Pigment acquisition to strengthen AI capabilities",
+        "url": "https://www.itweb.co.za/article/sap-plans-pigment-acquisition-to-strengthen-ai-capabilities/DZQ58vV8dJpMzXy2",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-f0a482872a193e825c5ded7f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ramaphosa appoints Lebogang Stroom to head InfoReg",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:25:06+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Ramaphosa appoints Lebogang Stroom to head InfoReg",
+        "url": "https://www.itweb.co.za/article/ramaphosa-appoints-lebogang-stroom-to-head-inforeg/KzQenMjyQ8k7Zd2r",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-e91c81e8d93adc2d8e78d4ce",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Euro holds near N1,495/€1 as Naira year-end liquidity shapes cross-border trade",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T11:14:04+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Euro holds near N1,495/€1 as Naira year-end liquidity shapes cross-border trade",
+        "url": "https://nairametrics.com/2026/12/23/euro-holds-near-n1495-e1-as-naira-year-end-liquidity-shapes-cross-border-trade/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-2b3a560f572e29ff5d2e91d7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Top 5 sports movies to enjoy with family and friends this Christmas",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T10:57:43+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Top 5 sports movies to enjoy with family and friends this Christmas",
+        "url": "https://nairametrics.com/2026/12/23/top-5-sports-movies-to-enjoy-with-family-and-friends-this-christmas/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-047fcda3ef993194e8b29772",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG set to launch National Poverty Intelligence Lab in January 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T10:42:57+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "FG set to launch National Poverty Intelligence Lab in January 2027",
+        "url": "https://nairametrics.com/2026/12/23/fg-set-to-launch-national-poverty-intelligence-lab-in-january-2027/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-22a35f1c767128e9d7b7af3c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Clint Eastwood, Oscar-winning Hollywood actor and director, dies at 96",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T10:29:20+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Clint Eastwood, Oscar-winning Hollywood actor and director, dies at 96",
+        "url": "https://nairametrics.com/2026/12/23/clint-eastwood-oscar-winning-hollywood-actor-and-director-dies-at-96/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-cfab4700907d28a713dad57b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Telkom quietly dropped from legal list of ‘major public entities’",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T10:23:34+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Telkom quietly dropped from legal list of ‘major public entities’",
+        "url": "https://techcentral.co.za/telkom-pfma-schedule-2-major-public-entity/289828/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-2ee270de9c4978053397d4e3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ex-President Goodluck Jonathan threatens defamation lawsuit over Donald Duke’s 2015 election claims",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T10:12:37+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Ex-President Goodluck Jonathan threatens defamation lawsuit over Donald Duke’s 2015 election claims",
+        "url": "https://nairametrics.com/2026/12/23/ex-president-goodluck-jonathan-threatens-defamation-lawsuit-over-donald-dukes-2015-election-claims/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-87d3ade0df1c95d74a558217",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Beyond the Loan: How Credit Direct Is Building a Financial Ecosystem Around Embedded Credit",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T10:06:51+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Beyond the Loan: How Credit Direct Is Building a Financial Ecosystem Around Embedded Credit",
+        "url": "https://nairametrics.com/2026/12/23/beyond-the-loan-how-credit-direct-is-building-a-financial-ecosystem-around-embedded-credit/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-4f8c2b41a67a28b511698fd5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Detty December: Following the money behind Africa’s festive boom",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T09:45:50+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Detty December: Following the money behind Africa’s festive boom",
+        "url": "https://techcabal.com/2026/12/23/detty-december-following-the-money-behind-africas-festive-boom/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-ba2f7ec3409ed21fcda1eda0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "PZ Cussons Records ₦145.08 Billion Revenue in Q2 FY2027, Gross Profit Rises 33%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T09:36:41+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "PZ Cussons Records ₦145.08 Billion Revenue in Q2 FY2027, Gross Profit Rises 33%",
+        "url": "https://nairametrics.com/2026/12/23/pz-cussons-records-%e2%82%a6145-08-billion-revenue-in-q2-fy2027-gross-profit-rises-33/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-3239994545a4a6bb59733844",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "KCB completes acquisition of payments firm Pesapal stake",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T09:13:25+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "KCB completes acquisition of payments firm Pesapal stake",
+        "url": "https://techcabal.com/2026/12/23/kcb-group-acquires-pesapal-stake/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-c8651fe58b7017c63281bd01",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Food Concepts, Two Others Raise OTC Securities Exchange by 0.40%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T08:47:04+00:00",
+    "collectedAt": "2026-12-23T16:28:13+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Food Concepts, Two Others Raise OTC Securities Exchange by 0.40%",
+        "url": "https://businesspost.ng/economy/food-concepts-two-others-raise-otc-securities-exchange-by-0-40/",
+        "date": "2026-12-23",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "feed-f5058ced00f6f279b605d83d",
     "kind": "syndicated",
     "status": "published",
@@ -85921,1079 +86994,6 @@
         "name": "CNBC Africa",
         "title": "China Railway Resources Group plans $600 million investment in Zimbabwe gold mines",
         "url": "https://cms.cnbcafrica.com/2026/china-railway-resources-group-plans-600-million-investment-in-zimbabwe-gold-mines/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-0e69a130f24f9f33aa2a0df8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "SeABank officially appoints CEO and Standing Deputy CEO",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T13:15:00+00:00",
-    "collectedAt": "2026-11-27T04:03:50+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "SeABank officially appoints CEO and Standing Deputy CEO",
-        "url": "https://businesspost.ng/media-outreach/seabank-officially-appoints-ceo-and-standing-deputy-ceo/",
-        "date": "2026-11-26",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-bf21d49b09146300413d8a98",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NGX sell-off deepens as 10 major stocks hit full offer midday",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T13:12:49+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "NGX sell-off deepens as 10 major stocks hit full offer midday",
-        "url": "https://nairametrics.com/2026/11/26/ngx-sell-off-deepens-as-10-major-stocks-hit-full-offer-midday/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-6e26b6a42562a4c1b1518981",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Banks’ impairment charges drop 33%, but bad loans still pile up at top lenders",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T13:11:03+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Banks’ impairment charges drop 33%, but bad loans still pile up at top lenders",
-        "url": "https://nairametrics.com/2026/11/26/banks-impairment-charges-drop-33-but-bad-loans-still-pile-up-at-top-lenders/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-0d3ce5763b80a8aac5307af0",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Cheaper Zuku wins back customers, but losses continue under Axian",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T13:06:39+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "techcabal-com",
-    "sources": [
-      {
-        "name": "TechCabal",
-        "title": "Cheaper Zuku wins back customers, but losses continue under Axian",
-        "url": "https://techcabal.com/2026/11/26/zuku-wins-back-customers-under-axian/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-d2b8f6d32a162cb1c89d02f6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "IIF Convenes Stakeholders to Unlock Institutional Capital for Nigeria’s Impact Economy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T13:02:22+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "IIF Convenes Stakeholders to Unlock Institutional Capital for Nigeria’s Impact Economy",
-        "url": "https://businesspost.ng/economy/iif-convenes-stakeholders-to-unlock-institutional-capital-for-nigerias-impact-economy/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-047dc1d48443949e79a348e9",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:50:01+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut",
-        "url": "https://nairametrics.com/2026/11/26/nigerian-stocks-lost-n7-trillion-as-investors-liquidate-ahead-of-dangote-refinery-debut/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-8b14b2986a69dbe90baf008b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:45:19+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months",
-        "url": "https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-ea8bebbee3eecd88d80d6f6a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Veritasi offers 23% on N15 billion non-interest commercial paper",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:42:58+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Veritasi offers 23% on N15 billion non-interest commercial paper",
-        "url": "https://nairametrics.com/2026/11/26/veritasi-offers-23-on-n15-billion-non-interest-commercial-paper/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-9cf9b549513a6a486d17f2f3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "2027: Amupitan Warns Political Parties Against Use of Violence, Intimidation",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:40:29+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "2027: Amupitan Warns Political Parties Against Use of Violence, Intimidation",
-        "url": "https://businesspost.ng/general/2027-amupitan-warns-political-parties-against-use-of-violence-intimidation/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-f96f97ebacce49884aac5141",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Opening an Optical Store: Systems to Put in Place Before Your First Customer",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:38:39+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Opening an Optical Store: Systems to Put in Place Before Your First Customer",
-        "url": "https://businesspost.ng/general/opening-an-optical-store-systems-to-put-in-place-before-your-first-customer/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-4a8db7b5ce8005abd9e7390f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "e& Egypt Partners With Kenzz to Add Online Shopping to My e& App",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:37:19+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "e& Egypt Partners With Kenzz to Add Online Shopping to My e& App",
-        "url": "https://techafricanews.com/2026/11/26/e-egypt-partners-with-kenzz-to-add-online-shopping-to-my-e-app/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-9d0f2833bf923170a83d3209",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NPA Records 12.2% Cargo Growth to 68.2m Tonnes in H1 2026",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:34:03+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "NPA Records 12.2% Cargo Growth to 68.2m Tonnes in H1 2026",
-        "url": "https://businesspost.ng/general/npa-records-12-2-cargo-growth-to-68-2m-tonnes-in-h1-2026/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-bd93726279e23ca6c754f285",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Lusaka Telecom Solutions Seeks Partnerships to Expand Zambia’s Digital Infrastructure",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Zambia",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:33:41+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Lusaka Telecom Solutions Seeks Partnerships to Expand Zambia’s Digital Infrastructure",
-        "url": "https://techafricanews.com/2026/11/26/lusaka-telecom-solutions-seeks-partnerships-to-expand-zambias-digital-infrastructure/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-c5070d1fd2208ddb78fdb66c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "CSIR cuts senior scientists as bonuses rise",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:30:01+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "CSIR cuts senior scientists as bonuses rise",
-        "url": "https://techcentral.co.za/csir-cuts-senior-scientists-bonuses/288767/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-0e8264da892367d2bcf18f81",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TMG, Tamer Hosny postpone Madinaty concert to 4 December following Ring Road tragedy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:29:21+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "TMG, Tamer Hosny postpone Madinaty concert to 4 December following Ring Road tragedy",
-        "url": "https://dailynewsegypt.com/2026/11/26/tmg-tamer-hosny-postpone-madinaty-concert-to-4-december-following-ring-road-tragedy/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-0897510c3b479814043a1d32",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s FMCG sector exposed to FX, commodity risks as food imports hit $10 billion – SBG Securities",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:26:45+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Nigeria’s FMCG sector exposed to FX, commodity risks as food imports hit $10 billion – SBG Securities",
-        "url": "https://nairametrics.com/2026/11/26/nigerias-fmcg-sector-exposed-to-fx-commodity-risks-as-food-imports-hit-10-billion-sbg-securities/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-f5dd1cc85a1b8346d71d7b83",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Lebara Nigeria Partners OPay to Enable Direct Mobile Line Recharges",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:14:20+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Lebara Nigeria Partners OPay to Enable Direct Mobile Line Recharges",
-        "url": "https://techafricanews.com/2026/11/26/lebara-nigeria-partners-opay-direct-mobile-recharges/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-41f2fe1d94b9ff99774d834c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Airtel Uganda Declares UGX 96 Billion Interim Dividend for Shareholders",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Uganda",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T12:03:50+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Airtel Uganda Declares UGX 96 Billion Interim Dividend for Shareholders",
-        "url": "https://techafricanews.com/2026/11/26/airtel-uganda-declares-96-billion-interim-dividend/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-ff73397d33dcf86680d2d161",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tamara Secures $400 Million Asset-Backed Financing From MUFG and Standard Chartered",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:51:16+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Tamara Secures $400 Million Asset-Backed Financing From MUFG and Standard Chartered",
-        "url": "https://techafricanews.com/2026/11/26/tamara-secures-400-million-financing-mufg-standard-chartered/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-325de0a932a59e19e0aad686",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "How Ownership Structure and Right-of-Way Execution Will Decide the Real Impact of Nigeria’s $2 Billion Fibre Buildout",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:33:58+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "How Ownership Structure and Right-of-Way Execution Will Decide the Real Impact of Nigeria’s $2 Billion Fibre Buildout",
-        "url": "https://techafricanews.com/2026/11/26/project-bridge-nigeria-fibre-buildout-ownership-right-of-way/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-652717c5736a4ff21a64a1ba",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TV ad slump hits eMedia hard",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:32:55+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "TV ad slump hits eMedia hard",
-        "url": "https://techcentral.co.za/tv-ad-slump-emedia-results/288763/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-755d2f416f848555e405f31e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria records rise in newborn deaths",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:24:28+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Nigeria records rise in newborn deaths",
-        "url": "https://businessday.ng/health/article/nigeria-records-rise-in-newborn-deaths/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-def339e17f4915a701569af4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ghana, Uganda and Zambia currencies expected to lose ground",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:22:44+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Ghana, Uganda and Zambia currencies expected to lose ground",
-        "url": "https://cms.cnbcafrica.com/2026/ghana-uganda-and-zambia-currencies-expected-to-lose-ground/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-94c244c427ed804a3a20c4ce",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Lagos records N13.24 billion in property losses from 1,135 fire outbreaks",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:18:34+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Lagos records N13.24 billion in property losses from 1,135 fire outbreaks",
-        "url": "https://nairametrics.com/2026/11/26/lagos-records-n13-24-billion-in-property-losses-from-1135-fire-outbreaks/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-54697f21c60122b294d09c5e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Rwanda pushes policy rate to 17-year high to tame runaway inflation",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Rwanda",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:16:02+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Rwanda pushes policy rate to 17-year high to tame runaway inflation",
-        "url": "https://businessday.ng/africa/article/rwanda-pushes-policy-rate-to-17-year-high-to-tame-runaway-inflation/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-485d73c5310f3b56f1ef80dc",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Afreximbank, Ibom LNG partner to mobilize $1.5 billion for Akwa Ibom gas project",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:14:08+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Afreximbank, Ibom LNG partner to mobilize $1.5 billion for Akwa Ibom gas project",
-        "url": "https://nairametrics.com/2026/11/26/afreximbank-ibom-lng-partner-to-mobilize-1-5-billion-for-akwa-ibom-gas-project/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-e17fa4bbf5f027f74b6525f6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "From AI pilot to productivity: what it really takes",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:11:49+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "From AI pilot to productivity: what it really takes",
-        "url": "https://techcentral.co.za/ai-pilot-to-productivity-avepoint/288759/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-af9bd6b8a9af555c2ee34abd",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Obasanjo blocked Gaddafi’s arms shipment to protect domestic security, says Fani-Kayode",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:11:15+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Obasanjo blocked Gaddafi’s arms shipment to protect domestic security, says Fani-Kayode",
-        "url": "https://businessday.ng/politics/article/obasanjo-blocked-gaddafis-arms-shipment-to-protect-domestic-security-says-fani-kayode/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-1fd413b360985ba35d93947a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Moon rush forces global spectrum reset as ITU moves to regulate lunar communications",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T11:09:52+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Moon rush forces global spectrum reset as ITU moves to regulate lunar communications",
-        "url": "https://businessday.ng/technology/article/moon-rush-forces-global-spectrum-reset-as-itu-moves-to-regulate-lunar-communications/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-22e14d8b95d75ac566551b58",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Woolworths puts it all online as sales climb",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:59:13+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Woolworths puts it all online as sales climb",
-        "url": "https://www.itweb.co.za/article/woolworths-puts-it-all-online-as-sales-climb/KzQenvjy1LWqZd2r",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-f56945c0b702566af138fda8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ethiopia launches $1 billion bond exchange as debt overhaul nears end",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Ethiopia",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:54:51+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Ethiopia launches $1 billion bond exchange as debt overhaul nears end",
-        "url": "https://cms.cnbcafrica.com/2026/ethiopia-launches-1-billion-bond-exchange-as-debt-overhaul-nears-end/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-6a4f1c6ba5c2a447ab4f918b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Governing AI agents becomes a top priority for business",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:49:00+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Governing AI agents becomes a top priority for business",
-        "url": "https://www.itweb.co.za/article/governing-ai-agents-becomes-a-top-priority-for-business/G98YdqLGpQ4MX2PD",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-4146daf20c4de98a3e32efe8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "FG supports 3,520 flood-hit Kogi farmers with farm inputs",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:26:31+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "FG supports 3,520 flood-hit Kogi farmers with farm inputs",
-        "url": "https://businessday.ng/agriculture/article/fg-supports-3520-flood-hit-kogi-farmers-with-farm-inputs/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-d343a52db6253d06873433a1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dangote Refinery shares to list on NGX December 1 after SEC approval",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:13:43+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Dangote Refinery shares to list on NGX December 1 after SEC approval",
-        "url": "https://nairametrics.com/2026/11/26/dangote-refinery-shares-to-list-on-ngx-december-1-after-sec-approval/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-985efdcba54b169d0ee307bf",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Prosecutors detain driver accused of causing Warraq Ring Road tanker fire",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:11:42+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Prosecutors detain driver accused of causing Warraq Ring Road tanker fire",
-        "url": "https://dailynewsegypt.com/2026/11/26/prosecutors-detain-driver-accused-of-causing-warraq-ring-road-tanker-fire/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-e6ab37676da5db4471eceece",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Beyond the restaurant and the nightclub: how Ciel Lagos is redefining hospitality through the Clubtaurant experience",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:07:02+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Beyond the restaurant and the nightclub: how Ciel Lagos is redefining hospitality through the Clubtaurant experience",
-        "url": "https://nairametrics.com/2026/11/26/beyond-the-restaurant-and-the-nightclub-how-ciel-lagos-is-redefining-hospitality-through-the-clubtaurant-experience/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-f67d9d4083c624d5a0157d6e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AutoTrader takes Naspers’s AI for a spin",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T10:05:00+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "AutoTrader takes Naspers’s AI for a spin",
-        "url": "https://www.itweb.co.za/article/autotrader-takes-nasperss-ai-for-a-spin/GxwQDq1DNlKMlPVo",
         "date": "2026-11-26",
         "checked": "2026-11-26"
       }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T08:40:11.723544+00:00",
+  "checkedAt": "2026-12-23T16:28:48.966817+00:00",
   "sources": [
     {
       "id": "techmoran-com",
@@ -22,55 +22,55 @@
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
+    },
+    "https://techmoran.com/2026/12/23/why-kenya-should-strengthen-its-financial-security-framework/": {
+      "sourceId": "techmoran-com",
+      "listUrl": "https://techmoran.com/",
+      "label": "Most Popular",
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://techmoran.com/2026/12/22/kaspersky-warns-of-iphone-attacks-targeting-crypto-and-social-media-accounts/": {
       "sourceId": "techmoran-com",
       "listUrl": "https://techmoran.com/",
       "label": "Most Popular",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
-    },
-    "https://techmoran.com/2026/12/22/kcb-completes-pesapal-stake-acquisition-in-push-into-africas-digital-payments-market/": {
-      "sourceId": "techmoran-com",
-      "listUrl": "https://techmoran.com/",
-      "label": "Most Popular",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://dailynewsegypt.com/2026/12/22/egypts-giza-cables-industries-mauritanias-somelec-sign-mou-to-establish-industrial-complex-in-nouakchott/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://dailynewsegypt.com/2026/12/22/opinion-egypt-after-the-imf-programme-the-real-test-is-domestic-accountability/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://dailynewsegypt.com/2026/12/22/aircraft-traffic-at-egypts-regional-airports-jumps-15-in-2026-outpacing-passenger-growth/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://dailynewsegypt.com/2026/12/21/global-investors-and-businesses-see-egypt-as-a-growing-infrastructure-market-hsbc/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://dailynewsegypt.com/2026/12/21/park-st-developments-adds-serviced-offices-to-park-st-edition-in-new-cairo/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     },
     "https://dailynewsegypt.com/2026/12/21/egypt-offers-36-land-reclamation-and-crop-investment-opportunities-through-gafi/": {
       "sourceId": "dailynewsegypt-com",
       "listUrl": "https://dailynewsegypt.com/",
       "label": "Most Popular in This Month",
-      "observedAt": "2026-12-23T08:40:11.723544+00:00"
+      "observedAt": "2026-12-23T16:28:48.966817+00:00"
     }
   }
 }
