@@ -3150,7 +3150,9 @@
     "feed-6b8cff2fd5410eff060fbf76": "outside_freshness_window",
     "feed-92dffe7b9951aa03c70dcb55": "outside_freshness_window",
     "feed-2e64a245047a265fd896f759": "rejected",
-    "feed-4c721ff7cfabb570a1f130ee": "rejected"
+    "feed-4c721ff7cfabb570a1f130ee": "rejected",
+    "feed-939cfa77b950684a94299ec8": "outside_freshness_window",
+    "feed-432949a07749de4562f2a155": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4532,7 +4534,8 @@
     "58f37829fb3a7766a5c00e39c640e0ac894806500f9e1c1ee15b2de5b034f72b",
     "ea9479b2aeab7d898aac88e28e0fd700b36d626bff0934c546832bbeecc59306",
     "2e64a245047a265fd896f7596d5400150ff3a1995c47c599f55c8f6dc2d139df",
-    "4c721ff7cfabb570a1f130ee97dfbac27ba1ecebe96df247e01d5a9b6b0c4bf2"
+    "4c721ff7cfabb570a1f130ee97dfbac27ba1ecebe96df247e01d5a9b6b0c4bf2",
+    "432949a07749de4562f2a1557c546c40caccee7e8276578c2d975c5e82e66ef9"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8350,6 +8353,28 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-432949a07749de4562f2a155": {
+      "started_at": "2026-12-23T01:40:35.558189+00:00",
+      "source_id": "businesspost-ng",
+      "category": "banking",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-432949a07749de4562f2a155",
+        "version": "interest-popularity-v2",
+        "score": 37.81,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Reported concrete development": 10,
+          "Freshness": 9.81
+        }
+      }
     }
   },
   "last_run": "2026-12-22T21:23:59.087650+00:00",
@@ -8359,60 +8384,52 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-4c721ff7cfabb570a1f130ee",
-      "version": "interest-popularity-v2",
-      "score": 29.77,
-      "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Freshness": 9.77
-      }
-    },
-    {
       "id": "feed-432949a07749de4562f2a155",
       "version": "interest-popularity-v2",
-      "score": 28.88,
+      "score": 37.81,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 10.88,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -4
+        "Freshness": 9.81
       }
     },
     {
       "id": "feed-3a196780e43f625d50a81be3",
       "version": "interest-popularity-v2",
-      "score": 25.73,
+      "score": 36.66,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 9.73,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
+        "Freshness": 8.66
       }
     },
     {
       "id": "feed-c22b7faf157690a447560a39",
       "version": "interest-popularity-v2",
-      "score": 25.11,
+      "score": 36.03,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 9.11,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
+        "Freshness": 8.03
       }
     },
     {
-      "id": "feed-f97a39d342c492776b5b0ed7",
+      "id": "feed-7d8bebad63c4d332304825f7",
       "version": "interest-popularity-v2",
-      "score": 23.85,
+      "score": 32.66,
       "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Freshness": 3.85
+        "Investment, funding or ownership change": 18,
+        "Quantified financial development": 5,
+        "Freshness": 9.66
+      }
+    },
+    {
+      "id": "feed-cd359565c35b22f4ab8b816d",
+      "version": "interest-popularity-v2",
+      "score": 31.7,
+      "signals": {
+        "Household or economy-wide impact": 24,
+        "Freshness": 7.7
       }
     }
   ]
