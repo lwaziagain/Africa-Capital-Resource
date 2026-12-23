@@ -8672,8 +8672,12 @@
       "accounted_usd": "0.462288",
       "actual_usd": "0",
       "model": "claude-sonnet-5-5",
-      "stages": {},
-      "ambiguous_charge": false,
+      "stages": {
+        "facts": {
+          "status": "reserved"
+        }
+      },
+      "ambiguous_charge": true,
       "selection": {
         "id": "feed-123d5024b1f305a2bf1ce4e9",
         "version": "interest-popularity-v2",
