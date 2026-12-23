@@ -8743,11 +8743,11 @@
       "reason": "Draft failed automated factual/editorial review."
     }
   },
-  "last_run": "2026-12-23T16:29:31.990697+00:00",
+  "last_run": "2026-12-23T21:30:51.365153+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "3.310946",
-  "daily_attempts": 6,
+  "month_accounted_usd": "3.361640",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-5151fac05c3a3d450e5b5913",
