@@ -3225,7 +3225,8 @@
     "feed-3034a374c9c472531934bc42": "outside_freshness_window",
     "feed-194c8b88385196c40acd8d67": "outside_freshness_window",
     "feed-b3eccb7c42920f723c9a3ede": "outside_freshness_window",
-    "feed-8c20af8a4d24c66d8f120c85": "rejected"
+    "feed-8c20af8a4d24c66d8f120c85": "rejected",
+    "feed-3239994545a4a6bb59733844": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4612,7 +4613,8 @@
     "3a196780e43f625d50a81be3732cd3eb24485cccc41a8e4532496c590866ad83",
     "444868364d5b3871c4c9d6805ca887ac59b8f83feff93c30e882ad08a5ffb759",
     "d156cb3e3ef40ecfb7f4822bb0e61dead2f8e5ff7f491656b596bd69fbd2111f",
-    "8c20af8a4d24c66d8f120c85829f3b461ef47ae36e7f5d3dea6b198eb26597c1"
+    "8c20af8a4d24c66d8f120c85829f3b461ef47ae36e7f5d3dea6b198eb26597c1",
+    "3239994545a4a6bb59733844818ef47cd0f178bab0cf7a57179458af016290e1"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8598,6 +8600,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-3239994545a4a6bb59733844": {
+      "started_at": "2026-12-23T16:29:12.819071+00:00",
+      "source_id": "techcabal-com",
+      "category": "banking",
+      "country": "Kenya",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-3239994545a4a6bb59733844",
+        "version": "interest-popularity-v2",
+        "score": 32.18,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Reported concrete development": 10,
+          "Freshness": 10.18,
+          "Topic already attempted today": -4,
+          "Country already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-23T08:41:10.658573+00:00",
@@ -8606,19 +8632,6 @@
   "month_accounted_usd": "3.300912",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-8c20af8a4d24c66d8f120c85",
-      "version": "interest-popularity-v2",
-      "score": 37.79,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 11.79,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -4
-      }
-    },
     {
       "id": "feed-3239994545a4a6bb59733844",
       "version": "interest-popularity-v2",
@@ -8661,6 +8674,17 @@
         "Freshness": 10.41,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-cd359565c35b22f4ab8b816d",
+      "version": "interest-popularity-v2",
+      "score": 19.99,
+      "signals": {
+        "Household or economy-wide impact": 24,
+        "Freshness": 3.99,
+        "Publisher already attempted today": -4,
+        "Country already attempted today": -4
       }
     }
   ]
