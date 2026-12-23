@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-7ca0bbc8e82e8e8d2e4d7648",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu’s re-election critical to sustaining education reforms, Alausa tells students",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T23:34:32+00:00",
+    "collectedAt": "2026-12-23T01:39:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Tinubu’s re-election critical to sustaining education reforms, Alausa tells students",
+        "url": "https://businessday.ng/education/article/tinubus-re-election-critical-to-sustaining-education-reforms-alausa-tells-students/",
+        "date": "2026-12-22",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-19cd941fa93cdaabdd58c1c5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oshiomhole frames 2027 race as a choice between continuity and political risk",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T23:31:42+00:00",
+    "collectedAt": "2026-12-23T01:39:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Oshiomhole frames 2027 race as a choice between continuity and political risk",
+        "url": "https://businessday.ng/politics/article/oshiomhole-frames-2027-race-as-a-choice-between-continuity-and-political-risk/",
+        "date": "2026-12-22",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-fde3b6daffb92ab2a7b048d1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: NECO confirms certificate of Taraba South senatorial candidate Jimkuta",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T23:30:07+00:00",
+    "collectedAt": "2026-12-23T01:39:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: NECO confirms certificate of Taraba South senatorial candidate Jimkuta",
+        "url": "https://businessday.ng/news/legal-business/article/2027-neco-confirms-certificate-of-taraba-south-senatorial-candidate-jimkuta/",
+        "date": "2026-12-22",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-dba60609f5fcafeda1edf7b1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "PSC Redeploys CP Abimbola to Taraba Police Command as Commissioner",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T23:29:40+00:00",
+    "collectedAt": "2026-12-23T01:39:42+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "PSC Redeploys CP Abimbola to Taraba Police Command as Commissioner",
+        "url": "https://businesspost.ng/jobs/psc-redeploys-cp-abimbola-to-taraba-police-command-as-commissioner/",
+        "date": "2026-12-22",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-71cd244590a483af8764a3c6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Immigration deploys additional personnel to Yobe as FG enforces border closure",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T23:25:20+00:00",
+    "collectedAt": "2026-12-23T01:39:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Immigration deploys additional personnel to Yobe as FG enforces border closure",
+        "url": "https://businessday.ng/news-2/article/immigration-deploys-additional-personnel-to-yobe-as-fg-enforces-border-closure/",
+        "date": "2026-12-22",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "feed-58774a55e8e95b02ad99b6ae",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Coscharis wins NAJA’s multiple-brand auto dealer award",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-23",
+    "eventDate": "",
+    "publishedAt": "2026-12-22T23:22:43+00:00",
+    "collectedAt": "2026-12-23T01:39:42+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Coscharis wins NAJA’s multiple-brand auto dealer award",
+        "url": "https://businessday.ng/transport/article/coscharis-wins-najas-multiple-brand-auto-dealer-award/",
+        "date": "2026-12-22",
+        "checked": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "feed-917d95bc868e8ccc32b247ce",
     "kind": "syndicated",
     "status": "published",
@@ -86820,180 +86994,6 @@
         "name": "CNBC Africa",
         "title": "Rwanda hikes rates for fourth time this year with inflation far above target",
         "url": "https://cms.cnbcafrica.com/2026/rwanda-central-bank-hikes-policy-rate-by-75-basis-points/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-4aca979cd76728036b8150a6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Information security audit readiness should be a constant state",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T08:51:26+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Information security audit readiness should be a constant state",
-        "url": "https://www.itweb.co.za/article/information-security-audit-readiness-should-be-a-constant-state/WnxpEv4YwoW7V8XL",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-4c95b5e78165dbde23d9533d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "OTC Securities Exchange Rallies 2.16%",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T08:44:51+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "OTC Securities Exchange Rallies 2.16%",
-        "url": "https://businesspost.ng/economy/otc-securities-exchange-rallies-2-16/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-6d57c79260936ce502205633",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Arsenal earns £198.1 million as Premier League distributes record £3.14bn to clubs",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T08:42:24+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Arsenal earns £198.1 million as Premier League distributes record £3.14bn to clubs",
-        "url": "https://nairametrics.com/2026/11/26/arsenal-earns-198-1-million-as-premier-league-distributes-record-3-14bn-to-clubs/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-0907ddc42f70583973d3484e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Coronation Insurance advances court-sanction scheme at ₦2.88 per share",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T08:41:04+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Coronation Insurance advances court-sanction scheme at ₦2.88 per share",
-        "url": "https://nairametrics.com/2026/11/26/coronation-insurance-advances-court-sanction-scheme-at-%e2%82%a62-88-per-share/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-715368185a6337d346435a54",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "ITWeb Data Insights Summit: Time for data-driven enterprises to execute strategies",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T08:41:00+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "ITWeb Data Insights Summit: Time for data-driven enterprises to execute strategies",
-        "url": "https://www.itweb.co.za/article/itweb-data-insights-summit-time-for-data-driven-enterprises-to-execute-strategies/lwrKx73Y653qmg1o",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-3507b4fa254cdecc5e122aa5",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Foreign Workers Could Save Russia’s Construction Industry",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T08:37:59+00:00",
-    "collectedAt": "2026-11-26T12:12:57+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Foreign Workers Could Save Russia’s Construction Industry",
-        "url": "https://businesspost.ng/world/foreign-workers-could-save-russias-construction-industry/",
         "date": "2026-11-26",
         "checked": "2026-11-26"
       }
