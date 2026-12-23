@@ -2,50 +2,50 @@
   "sources": {
     "nairametrics-com": {
       "feed": "https://nairametrics.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
-      "etag": "W/\"36e92869d6ba54fdfb6549f683204195\"",
-      "lastModified": "Wed, 23 Dec 2026 15:22:23 GMT"
+      "etag": "W/\"b8c8960269f5628636ad034a3fb71a16\"",
+      "lastModified": "Wed, 23 Dec 2026 19:59:22 GMT"
     },
     "businesstech-co-za": {
-      "failures": 83
+      "failures": 84
     },
     "techcentral-co-za": {
       "feed": "https://techcentral.co.za/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
       "etag": "",
       "lastModified": ""
     },
     "techcabal-com": {
       "feed": "https://techcabal.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
-      "etag": "\"f1b21c624d5adb8fe6eeb16bb4edc076\"",
-      "lastModified": "Wed, 23 Dec 2026 14:10:53 GMT"
+      "etag": "\"777c1abe7f9df8e5a3660b772be66840\"",
+      "lastModified": "Wed, 23 Dec 2026 17:06:09 GMT"
     },
     "techpoint-africa": {
-      "failures": 83
+      "failures": 84
     },
     "disruptafrica-com": {
       "feed": "https://disruptafrica.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
-      "etag": "\"9d20310880cf1b662e73c988f354f4c8\"",
-      "lastModified": "Wed, 23 Dec 2026 06:00:30 GMT"
+      "etag": "\"e6d40276821ba3257233832d46c3f2ea\"",
+      "lastModified": "Wed, 23 Dec 2026 19:26:34 GMT"
     },
     "itweb-co-za": {
       "failures": 0,
       "feed": "https://www.itweb.co.za/rss",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "etag": "",
       "lastModified": ""
     },
     "mybroadband-co-za": {
-      "failures": 83
+      "failures": 84
     },
     "dailyinvestor-com": {
-      "failures": 83
+      "failures": 84
     },
     "miningweekly-com": {
       "failures": 4
@@ -55,65 +55,65 @@
     },
     "miningmx-com": {
       "feed": "https://miningmx.com/atom/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
       "etag": "",
-      "lastModified": "Wed, 23 Dec 2026 16:24:04 GMT"
+      "lastModified": "Wed, 23 Dec 2026 21:21:42 GMT"
     },
     "bizcommunity-com": {
       "failures": 0,
       "feed": "https://www.bizcommunity.africa/rss/410/1/ct-1.html",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "etag": "",
-      "lastModified": "Wed, 23 Dec 2026 16:28:18 GMT"
+      "lastModified": "Wed, 23 Dec 2026 21:20:21 GMT"
     },
     "businessday-ng": {
       "feed": "https://businessday.ng/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
-      "etag": "\"efcb7a9b73dcf0409c9299825ed03c34\"",
-      "lastModified": "Wed, 23 Dec 2026 16:23:09 GMT"
+      "etag": "\"9473c0a02f8d96ddd12848055ed5788c\"",
+      "lastModified": "Wed, 23 Dec 2026 21:13:12 GMT"
     },
     "businesspost-ng": {
       "failures": 0,
       "feed": "https://businesspost.ng/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
-      "etag": "\"25321c9832c937e9353d3907660c4d69\"",
-      "lastModified": "Wed, 23 Dec 2026 16:09:42 GMT"
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
+      "etag": "\"0d920995e91defe8d54f754bae32d384\"",
+      "lastModified": "Wed, 23 Dec 2026 16:39:34 GMT"
     },
     "thebrief-com-na": {
-      "failures": 83
+      "failures": 84
     },
     "tanzaniainvest-com": {
       "feed": "https://www.tanzaniainvest.com/feed",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
       "etag": "W/\"79dcfab5974ebb13aacbea8f067563d2\"",
       "lastModified": "Wed, 23 Dec 2026 11:28:29 GMT"
     },
     "kenyanwallstreet-com": {
-      "failures": 83
+      "failures": 84
     },
     "techmoran-com": {
       "feed": "https://techmoran.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
-      "etag": "W/\"2366d65034e4d00e9326c2d1159281bf\"",
-      "lastModified": "Wed, 23 Dec 2026 15:04:48 GMT"
+      "etag": "W/\"5f6713deca58ccf3ab7ba5b73bf599fc\"",
+      "lastModified": "Wed, 23 Dec 2026 20:05:13 GMT"
     },
     "techweez-com": {
       "failures": 5
     },
     "techafricanews-com": {
       "feed": "https://techafricanews.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
       "etag": "\"32a79baef168c6f30ab60d0b62bb421a\"",
       "lastModified": "Tue, 22 Dec 2026 12:06:25 GMT"
     },
     "africaprivateequitynews-com": {
       "feed": "https://africaprivateequitynews.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
       "etag": "\"4486ac9f3ebecbbaf00cde6e49bad928\"",
       "lastModified": "Fri, 01 Dec 2023 13:45:47 GMT"
@@ -121,16 +121,16 @@
     "cnbcafrica-com": {
       "failures": 0,
       "feed": "https://cms.cnbcafrica.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "etag": "\"b6469aa26bdd130871d78220cf205a84\"",
       "lastModified": "Tue, 22 Dec 2026 20:09:00 GMT"
     },
     "dailynewsegypt-com": {
       "feed": "https://dailynewsegypt.com/feed/",
-      "lastSuccess": "2026-12-23T16:28:13+00:00",
+      "lastSuccess": "2026-12-23T21:28:41+00:00",
       "failures": 0,
-      "etag": "\"b795912d12b34a6fd58e58a414a1cf57\"",
-      "lastModified": "Tue, 22 Dec 2026 19:56:14 GMT"
+      "etag": "\"3ca4510d09151d49c26fd3737386d366\"",
+      "lastModified": "Wed, 23 Dec 2026 20:38:58 GMT"
     }
   }
 }
