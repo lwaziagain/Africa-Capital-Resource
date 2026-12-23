@@ -3226,7 +3226,36 @@
     "feed-194c8b88385196c40acd8d67": "outside_freshness_window",
     "feed-b3eccb7c42920f723c9a3ede": "outside_freshness_window",
     "feed-8c20af8a4d24c66d8f120c85": "rejected",
-    "feed-3239994545a4a6bb59733844": "rejected"
+    "feed-3239994545a4a6bb59733844": "rejected",
+    "feed-8045a6978f0e6196042aefb5": "outside_freshness_window",
+    "feed-2e75bd488ab4850b36da6e4d": "outside_freshness_window",
+    "feed-6c3bed36a032ceb465b1c096": "outside_freshness_window",
+    "feed-3d8c1c92ef16f2d18510b931": "outside_freshness_window",
+    "feed-7421a427e33e3755fa057bb2": "outside_freshness_window",
+    "feed-c69c77ea51822560b5808658": "outside_freshness_window",
+    "feed-9a3f4a03212927c6fef5794a": "outside_freshness_window",
+    "feed-65306ba4935bdc34b43a26ba": "outside_freshness_window",
+    "feed-d217e2b3bd60f1c5b90c710f": "outside_freshness_window",
+    "feed-6f196a6a15ec63c2244d301b": "outside_freshness_window",
+    "feed-348cdc683947de9e14989006": "outside_freshness_window",
+    "feed-d2150307df6e8bb934ac0f5e": "outside_freshness_window",
+    "feed-8f88eac1452983ce295fa575": "outside_freshness_window",
+    "feed-854805abad31f7597a746d55": "outside_freshness_window",
+    "feed-e63e08037dc4c9bfe5740ad8": "outside_freshness_window",
+    "feed-ebab6e1a614fe7c7914c6f6d": "outside_freshness_window",
+    "feed-bc447c3721747fc931d3e0a8": "outside_freshness_window",
+    "feed-f788bc3f448483861ff25715": "outside_freshness_window",
+    "feed-7a18273c0add48996ba40145": "outside_freshness_window",
+    "feed-f168d52cf8bffd5464437f0d": "outside_freshness_window",
+    "feed-83ea26c86696bd01fbd51c7d": "outside_freshness_window",
+    "feed-8b82226b29e27fd1c0179f73": "outside_freshness_window",
+    "feed-2586f495327f3760be7ca1c0": "outside_freshness_window",
+    "feed-1e18b3a5a2d0a8b8c8221184": "outside_freshness_window",
+    "feed-d0a58c3061cd9d5c849f8f7d": "outside_freshness_window",
+    "feed-3f3cf6d17032787e09dbd542": "outside_freshness_window",
+    "feed-9e0a031de370f6144cfa3ed2": "outside_freshness_window",
+    "feed-c340c296812a239318fdf91b": "outside_freshness_window",
+    "feed-123d5024b1f305a2bf1ce4e9": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4614,7 +4643,8 @@
     "444868364d5b3871c4c9d6805ca887ac59b8f83feff93c30e882ad08a5ffb759",
     "d156cb3e3ef40ecfb7f4822bb0e61dead2f8e5ff7f491656b596bd69fbd2111f",
     "8c20af8a4d24c66d8f120c85829f3b461ef47ae36e7f5d3dea6b198eb26597c1",
-    "3239994545a4a6bb59733844818ef47cd0f178bab0cf7a57179458af016290e1"
+    "3239994545a4a6bb59733844818ef47cd0f178bab0cf7a57179458af016290e1",
+    "123d5024b1f305a2bf1ce4e9a9c5129272a2be4d8e17d1d2be70760bc2d50591"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8632,6 +8662,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-123d5024b1f305a2bf1ce4e9": {
+      "started_at": "2026-12-23T21:30:11.336539+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "banking",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-123d5024b1f305a2bf1ce4e9",
+        "version": "interest-popularity-v2",
+        "score": 51.39,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Freshness": 11.39,
+          "Topic already attempted today": -6
+        }
+      }
     }
   },
   "last_run": "2026-12-23T16:29:31.990697+00:00",
@@ -8641,25 +8695,38 @@
   "daily_attempts": 6,
   "selection_preview": [
     {
-      "id": "feed-3239994545a4a6bb59733844",
+      "id": "feed-123d5024b1f305a2bf1ce4e9",
       "version": "interest-popularity-v2",
-      "score": 32.18,
+      "score": 51.39,
       "signals": {
         "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
         "Reported concrete development": 10,
-        "Freshness": 10.18,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -2
+        "Freshness": 11.39,
+        "Topic already attempted today": -6
+      }
+    },
+    {
+      "id": "feed-5151fac05c3a3d450e5b5913",
+      "version": "interest-popularity-v2",
+      "score": 30.84,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Reported concrete development": 10,
+        "Freshness": 10.84,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -4
       }
     },
     {
       "id": "feed-10e6be80eec2a1229e3fdcfc",
       "version": "interest-popularity-v2",
-      "score": 30.88,
+      "score": 29.63,
       "signals": {
         "Essential services or productive capacity": 18,
         "Reported concrete development": 10,
-        "Freshness": 10.88,
+        "Freshness": 9.63,
         "Publisher already attempted today": -4,
         "Country already attempted today": -4
       }
@@ -8667,30 +8734,19 @@
     {
       "id": "feed-cc764b9c025a52486f8dd990",
       "version": "interest-popularity-v2",
-      "score": 29.0,
+      "score": 27.75,
       "signals": {
         "Rules affecting businesses or customers": 20,
-        "Freshness": 9.0
-      }
-    },
-    {
-      "id": "feed-87d3ade0df1c95d74a558217",
-      "version": "interest-popularity-v2",
-      "score": 20.41,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 10.41,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -4
+        "Freshness": 7.75
       }
     },
     {
       "id": "feed-cd359565c35b22f4ab8b816d",
       "version": "interest-popularity-v2",
-      "score": 19.99,
+      "score": 18.74,
       "signals": {
         "Household or economy-wide impact": 24,
-        "Freshness": 3.99,
+        "Freshness": 2.74,
         "Publisher already attempted today": -4,
         "Country already attempted today": -4
       }
