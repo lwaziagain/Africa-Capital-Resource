@@ -3152,7 +3152,7 @@
     "feed-2e64a245047a265fd896f759": "rejected",
     "feed-4c721ff7cfabb570a1f130ee": "rejected",
     "feed-939cfa77b950684a94299ec8": "outside_freshness_window",
-    "feed-432949a07749de4562f2a155": "attempted"
+    "feed-432949a07749de4562f2a155": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8359,8 +8359,8 @@
       "source_id": "businesspost-ng",
       "category": "banking",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004516",
       "actual_usd": "0.004516",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8381,7 +8381,8 @@
           "Reported concrete development": 10,
           "Freshness": 9.81
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-22T21:23:59.087650+00:00",
