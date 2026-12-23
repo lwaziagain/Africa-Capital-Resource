@@ -3225,7 +3225,7 @@
     "feed-3034a374c9c472531934bc42": "outside_freshness_window",
     "feed-194c8b88385196c40acd8d67": "outside_freshness_window",
     "feed-b3eccb7c42920f723c9a3ede": "outside_freshness_window",
-    "feed-8c20af8a4d24c66d8f120c85": "attempted"
+    "feed-8c20af8a4d24c66d8f120c85": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8571,8 +8571,8 @@
       "source_id": "businessday-ng",
       "category": "tech",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.006086",
       "actual_usd": "0.006086",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8596,7 +8596,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-23T08:41:10.658573+00:00",
