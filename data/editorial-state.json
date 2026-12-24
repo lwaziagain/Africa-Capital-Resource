@@ -3364,7 +3364,7 @@
     "feed-d4874552475b62f35ef93d9e": "outside_freshness_window",
     "feed-d5641230ba805d39bac67530": "outside_freshness_window",
     "feed-63fd221d2d4ddc74001b5e8b": "rejected",
-    "feed-aa23584fee982f1ea6be6ee4": "attempted"
+    "feed-aa23584fee982f1ea6be6ee4": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -9102,8 +9102,8 @@
       "source_id": "miningmx-com",
       "category": "companies",
       "country": "Namibia",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.00297",
       "actual_usd": "0.00297",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -9125,7 +9125,8 @@
           "Freshness": 10.72,
           "Topic already attempted today": -2
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-24T16:21:55.021290+00:00",
