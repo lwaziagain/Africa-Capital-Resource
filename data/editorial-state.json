@@ -3336,7 +3336,7 @@
     "feed-e159a91bc53c74611f28529b": "outside_freshness_window",
     "feed-e53348a44c35931347de74da": "outside_freshness_window",
     "feed-9c6e7736ef3e9461774879bf": "outside_freshness_window",
-    "feed-39ce569d9dbdcba8e3f3a134": "attempted"
+    "feed-39ce569d9dbdcba8e3f3a134": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8970,8 +8970,8 @@
       "source_id": "businessday-ng",
       "category": "banking",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.017204",
       "actual_usd": "0.017204",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8994,7 +8994,8 @@
           "Publisher already attempted today": -4,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Event date is future or too old for automatic reporting."
     }
   },
   "last_run": "2026-12-24T08:41:32.442680+00:00",
