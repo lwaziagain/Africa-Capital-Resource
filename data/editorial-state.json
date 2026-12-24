@@ -8828,11 +8828,11 @@
       "reason": "Draft contains a long verbatim source passage."
     }
   },
-  "last_run": "2026-12-23T21:30:51.365153+00:00",
+  "last_run": "2026-12-24T01:47:32.467964+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "3.361640",
-  "daily_attempts": 8,
+  "month_accounted_usd": "3.431944",
+  "daily_attempts": 2,
   "selection_preview": [
     {
       "id": "feed-c22b7faf157690a447560a39",
