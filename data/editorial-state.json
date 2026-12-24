@@ -9129,11 +9129,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-24T16:21:55.021290+00:00",
+  "last_run": "2026-12-24T21:27:22.677900+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "3.518878",
-  "daily_attempts": 6,
+  "month_accounted_usd": "3.543304",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-aa23584fee982f1ea6be6ee4",
