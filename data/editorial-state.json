@@ -3336,7 +3336,8 @@
     "feed-e159a91bc53c74611f28529b": "outside_freshness_window",
     "feed-e53348a44c35931347de74da": "outside_freshness_window",
     "feed-9c6e7736ef3e9461774879bf": "outside_freshness_window",
-    "feed-39ce569d9dbdcba8e3f3a134": "rejected"
+    "feed-39ce569d9dbdcba8e3f3a134": "rejected",
+    "feed-fd74e70da49ee22baed8fd81": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4731,7 +4732,8 @@
     "c22b7faf157690a447560a3987bc6269ff5ebb0af9a51f113df64dcd6c61cf04",
     "f7c33928aef2f22189b5484a17f43281405ce2f5317ebe6c42e23e715a00bf33",
     "c5c2c7bed619830cf63642fbfbe4d48b8e2ba2332369bdb5261740c85d6fccb8",
-    "39ce569d9dbdcba8e3f3a134237f3d4776b9b450b65cb6ec108664659c4d764e"
+    "39ce569d9dbdcba8e3f3a134237f3d4776b9b450b65cb6ec108664659c4d764e",
+    "fd74e70da49ee22baed8fd81849636da524dc5be93aa7a122a80edeb96a8850c"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8996,6 +8998,29 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-fd74e70da49ee22baed8fd81": {
+      "started_at": "2026-12-24T16:21:17.919761+00:00",
+      "source_id": "tanzaniainvest-com",
+      "category": "infrastructure",
+      "country": "Tanzania",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-fd74e70da49ee22baed8fd81",
+        "version": "interest-popularity-v2",
+        "score": 39.13,
+        "signals": {
+          "Company performance or market movement": 12,
+          "Explicit African relevance": 18,
+          "Freshness": 11.13,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-24T08:41:32.442680+00:00",
@@ -9004,18 +9029,6 @@
   "month_accounted_usd": "3.467402",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-39ce569d9dbdcba8e3f3a134",
-      "version": "interest-popularity-v2",
-      "score": 39.66,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 11.66,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -4
-      }
-    },
     {
       "id": "feed-fd74e70da49ee22baed8fd81",
       "version": "interest-popularity-v2",
@@ -9056,6 +9069,16 @@
         "Investment, funding or ownership change": 18,
         "Freshness": 10.08,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-cc764b9c025a52486f8dd990",
+      "version": "interest-popularity-v2",
+      "score": 19.04,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Freshness": 3.04,
+        "Publisher already attempted today": -4
       }
     }
   ]
