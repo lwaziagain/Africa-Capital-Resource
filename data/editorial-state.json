@@ -9104,14 +9104,17 @@
       "country": "Namibia",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.00297",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.00297",
+          "input_tokens": 1365,
+          "output_tokens": 24
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-aa23584fee982f1ea6be6ee4",
         "version": "interest-popularity-v2",
