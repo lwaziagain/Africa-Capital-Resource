@@ -3299,7 +3299,7 @@
     "feed-2b1ddeddd54428a546caf3c5": "outside_freshness_window",
     "feed-920b2ddef7f6b7b2e358c21c": "outside_freshness_window",
     "feed-f7c33928aef2f22189b5484a": "rejected",
-    "feed-c5c2c7bed619830cf63642fb": "attempted"
+    "feed-c5c2c7bed619830cf63642fb": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8903,8 +8903,8 @@
       "source_id": "businessday-ng",
       "category": "personal-finance",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.003932",
       "actual_usd": "0.003932",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8924,7 +8924,8 @@
           "Household or economy-wide impact": 24,
           "Freshness": 11.78
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-24T01:47:32.467964+00:00",
