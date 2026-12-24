@@ -1,5 +1,92 @@
 [
   {
+    "id": "feed-c77a541fa47a0d9a90ecdd28",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cristiano Ronaldo scores 992nd goal as Al-Nassr lift Saudi Super Cup",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T21:31:29+00:00",
+    "collectedAt": "2026-12-24T01:45:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Cristiano Ronaldo scores 992nd goal as Al-Nassr lift Saudi Super Cup",
+        "url": "https://businessday.ng/sports/article/cristiano-ronaldo-scores-992nd-goal-as-al-nassr-lift-saudi-super-cup/",
+        "date": "2026-12-23",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-79a3d5584be321b5fad80c3b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira cools to 12-month low of N1,399.94 as liquidity moderates",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T21:23:57+00:00",
+    "collectedAt": "2026-12-24T01:45:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Naira cools to 12-month low of N1,399.94 as liquidity moderates",
+        "url": "https://businessday.ng/business-economy/article/naira-cools-to-12-month-low-of-n1399-94-as-liquidity-moderates/",
+        "date": "2026-12-23",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-a835e4fefa03ef557f8a8583",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NYSC secures N80,000 airfare deal for corps members to improve travel safety",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-23T21:19:34+00:00",
+    "collectedAt": "2026-12-24T01:45:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NYSC secures N80,000 airfare deal for corps members to improve travel safety",
+        "url": "https://businessday.ng/news-2/article/nysc-secures-n80000-airfare-deal-for-corps-members-to-improve-travel-safety/",
+        "date": "2026-12-23",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "feed-f85e50562ec480698b30e081",
     "kind": "syndicated",
     "status": "published",
@@ -86907,93 +86994,6 @@
         "name": "BusinessDay",
         "title": "Opposition coalition to adopt 3 key documents at Monday summit",
         "url": "https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-c8ea21c4000324f9e6bd3202",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "FG moves to tackle export bottlenecks, high trade costs",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T19:51:57+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "FG moves to tackle export bottlenecks, high trade costs",
-        "url": "https://businessday.ng/business-economy/article/fg-moves-to-tackle-export-bottlenecks-high-trade-costs/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-d03787037284d4e38994b4af",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tinubu offers N100 million, three-bedroom flats each to families of Ondo NAF crash victims",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T19:34:47+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Tinubu offers N100 million, three-bedroom flats each to families of Ondo NAF crash victims",
-        "url": "https://nairametrics.com/2026/11/26/tinubu-offers-n100-million-three-bedroom-flats-each-to-families-of-ondo-naf-crash-victims/",
-        "date": "2026-11-26",
-        "checked": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "id": "feed-30d39da8a9818a4574896df0",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Lowest-paid DBS pensioner now earns N58,000 monthly, up from N6,024 – PTAD",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-26",
-    "eventDate": "",
-    "publishedAt": "2026-11-26T19:19:23+00:00",
-    "collectedAt": "2026-11-26T21:51:11+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Lowest-paid DBS pensioner now earns N58,000 monthly, up from N6,024 – PTAD",
-        "url": "https://nairametrics.com/2026/11/26/lowest-paid-dbs-pensioner-now-earns-n58000-monthly-up-from-n6024-ptad/",
         "date": "2026-11-26",
         "checked": "2026-11-26"
       }
