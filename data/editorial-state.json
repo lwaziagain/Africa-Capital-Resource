@@ -3265,7 +3265,7 @@
     "feed-97958bcd50973ab2845fa3af": "outside_freshness_window",
     "feed-ee14717f4052c3b9f0703199": "outside_freshness_window",
     "feed-076d479c96a3a46f8bf0e4d3": "outside_freshness_window",
-    "feed-10e6be80eec2a1229e3fdcfc": "attempted"
+    "feed-10e6be80eec2a1229e3fdcfc": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -8757,8 +8757,8 @@
       "source_id": "nairametrics-com",
       "category": "markets",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.035254",
       "actual_usd": "0.035254",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -8785,7 +8785,8 @@
           "Reported concrete development": 10,
           "Freshness": 8.56
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-23T21:30:51.365153+00:00",
