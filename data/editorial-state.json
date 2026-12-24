@@ -3363,7 +3363,8 @@
     "feed-18aceb4b8a1b25138f56cd90": "outside_freshness_window",
     "feed-d4874552475b62f35ef93d9e": "outside_freshness_window",
     "feed-d5641230ba805d39bac67530": "outside_freshness_window",
-    "feed-63fd221d2d4ddc74001b5e8b": "rejected"
+    "feed-63fd221d2d4ddc74001b5e8b": "rejected",
+    "feed-aa23584fee982f1ea6be6ee4": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4760,7 +4761,8 @@
     "c5c2c7bed619830cf63642fbfbe4d48b8e2ba2332369bdb5261740c85d6fccb8",
     "39ce569d9dbdcba8e3f3a134237f3d4776b9b450b65cb6ec108664659c4d764e",
     "fd74e70da49ee22baed8fd81849636da524dc5be93aa7a122a80edeb96a8850c",
-    "63fd221d2d4ddc74001b5e8b40a7ffcf6f476544d9477f610515b6902c8b487e"
+    "63fd221d2d4ddc74001b5e8b40a7ffcf6f476544d9477f610515b6902c8b487e",
+    "aa23584fee982f1ea6be6ee45baba5c93ca9d3219cc22f452e36c5a6e6b3f059"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9094,6 +9096,29 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-aa23584fee982f1ea6be6ee4": {
+      "started_at": "2026-12-24T21:26:58.259059+00:00",
+      "source_id": "miningmx-com",
+      "category": "companies",
+      "country": "Namibia",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-aa23584fee982f1ea6be6ee4",
+        "version": "interest-popularity-v2",
+        "score": 31.72,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Quantified financial development": 5,
+          "Freshness": 10.72,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-24T16:21:55.021290+00:00",
@@ -9102,18 +9127,6 @@
   "month_accounted_usd": "3.518878",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-63fd221d2d4ddc74001b5e8b",
-      "version": "interest-popularity-v2",
-      "score": 41.62,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Explicit African relevance": 18,
-        "Freshness": 11.62,
-        "Publisher already attempted today": -8,
-        "Country already attempted today": -4
-      }
-    },
     {
       "id": "feed-aa23584fee982f1ea6be6ee4",
       "version": "interest-popularity-v2",
@@ -9155,6 +9168,17 @@
         "Publisher already attempted today": -4,
         "Topic already attempted today": -2,
         "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-cc764b9c025a52486f8dd990",
+      "version": "interest-popularity-v2",
+      "score": 15.76,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Freshness": 1.76,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2
       }
     }
   ]
