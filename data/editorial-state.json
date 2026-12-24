@@ -8928,11 +8928,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-24T01:47:32.467964+00:00",
+  "last_run": "2026-12-24T08:41:32.442680+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "3.431944",
-  "daily_attempts": 2,
+  "month_accounted_usd": "3.467402",
+  "daily_attempts": 4,
   "selection_preview": [
     {
       "id": "feed-c5c2c7bed619830cf63642fb",
