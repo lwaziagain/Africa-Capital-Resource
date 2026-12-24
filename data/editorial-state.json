@@ -3298,7 +3298,8 @@
     "feed-fcf7981d0e268e74cea3b4ab": "outside_freshness_window",
     "feed-2b1ddeddd54428a546caf3c5": "outside_freshness_window",
     "feed-920b2ddef7f6b7b2e358c21c": "outside_freshness_window",
-    "feed-f7c33928aef2f22189b5484a": "rejected"
+    "feed-f7c33928aef2f22189b5484a": "rejected",
+    "feed-c5c2c7bed619830cf63642fb": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4691,7 +4692,8 @@
     "5151fac05c3a3d450e5b5913c3f5eef4d4fcbcfea1a55fbedee6c2a0a6acdb7d",
     "10e6be80eec2a1229e3fdcfcbc1263b81728c1ad94bf79bbe587ef49a59cf015",
     "c22b7faf157690a447560a3987bc6269ff5ebb0af9a51f113df64dcd6c61cf04",
-    "f7c33928aef2f22189b5484a17f43281405ce2f5317ebe6c42e23e715a00bf33"
+    "f7c33928aef2f22189b5484a17f43281405ce2f5317ebe6c42e23e715a00bf33",
+    "c5c2c7bed619830cf63642fbfbe4d48b8e2ba2332369bdb5261740c85d6fccb8"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -8895,6 +8897,27 @@
         }
       },
       "reason": "Draft contains numbers missing from the approved facts."
+    },
+    "feed-c5c2c7bed619830cf63642fb": {
+      "started_at": "2026-12-24T08:41:00.121143+00:00",
+      "source_id": "businessday-ng",
+      "category": "personal-finance",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-c5c2c7bed619830cf63642fb",
+        "version": "interest-popularity-v2",
+        "score": 35.78,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Freshness": 11.78
+        }
+      }
     }
   },
   "last_run": "2026-12-24T01:47:32.467964+00:00",
@@ -8903,16 +8926,6 @@
   "month_accounted_usd": "3.431944",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-f7c33928aef2f22189b5484a",
-      "version": "interest-popularity-v2",
-      "score": 39.5,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Reported concrete development": 10,
-        "Freshness": 11.5
-      }
-    },
     {
       "id": "feed-c5c2c7bed619830cf63642fb",
       "version": "interest-popularity-v2",
@@ -8949,6 +8962,16 @@
         "Investment, funding or ownership change": 18,
         "Freshness": 12.0,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-cc764b9c025a52486f8dd990",
+      "version": "interest-popularity-v2",
+      "score": 20.95,
+      "signals": {
+        "Rules affecting businesses or customers": 20,
+        "Freshness": 4.95,
+        "Publisher already attempted today": -4
       }
     }
   ]
