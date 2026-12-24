@@ -1,5 +1,353 @@
 [
   {
+    "id": "feed-f829fc9f0a7414689460d02a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The UN must be a partner in Africa’s ambitions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T21:12:23+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "cnbcafrica-com",
+    "sources": [
+      {
+        "name": "CNBC Africa",
+        "title": "The UN must be a partner in Africa’s ambitions",
+        "url": "https://cms.cnbcafrica.com/2026/the-un-must-be-a-partner-in-africas-ambitions/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-63fd221d2d4ddc74001b5e8b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Election spending threatens to reverse Nigeria’s inflation gains in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T19:55:56+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Election spending threatens to reverse Nigeria’s inflation gains in 2027",
+        "url": "https://businessday.ng/business-economy/article/election-spending-threatens-to-reverse-nigerias-inflation-gains-in-2027/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-3fea49a4c9ef7b7f370a4031",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Court dismisses ADC suit seeking removal of seven APC governors from INEC list",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T19:47:04+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Court dismisses ADC suit seeking removal of seven APC governors from INEC list",
+        "url": "https://businessday.ng/news/legal-business/article/court-dismisses-adc-suit-seeking-removal-of-seven-apc-governors-from-inec-list-2/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-828037c2ae372cff367a51bb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Abuja’s Kugbo terminal begins 24-hour operations December 27",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T19:42:27+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Abuja’s Kugbo terminal begins 24-hour operations December 27",
+        "url": "https://businessday.ng/news/legal-business/article/abujas-kugbo-terminal-begins-24-hour-operations-december-27/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-b6d2882ee05dc7f9c89d28c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How we processed $10m in cross-border payments in five months – Cyphalet CEO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T19:32:04+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "How we processed $10m in cross-border payments in five months – Cyphalet CEO",
+        "url": "https://businessday.ng/interview/article/how-we-processed-10m-in-cross-border-payments-in-five-months-cyphalet-ceo/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-6101187baf88a9680d3c19b2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s health reforms must be sustained beyond this administration” – Pate",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T19:29:29+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s health reforms must be sustained beyond this administration” – Pate",
+        "url": "https://businessday.ng/interview/article/nigerias-health-reforms-must-be-sustained-beyond-this-administration-pate/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-2a65d3c2298dda153b3e9199",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria Customs board approves 90-day amnesty for vehicle importers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T18:46:00+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria Customs board approves 90-day amnesty for vehicle importers",
+        "url": "https://nairametrics.com/2026/12/24/nigeria-customs-board-approves-90-day-amnesty-for-vehicle-importers/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-6dfc652c1060d4151e1cf845",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian equities gain N6.88 trillion in Christmas Eve rally",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T18:41:19+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian equities gain N6.88 trillion in Christmas Eve rally",
+        "url": "https://nairametrics.com/2026/12/24/nigerian-equities-gain-n6-88-trillion-in-christmas-eve-rally/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-b5d9467df846a8ca34411719",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Multi-Trex incurs N365.20 million in penalties for four financial reporting defaults",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T18:39:24+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Multi-Trex incurs N365.20 million in penalties for four financial reporting defaults",
+        "url": "https://nairametrics.com/2026/12/24/multi-trex-incurs-n365-20-million-in-penalties-for-four-financial-reporting-defaults/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-b64f34f0cba4662ab6dcea26",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Santa rally returns as Nigerian equities cross 50% YTD gain",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T18:05:09+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Santa rally returns as Nigerian equities cross 50% YTD gain",
+        "url": "https://nairametrics.com/2026/12/24/santa-rally-returns-as-nigerian-equities-cross-50-ytd-gain/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-81b3ff9c88127f426cf7f8f4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "MAN projects 4.2% manufacturing growth in 2027, pushes for 19%–20% MPR",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T17:52:07+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "MAN projects 4.2% manufacturing growth in 2027, pushes for 19%–20% MPR",
+        "url": "https://nairametrics.com/2026/12/24/man-projects-4-2-manufacturing-growth-in-2027-pushes-for-19-20-mpr/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-2b91a2eeeb5185cb8ec1bbbd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "EFCC warns Nigerians against naira abuse, money laundering during festive season and elections",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T17:42:49+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "EFCC warns Nigerians against naira abuse, money laundering during festive season and elections",
+        "url": "https://nairametrics.com/2026/12/24/efcc-warns-nigerians-against-naira-abuse-money-laundering-during-festive-season-and-elections/",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
     "id": "feed-aa23584fee982f1ea6be6ee4",
     "kind": "syndicated",
     "status": "published",
@@ -168,6 +516,35 @@
         "name": "ITWeb",
         "title": "Meta ordered to halt smart glasses sales in Netherlands",
         "url": "https://www.itweb.co.za/article/meta-ordered-to-halt-smart-glasses-sales-in-netherlands/GxwQDq1D8AOMlPVo",
+        "date": "2026-12-24",
+        "checked": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "feed-8fcee19f46353242fc86b065",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rigaku Celebrates Its 75th Anniversary",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-24",
+    "eventDate": "",
+    "publishedAt": "2026-12-24T15:00:00+00:00",
+    "collectedAt": "2026-12-24T21:25:45+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "Rigaku Celebrates Its 75th Anniversary",
+        "url": "https://www.itweb.co.za/article/rigaku-celebrates-its-75th-anniversary/wbrpOqg24PnMDLZn",
         "date": "2026-12-24",
         "checked": "2026-12-24"
       }
@@ -86617,383 +86994,6 @@
         "name": "ITWeb",
         "title": "Discovery banks on ‘Superbank’ to run the show",
         "url": "https://www.itweb.co.za/article/discovery-banks-on-superbank-to-run-the-show/wbrpOMg2drD7DLZn",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-fbe37cefa94c0272192455b3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Airtel Africa completes Citi buyback tranche, repurchases 12 million shares",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:15:15+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Airtel Africa completes Citi buyback tranche, repurchases 12 million shares",
-        "url": "https://nairametrics.com/2026/11/27/airtel-africa-completes-citi-buyback-tranche-repurchases-12-million-shares/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-625721cc84e3419f24fe739d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "UN warns famine risks rising as hunger hotspots increase",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:10:15+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "UN warns famine risks rising as hunger hotspots increase",
-        "url": "https://cms.cnbcafrica.com/2026/un-warns-famine-risks-rising-as-hunger-hotspots-increase/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-e3bd5d5a1538d975a73c9b84",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Huawei brings operators, industry partners together at Africa Tech Festival 2026",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:09:50+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Huawei brings operators, industry partners together at Africa Tech Festival 2026",
-        "url": "https://techcentral.co.za/huawei-africa-tech-festival-2026-operators/288804/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-9e16717cfbd9744f1fe33df1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Year-end data health check: Ten questions to ask before 31 December",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:06:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Year-end data health check: Ten questions to ask before 31 December",
-        "url": "https://www.itweb.co.za/article/year-end-data-health-check-ten-questions-to-ask-before-31-december/6GxRKMYQOr3Mb3Wj",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-867dd5a7d33f9e7aa0f78a1d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "When politics enters the workplace: The real cost of uncertainty for SA employers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:05:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "When politics enters the workplace: The real cost of uncertainty for SA employers",
-        "url": "https://www.itweb.co.za/article/when-politics-enters-the-workplace-the-real-cost-of-uncertainty-for-sa-employers/mYZRX79gKExqOgA8",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-72f02efa58dbc5e5a6f4b5b1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Meet Freepaid: The company behind AllNet and SIMcloud",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:04:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Meet Freepaid: The company behind AllNet and SIMcloud",
-        "url": "https://www.itweb.co.za/article/meet-freepaid-the-company-behind-allnet-and-simcloud/lwrKxv3Y6z3Mmg1o",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-0da4be667c51751165509e05",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "iiDENTIFii takes two top honours at inaugural South African AI Awards",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:03:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "iiDENTIFii takes two top honours at inaugural South African AI Awards",
-        "url": "https://www.itweb.co.za/article/iidentifii-takes-two-top-honours-at-inaugural-south-african-ai-awards/j5alr7QAXY67pYQk",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-47c7c74256c1e039fb4c5a44",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "The great consulting compression: How AI is changing what organisations buy from technology partners",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:02:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "The great consulting compression: How AI is changing what organisations buy from technology partners",
-        "url": "https://www.itweb.co.za/article/the-great-consulting-compression-how-ai-is-changing-what-organisations-buy-from-technology-partners/nWJad7bNKrN7bjO1",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-080b326b6d7191bbf3a98cbd",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Governing AI and maintaining data resilience in the public sector",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:01:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Governing AI and maintaining data resilience in the public sector",
-        "url": "https://www.itweb.co.za/article/governing-ai-and-maintaining-data-resilience-in-the-public-sector/dgp45qaBAr6vX9l8",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-7733773437f9483ab9929a99",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s Payaza acquires Ghana’s Seesail to bring commerce tools, finance to Africa’s small businesses",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T09:00:17+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Nigeria’s Payaza acquires Ghana’s Seesail to bring commerce tools, finance to Africa’s small businesses",
-        "url": "https://disruptafrica.com/2026/11/27/nigerias-payaza-acquires-ghanas-seesail-to-bring-commerce-tools-finance-to-africas-small-businesses/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-c9b3fa6fc46aaa6d00098c35",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "What makes a special economic zone work? Lessons from South Africa’s industrial heartland",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T08:57:35+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "What makes a special economic zone work? Lessons from South Africa’s industrial heartland",
-        "url": "https://cms.cnbcafrica.com/2026/what-makes-a-special-economic-zone-work-lessons-from-south-africas-industrial-heartland/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-f068e417ec8700aaacf25527",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kenya and EU Advance Data-Transfer Pact as Digital Investment Plans Expand",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T08:56:09+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Kenya and EU Advance Data-Transfer Pact as Digital Investment Plans Expand",
-        "url": "https://techmoran.com/2026/11/27/kenya-and-eu-advance-data-transfer-pact-as-digital-investment-plans-expand/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-ade6cc0ac59a92626e47670c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Renaissance Africa Expands Vendor Financing Scheme to US$4.3 Billion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T08:52:24+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Renaissance Africa Expands Vendor Financing Scheme to US$4.3 Billion",
-        "url": "https://techafricanews.com/2026/11/27/renaissance-africa-expands-vendor-financing-scheme-to-us4-3-billion/",
         "date": "2026-11-27",
         "checked": "2026-11-27"
       }
