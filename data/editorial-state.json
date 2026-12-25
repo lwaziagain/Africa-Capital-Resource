@@ -3397,7 +3397,8 @@
     "feed-1f2a3b86716ffa10620f62c0": "outside_freshness_window",
     "feed-cc764b9c025a52486f8dd990": "outside_freshness_window",
     "feed-999418df983ad826b06888ea": "outside_freshness_window",
-    "feed-54b6c70a1d6c75afefb000be": "rejected"
+    "feed-54b6c70a1d6c75afefb000be": "rejected",
+    "feed-541c23d0846fb264808c20cf": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4798,7 +4799,8 @@
     "aa23584fee982f1ea6be6ee45baba5c93ca9d3219cc22f452e36c5a6e6b3f059",
     "81b3ff9c88127f426cf7f8f4fed89f2499b70dc2e297d63aa1641c0514ad0ae7",
     "a3bdb185e05102a26862b489227af1f4fddbe28c17d64fbc48d7d2ff57e2e832",
-    "54b6c70a1d6c75afefb000be69d2e8dfdb7d3a45470ee8fdb646faf8dc217429"
+    "54b6c70a1d6c75afefb000be69d2e8dfdb7d3a45470ee8fdb646faf8dc217429",
+    "541c23d0846fb264808c20cf61decf5def36fc2500f9fd66f1be932f4cf7e2d4"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9264,6 +9266,29 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-541c23d0846fb264808c20cf": {
+      "started_at": "2026-12-25T08:53:09.163619+00:00",
+      "source_id": "businesspost-ng",
+      "category": "tech",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-541c23d0846fb264808c20cf",
+        "version": "interest-popularity-v2",
+        "score": 28.17,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Quantified financial development": 5,
+          "Freshness": 7.17,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-25T01:42:50.853957+00:00",
@@ -9273,29 +9298,20 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-54b6c70a1d6c75afefb000be",
-      "version": "interest-popularity-v2",
-      "score": 49.88,
-      "signals": {
-        "Jobs, losses or service disruption": 20,
-        "Explicit African relevance": 18,
-        "Freshness": 11.88
-      }
-    },
-    {
       "id": "feed-541c23d0846fb264808c20cf",
       "version": "interest-popularity-v2",
-      "score": 30.17,
+      "score": 28.17,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Quantified financial development": 5,
-        "Freshness": 7.17
+        "Freshness": 7.17,
+        "Topic already attempted today": -2
       }
     },
     {
       "id": "feed-fa3e82eb17a6cbed6db637fd",
       "version": "interest-popularity-v2",
-      "score": 26.84,
+      "score": 22.84,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Explicit African relevance": 18,
@@ -9303,6 +9319,7 @@
         "Quantified financial development": 5,
         "Freshness": 11.84,
         "Commentary, promotion or general-interest format": -30,
+        "Publisher already attempted today": -4,
         "Topic already attempted today": -4,
         "Country already attempted today": -2
       }
@@ -9310,10 +9327,11 @@
     {
       "id": "feed-7fb788687e89a24005850b5f",
       "version": "interest-popularity-v2",
-      "score": 23.79,
+      "score": 19.79,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 5.79
+        "Freshness": 5.79,
+        "Publisher already attempted today": -4
       }
     },
     {
@@ -9324,6 +9342,16 @@
         "Investment, funding or ownership change": 18,
         "Freshness": 5.95,
         "Publisher already attempted today": -4,
+        "Topic already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-da2171a159c0004430bde71e",
+      "version": "interest-popularity-v2",
+      "score": 14.72,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Freshness": 0.72,
         "Topic already attempted today": -4
       }
     }
