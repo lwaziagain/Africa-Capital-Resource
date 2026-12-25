@@ -9525,11 +9525,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-25T16:28:34.427992+00:00",
+  "last_run": "2026-12-25T21:31:34.748651+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "3.722356",
-  "daily_attempts": 6,
+  "month_accounted_usd": "3.757474",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-dd53cd7e6922d52d4c17c844",
