@@ -3397,7 +3397,7 @@
     "feed-1f2a3b86716ffa10620f62c0": "outside_freshness_window",
     "feed-cc764b9c025a52486f8dd990": "outside_freshness_window",
     "feed-999418df983ad826b06888ea": "outside_freshness_window",
-    "feed-54b6c70a1d6c75afefb000be": "attempted"
+    "feed-54b6c70a1d6c75afefb000be": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -9234,8 +9234,8 @@
       "source_id": "businessday-ng",
       "category": "tech",
       "country": "South Africa",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.037576",
       "actual_usd": "0.037576",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -9262,7 +9262,8 @@
           "Explicit African relevance": 18,
           "Freshness": 11.88
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-25T01:42:50.853957+00:00",
