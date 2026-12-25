@@ -9274,7 +9274,7 @@
       "country": "Pan-African",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.019832",
+      "actual_usd": "0.034696",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -9284,10 +9284,13 @@
           "output_tokens": 1289
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.014864",
+          "input_tokens": 3157,
+          "output_tokens": 855
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-541c23d0846fb264808c20cf",
         "version": "interest-popularity-v2",
