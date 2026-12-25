@@ -9152,9 +9152,12 @@
           "cost_usd": "0.020074",
           "input_tokens": 2147,
           "output_tokens": 1578
+        },
+        "draft": {
+          "status": "reserved"
         }
       },
-      "ambiguous_charge": false,
+      "ambiguous_charge": true,
       "selection": {
         "id": "feed-81b3ff9c88127f426cf7f8f4",
         "version": "interest-popularity-v2",
