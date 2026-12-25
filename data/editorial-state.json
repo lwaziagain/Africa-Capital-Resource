@@ -9346,7 +9346,7 @@
       "country": "Nigeria",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.013316",
+      "actual_usd": "0.026440",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -9356,10 +9356,13 @@
           "output_tokens": 948
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.013124",
+          "input_tokens": 2922,
+          "output_tokens": 728
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-fa3e82eb17a6cbed6db637fd",
         "version": "interest-popularity-v2",
