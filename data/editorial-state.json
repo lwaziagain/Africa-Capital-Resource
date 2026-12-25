@@ -3364,7 +3364,15 @@
     "feed-d4874552475b62f35ef93d9e": "outside_freshness_window",
     "feed-d5641230ba805d39bac67530": "outside_freshness_window",
     "feed-63fd221d2d4ddc74001b5e8b": "rejected",
-    "feed-aa23584fee982f1ea6be6ee4": "rejected"
+    "feed-aa23584fee982f1ea6be6ee4": "rejected",
+    "feed-00d2ef81b1886fc15766cdd4": "outside_freshness_window",
+    "feed-7ca0bbc8e82e8e8d2e4d7648": "outside_freshness_window",
+    "feed-19cd941fa93cdaabdd58c1c5": "outside_freshness_window",
+    "feed-fde3b6daffb92ab2a7b048d1": "outside_freshness_window",
+    "feed-dba60609f5fcafeda1edf7b1": "outside_freshness_window",
+    "feed-71cd244590a483af8764a3c6": "outside_freshness_window",
+    "feed-58774a55e8e95b02ad99b6ae": "outside_freshness_window",
+    "feed-81b3ff9c88127f426cf7f8f4": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4762,7 +4770,8 @@
     "39ce569d9dbdcba8e3f3a134237f3d4776b9b450b65cb6ec108664659c4d764e",
     "fd74e70da49ee22baed8fd81849636da524dc5be93aa7a122a80edeb96a8850c",
     "63fd221d2d4ddc74001b5e8b40a7ffcf6f476544d9477f610515b6902c8b487e",
-    "aa23584fee982f1ea6be6ee45baba5c93ca9d3219cc22f452e36c5a6e6b3f059"
+    "aa23584fee982f1ea6be6ee45baba5c93ca9d3219cc22f452e36c5a6e6b3f059",
+    "81b3ff9c88127f426cf7f8f4fed89f2499b70dc2e297d63aa1641c0514ad0ae7"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9127,6 +9136,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-81b3ff9c88127f426cf7f8f4": {
+      "started_at": "2026-12-25T01:42:19.554722+00:00",
+      "source_id": "nairametrics-com",
+      "category": "companies",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-81b3ff9c88127f426cf7f8f4",
+        "version": "interest-popularity-v2",
+        "score": 28.04,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Freshness": 10.04
+        }
+      }
     }
   },
   "last_run": "2026-12-24T21:27:22.677900+00:00",
@@ -9136,57 +9166,48 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-aa23584fee982f1ea6be6ee4",
+      "id": "feed-81b3ff9c88127f426cf7f8f4",
       "version": "interest-popularity-v2",
-      "score": 31.72,
+      "score": 28.04,
       "signals": {
-        "Investment, funding or ownership change": 18,
-        "Quantified financial development": 5,
-        "Freshness": 10.72,
-        "Topic already attempted today": -2
+        "Essential services or productive capacity": 18,
+        "Freshness": 10.04
       }
     },
     {
       "id": "feed-a3bdb185e05102a26862b489",
       "version": "interest-popularity-v2",
-      "score": 26.8,
+      "score": 27.74,
       "signals": {
         "Jobs, losses or service disruption": 20,
-        "Freshness": 8.8,
-        "Topic already attempted today": -2
+        "Freshness": 7.74
       }
     },
     {
       "id": "feed-dd53cd7e6922d52d4c17c844",
       "version": "interest-popularity-v2",
-      "score": 24.8,
+      "score": 25.74,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 8.8,
-        "Topic already attempted today": -2
+        "Freshness": 7.74
       }
     },
     {
-      "id": "feed-81b3ff9c88127f426cf7f8f4",
+      "id": "feed-7fb788687e89a24005850b5f",
       "version": "interest-popularity-v2",
-      "score": 19.1,
+      "score": 25.59,
       "signals": {
-        "Essential services or productive capacity": 18,
-        "Freshness": 11.1,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -4
+        "Investment, funding or ownership change": 18,
+        "Freshness": 7.59
       }
     },
     {
       "id": "feed-cc764b9c025a52486f8dd990",
       "version": "interest-popularity-v2",
-      "score": 15.76,
+      "score": 20.7,
       "signals": {
         "Rules affecting businesses or customers": 20,
-        "Freshness": 1.76,
-        "Publisher already attempted today": -4,
-        "Topic already attempted today": -2
+        "Freshness": 0.7
       }
     }
   ]
