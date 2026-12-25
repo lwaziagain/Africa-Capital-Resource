@@ -3398,7 +3398,7 @@
     "feed-cc764b9c025a52486f8dd990": "outside_freshness_window",
     "feed-999418df983ad826b06888ea": "outside_freshness_window",
     "feed-54b6c70a1d6c75afefb000be": "rejected",
-    "feed-541c23d0846fb264808c20cf": "attempted"
+    "feed-541c23d0846fb264808c20cf": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -9272,8 +9272,8 @@
       "source_id": "businesspost-ng",
       "category": "tech",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.034696",
       "actual_usd": "0.034696",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -9301,7 +9301,8 @@
           "Freshness": 7.17,
           "Topic already attempted today": -2
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-25T01:42:50.853957+00:00",
