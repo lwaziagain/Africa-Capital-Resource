@@ -9144,14 +9144,17 @@
       "country": "Nigeria",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.020074",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.020074",
+          "input_tokens": 2147,
+          "output_tokens": 1578
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-81b3ff9c88127f426cf7f8f4",
         "version": "interest-popularity-v2",
