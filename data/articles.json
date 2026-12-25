@@ -1,5 +1,150 @@
 [
   {
+    "id": "feed-f7c024d767d17eb5ac22ca12",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian Manufacturers Advocate 19% Interest Rate, Dedicated FX Window",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T19:30:58+00:00",
+    "collectedAt": "2026-12-25T21:29:44+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigerian Manufacturers Advocate 19% Interest Rate, Dedicated FX Window",
+        "url": "https://businesspost.ng/economy/nigerian-manufacturers-advocate-19-interest-rate-dedicated-fx-window/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-bfff2e9cdd4134fec75d2cfd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu mourns victims of Calabar stampede as palliatives distribution turns deadly",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T18:07:30+00:00",
+    "collectedAt": "2026-12-25T21:29:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Tinubu mourns victims of Calabar stampede as palliatives distribution turns deadly",
+        "url": "https://businessday.ng/politics/article/tinubu-mourns-victims-of-calabar-stampede-as-palliatives-distribution-turns-deadly/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-45918d885537d9b601d566d7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Christmas holiday: Nigerian box office ticket sales hit N2 billion in 7 days",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T18:01:18+00:00",
+    "collectedAt": "2026-12-25T21:29:44+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Christmas holiday: Nigerian box office ticket sales hit N2 billion in 7 days",
+        "url": "https://nairametrics.com/2026/12/25/christmas-holiday-nigerian-box-office-ticket-sales-hit-n2-billion-in-7-days/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-a9583a21feec400c54b7deba",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Security operatives repel Christmas eve attack in Plateau, Mutfwang says",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T17:56:14+00:00",
+    "collectedAt": "2026-12-25T21:29:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Security operatives repel Christmas eve attack in Plateau, Mutfwang says",
+        "url": "https://businessday.ng/politics/article/security-operatives-repel-christmas-eve-attack-in-plateau-mutfwang-says/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-91d0eec8c1aef8280ff2dabf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oladoyin Suzan: Building a new standard for contemporary interior design through IIVOV Design",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T16:41:23+00:00",
+    "collectedAt": "2026-12-25T21:29:44+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Oladoyin Suzan: Building a new standard for contemporary interior design through IIVOV Design",
+        "url": "https://businessday.ng/jobs-human-capital/article/oladoyin-suzan-building-a-new-standard-for-contemporary-interior-design-through-iivov-design/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "feed-ff8a09c9219218c041902fd5",
     "kind": "syndicated",
     "status": "published",
@@ -86849,151 +86994,6 @@
         "name": "Business Post Nigeria",
         "title": "Nigeria’s Petrol, LPG Reserves Below 30-Day Security Benchmark",
         "url": "https://businesspost.ng/general/nigerias-petrol-lpg-reserves-below-30-day-security-benchmark/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-8daa3569c79215baee66996d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Is online betting legal in South Africa? How to check a betting site is licensed",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T13:30:00+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Is online betting legal in South Africa? How to check a betting site is licensed",
-        "url": "https://nairametrics.com/2026/11/27/is-online-betting-legal-in-south-africa-how-to-check-a-betting-site-is-licensed/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-708b218c61c4fbc93d18d4a7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NGX Confirms Listing of Dangote Refinery Shares December 1",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T13:28:21+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "NGX Confirms Listing of Dangote Refinery Shares December 1",
-        "url": "https://businesspost.ng/economy/ngx-confirms-listing-of-dangote-refinery-shares-december-1/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-4bd2a8bbd647fd36c9ca0a53",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Telkom Awards R1.15 Million to South African Entrepreneurs at Innovation Awards",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T13:24:52+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Telkom Awards R1.15 Million to South African Entrepreneurs at Innovation Awards",
-        "url": "https://techafricanews.com/2026/11/27/telkom-awards-r1-15-million-south-african-entrepreneurs/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-4d528034dbf2756aa46b5467",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Payaza repays N88.94 billion commercial paper debt amid African expansion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T13:21:36+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Payaza repays N88.94 billion commercial paper debt amid African expansion",
-        "url": "https://nairametrics.com/2026/11/27/payaza-repays-n88-94-billion-commercial-paper-debt-amid-african-expansion/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-26f8bc662a525d5ced877d5a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South Africa’s Takealot sees first profitable half-year as sustainable",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T13:21:06+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "South Africa’s Takealot sees first profitable half-year as sustainable",
-        "url": "https://cms.cnbcafrica.com/2026/south-africas-takealot-sees-first-profitable-half-year-as-sustainable/",
         "date": "2026-11-27",
         "checked": "2026-11-27"
       }
