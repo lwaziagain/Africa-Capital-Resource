@@ -3466,7 +3466,7 @@
     "feed-280a309140c764d4545f8504": "outside_freshness_window",
     "feed-cc851020a7c173d075bb21b5": "outside_freshness_window",
     "feed-f7c024d767d17eb5ac22ca12": "rejected",
-    "feed-dd53cd7e6922d52d4c17c844": "attempted"
+    "feed-dd53cd7e6922d52d4c17c844": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -9498,8 +9498,8 @@
       "source_id": "miningmx-com",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.003896",
       "actual_usd": "0.003896",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -9521,7 +9521,8 @@
           "Publisher already attempted today": -4,
           "Topic already attempted today": -6
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-25T16:28:34.427992+00:00",
