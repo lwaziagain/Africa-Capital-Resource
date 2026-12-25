@@ -1,5 +1,643 @@
 [
   {
+    "id": "feed-ff8a09c9219218c041902fd5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How much it costs to furnish a 2-bedroom apartment in Lagos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T15:38:34+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "How much it costs to furnish a 2-bedroom apartment in Lagos",
+        "url": "https://nairametrics.com/2026/12/25/how-much-it-costs-to-furnish-a-2-bedroom-apartment-in-lagos/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-ebc3587badc2cbcdbfe4abce",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Eleven Abuja infrastructure projects set for commissioning from December 29",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T15:34:45+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Eleven Abuja infrastructure projects set for commissioning from December 29",
+        "url": "https://businessday.ng/news-2/article/eleven-abuja-infrastructure-projects-set-for-commissioning-from-december-29/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-40f1c902925a881732c3e7be",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "19 Killed, 12 Injured in Calabar Christmas Day Stampede",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T15:30:35+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "19 Killed, 12 Injured in Calabar Christmas Day Stampede",
+        "url": "https://businesspost.ng/general/19-killed-12-injured-in-calabar-christmas-day-stampede/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-228246c5d7b48ead3d723264",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ogun 1 Customs Generates N1.1bn in 2026, Seizes N14.07bn Contraband",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T15:27:07+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Ogun 1 Customs Generates N1.1bn in 2026, Seizes N14.07bn Contraband",
+        "url": "https://businesspost.ng/general/ogun-1-customs-generates-n1-1bn-in-2026-seizes-n14-07bn-contraband/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-a271bfa50ba3a154e19f68a2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Manufacturers back Dangote’s $150bn vision as test for local industry",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T15:14:09+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Manufacturers back Dangote’s $150bn vision as test for local industry",
+        "url": "https://businessday.ng/real-sector/article/manufacturers-back-dangotes-150bn-vision-as-test-for-local-industry/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-04cbe27e75c0434450e8c42a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu to Commission 11 FCT Projects From December 29 to January 13",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T15:04:50+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Tinubu to Commission 11 FCT Projects From December 29 to January 13",
+        "url": "https://businesspost.ng/general/tinubu-to-commission-11-fct-projects-from-december-29-to-january-13/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-205b3263a66c663fbbaedd3f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian Exchange Rises 3.12% as Dangote Cement, GTCO, Others Top Gainers’ Chart",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:59:27+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigerian Exchange Rises 3.12% as Dangote Cement, GTCO, Others Top Gainers’ Chart",
+        "url": "https://businesspost.ng/economy/nigerian-exchange-rises-3-12-as-dangote-cement-gtco-others-top-gainers-chart/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-02f1ec0e1bc8c7baed46b2ed",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Christmas 2026: Top Nigerian resorts, holiday destinations and how much they cost",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:46:48+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Christmas 2026: Top Nigerian resorts, holiday destinations and how much they cost",
+        "url": "https://nairametrics.com/2026/12/25/christmas-2026-top-nigerian-resorts-holiday-destinations-and-how-much-they-cost/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-aa6096e91de3ddbceb11aa96",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "These 10 companies shut down, exited Nigeria or faced receivership in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:30:07+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "These 10 companies shut down, exited Nigeria or faced receivership in 2026",
+        "url": "https://nairametrics.com/2026/12/25/these-10-companies-shut-down-exited-nigeria-or-faced-receivership-in-2026/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-91d48c1fa7b2d1795413f848",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Acorn Petroleum, MRS Oil, Food Concepts Lift NASD by 0.41%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:25:33+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Acorn Petroleum, MRS Oil, Food Concepts Lift NASD by 0.41%",
+        "url": "https://businesspost.ng/economy/acorn-petroleum-mrs-oil-food-concepts-lift-nasd-by-0-41/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-bbee6ac5f41d8ed918df3dc2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tetracore appoints Abiola Williams group CTO to drive digital push",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:23:15+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Tetracore appoints Abiola Williams group CTO to drive digital push",
+        "url": "https://businessday.ng/personality/article/tetracore-appoints-abiola-williams-group-cto-to-drive-digital-push/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-027111aa9907b3ae7c1845ac",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s 2027 Election and Dangerous Business of Buying Global Legitimacy",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:18:25+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigeria’s 2027 Election and Dangerous Business of Buying Global Legitimacy",
+        "url": "https://businesspost.ng/featureoped/nigerias-2027-election-and-dangerous-business-of-buying-global-legitimacy/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-28fb352a53ca4bed1b499c23",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "It’s time to rebrand Nigeria’s REA from “Rural” to “Renewable” electrification",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:12:38+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "It’s time to rebrand Nigeria’s REA from “Rural” to “Renewable” electrification",
+        "url": "https://nairametrics.com/2026/12/25/its-time-to-rebrand-nigerias-rea-from-rural-to-renewable-electrification/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-88b371708ee9476264923f1a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ex-Nigeria international Sone Aluko gets Premier League coaching job at Ipswich Town",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:07:29+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Ex-Nigeria international Sone Aluko gets Premier League coaching job at Ipswich Town",
+        "url": "https://businessday.ng/sports/article/ex-nigeria-international-sone-aluko-gets-premier-league-coaching-job-at-ipswich-town/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-e09b7a031392bb5c2ede52d7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:07:11+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading",
+        "url": "https://businesspost.ng/economy/naira-appreciates-to-n1397-1-in-christmas-eve-trading/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-ba8f7eb0a12f4fc4eb9a8c12",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Four ways Nigeria outperformed other African economies in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T14:04:12+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Four ways Nigeria outperformed other African economies in 2026",
+        "url": "https://businessday.ng/africa/article/four-ways-nigeria-outperformed-african-economies-in-2026/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-40080b58bd7e9cfba64c2414",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Crude Oil Prices Mixed as Iran Fears Ease",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T13:52:46+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Crude Oil Prices Mixed as Iran Fears Ease",
+        "url": "https://businesspost.ng/economy/crude-oil-prices-mixed-as-iran-fears-ease/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-4a358462fd9d5186bedbe76f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu approves commissioning of additional infrastructure projects across FCT",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "infrastructure",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T13:52:17+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu approves commissioning of additional infrastructure projects across FCT",
+        "url": "https://nairametrics.com/2026/12/25/tinubu-approves-commissioning-of-additional-infrastructure-projects-across-fct/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-7c05b2961060612814e6a9c9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Christmas Day stampede at Calabar rice distribution leaves 19 dead, 12 injured",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T13:48:05+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Christmas Day stampede at Calabar rice distribution leaves 19 dead, 12 injured",
+        "url": "https://nairametrics.com/2026/12/25/christmas-day-stampede-at-calabar-rice-distribution-leaves-19-dead-12-injured/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-6870c7e57ec60676b76e79d1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T11:54:22+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
+        "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-47dd9068a4a791cc9535d4f6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BottleKing rolls out free drinks delivery in Lagos, adds gift orders and a party planner for December",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T10:27:21+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "BottleKing rolls out free drinks delivery in Lagos, adds gift orders and a party planner for December",
+        "url": "https://nairametrics.com/2026/12/25/bottleking-free-drinks-delivery-lagos-december/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "feed-9bf38454a5d0204c46bcd1a3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NGX flags 10 companies over free-float deficiencies, UPDC and Multi-Trex lowest",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-25",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T10:06:44+00:00",
+    "collectedAt": "2026-12-25T16:26:48+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "NGX flags 10 companies over free-float deficiencies, UPDC and Multi-Trex lowest",
+        "url": "https://nairametrics.com/2026/12/25/ngx-flags-10-companies-over-free-float-deficiencies-updc-and-multi-trex-lowest/",
+        "date": "2026-12-25",
+        "checked": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "feed-cf023e36528735f6876c5f0c",
     "kind": "syndicated",
     "status": "published",
@@ -86356,644 +86994,6 @@
         "name": "CNBC Africa",
         "title": "South Africa’s Takealot sees first profitable half-year as sustainable",
         "url": "https://cms.cnbcafrica.com/2026/south-africas-takealot-sees-first-profitable-half-year-as-sustainable/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-4ac374a654d301407a448332",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Fuel subsidy: Here’s where Nigeria’s major Presidential candidates stand ahead of 2027",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:43:56+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Fuel subsidy: Here’s where Nigeria’s major Presidential candidates stand ahead of 2027",
-        "url": "https://nairametrics.com/2026/11/27/fuel-subsidy-heres-where-nigerias-major-presidential-candidates-stand-ahead-of-2027/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-e5bbda1d5e1b5fb580a2f68a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "SABC+ positioned as future money-maker",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:43:41+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "SABC+ positioned as future money-maker",
-        "url": "https://www.itweb.co.za/article/sabc-positioned-as-future-money-maker/JN1gPvOAR5oMjL6m",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-af9d09599d71a62cc1cfc689",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dangote Refinery eyes Africa’s biggest stock market secondary listing in expansion move",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:35:45+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Dangote Refinery eyes Africa’s biggest stock market secondary listing in expansion move",
-        "url": "https://businessday.ng/companies/article/dangote-refinery-eyes-africas-biggest-stock-market-secondary-listing-in-expansion-move/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-cc39d74df065dde54d866764",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South African retailer SPAR flags up to 50% drop in annual earnings",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:31:45+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "South African retailer SPAR flags up to 50% drop in annual earnings",
-        "url": "https://cms.cnbcafrica.com/2026/south-african-retailer-spar-flags-up-to-50-drop-in-annual-earnings/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-6184fac83c7c081a80743d3a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Côte d’Ivoire Partners EBRD to Advance National AI Strategy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:23:12+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Côte d’Ivoire Partners EBRD to Advance National AI Strategy",
-        "url": "https://techafricanews.com/2026/11/27/cote-divoire-partners-ebrd-to-advance-national-ai-strategy/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-fce6a63dd167a94690e36733",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Coca-Cola HBC completes $2.6 billion acquisition of African bottler CCBA",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:18:21+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Coca-Cola HBC completes $2.6 billion acquisition of African bottler CCBA",
-        "url": "https://nairametrics.com/2026/11/27/coca-cola-hbc-completes-2-6-billion-acquisition-of-african-bottler-ccba/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-aeba662fc10105092d8f966b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Payaza Enters Kenya After Repaying Sh8.5 Billion to Nigerian Investors",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:17:42+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Payaza Enters Kenya After Repaying Sh8.5 Billion to Nigerian Investors",
-        "url": "https://techmoran.com/2026/11/27/payaza-enters-kenya-after-repaying-sh8-5-billion-to-nigerian-investors/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-612cbf24ffd67ceb7e5bd861",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kano govt denies Yusuf’s role in EFCC probe of Kwankwaso",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:14:32+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Kano govt denies Yusuf’s role in EFCC probe of Kwankwaso",
-        "url": "https://businessday.ng/politics/article/kano-govt-denies-yusufs-role-in-efcc-probe-of-kwankwaso/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-82bfca0b67c2cbc8cbf507b1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Infracredit’s Guarantee supports GPC Energy’s issuance of N27.5b 10-Year Series 1 Senior Guaranteed Fixed Rate Infrastructure Bonds",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:06:49+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Infracredit’s Guarantee supports GPC Energy’s issuance of N27.5b 10-Year Series 1 Senior Guaranteed Fixed Rate Infrastructure Bonds",
-        "url": "https://nairametrics.com/2026/11/27/infracredits-guarantee-supports-gpc-energys-issuance-of-n27-5b-10-year-series-1-senior-guaranteed-fixed-rate-infrastructure-bonds/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-7e07360ce6f12a548d8becaa",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Shop, Style, Glow: FirstBank unveils Discovery, where SME creativity meets commerce",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:03:51+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Shop, Style, Glow: FirstBank unveils Discovery, where SME creativity meets commerce",
-        "url": "https://nairametrics.com/2026/11/27/shop-style-glow-firstbank-unveils-discovery-where-sme-creativity-meets-commerce/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-14cb20a9dd78c38acd0fdcea",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria strengthens public sector data governance with Meta partnership",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:03:03+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Nigeria strengthens public sector data governance with Meta partnership",
-        "url": "https://businessday.ng/news/article/nigeria-strengthens-public-sector-data-governance-with-meta-partnership/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-915881d674e907ef405f0b33",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "50,000 Young Nigerians undergo digital and creative skills training under iDICE in the North-West",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:00:51+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "50,000 Young Nigerians undergo digital and creative skills training under iDICE in the North-West",
-        "url": "https://nairametrics.com/2026/11/27/50000-young-nigerians-undergo-digital-and-creative-skills-training-under-idice-in-the-north-west/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-08b483745ccd20889b5255a0",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Top five DisCos with highest metering rate in October",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T12:00:31+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Top five DisCos with highest metering rate in October",
-        "url": "https://businessday.ng/energy/article/top-five-discos-with-highest-metering-rate-in-october/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-fff79b57e0ab3735a845de99",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AFRINIC shapes Africa's connectivity blueprint in Cape Town",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:55:03+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "AFRINIC shapes Africa's connectivity blueprint in Cape Town",
-        "url": "https://www.itweb.co.za/article/afrinic-shapes-africas-connectivity-blueprint-in-cape-town/P3gQ2MGAVgavnRD1",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-321e2ee5d5213c291d2ae267",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Airtel Africa launches fresh buyback with Barclays, targets 1% of share capital",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:51:20+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Airtel Africa launches fresh buyback with Barclays, targets 1% of share capital",
-        "url": "https://nairametrics.com/2026/11/27/airtel-africa-launches-fresh-buyback-with-barclays-targets-1-of-share-capital/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-8531ee2c48ec2955b2d38248",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Oando targets N203.8bn rights issue to fund upstream expansion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:49:09+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Oando targets N203.8bn rights issue to fund upstream expansion",
-        "url": "https://businessday.ng/companies/article/oando-targets-n203-8bn-rights-issue-to-fund-upstream-expansion/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-7a229c05a1599e952f8e2b3a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "ITWeb TV: AI-enabled fraud targets South African retirees",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:48:22+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "ITWeb TV: AI-enabled fraud targets South African retirees",
-        "url": "https://www.itweb.co.za/article/itweb-tv-ai-enabled-fraud-targets-south-african-retirees/Gb3Bw7WaGrpq2k6V",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-5ae04a0d99d22ec449473bff",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Black Friday frenzy tests SA’s e-tailers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:26:47+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Black Friday frenzy tests SA’s e-tailers",
-        "url": "https://www.itweb.co.za/article/black-friday-frenzy-tests-sas-e-tailers/raYAyMorm187J38N",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-9291d51f1040b160797a8452",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Supercoin’s Gideon Greaves sees a business in moving money without dollars",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:14:31+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techcabal-com",
-    "sources": [
-      {
-        "name": "TechCabal",
-        "title": "Supercoin’s Gideon Greaves sees a business in moving money without dollars",
-        "url": "https://techcabal.com/2026/11/27/supercoin-gideon-greaves-payment-strategy/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-c0a7a0e0a4906fcb5385d639",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "stc Bahrain Completes Nationwide Cybersecurity and AI Awareness Sessions for Schools",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:00:52+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "stc Bahrain Completes Nationwide Cybersecurity and AI Awareness Sessions for Schools",
-        "url": "https://techafricanews.com/2026/11/27/stc-bahrains-completes-nationwide-cybersecurity-ai-awareness-sessions-for-schools/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-6b83bf8c5943e90d95519e5e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "FG Clears 13-Year Pension Backlog",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "personal-finance",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T11:00:01+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "FG Clears 13-Year Pension Backlog",
-        "url": "https://businesspost.ng/general/fg-clears-13-year-pension-backlog/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-2fcf2164ebedb915fe11f8ca",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Sanwo-Olu cancels November environmental sanitation exercise over INEC mock polls",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T10:49:10+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Sanwo-Olu cancels November environmental sanitation exercise over INEC mock polls",
-        "url": "https://nairametrics.com/2026/11/27/sanwo-olu-cancels-november-environmental-sanitation-exercise-over-inec-mock-polls/",
         "date": "2026-11-27",
         "checked": "2026-11-27"
       }
