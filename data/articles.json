@@ -1,5 +1,34 @@
 [
   {
+    "id": "feed-9bc597221d26fbb5ca718b9c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Calabar rice stampede: Police grill senator as 19 feared dead",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-25T21:50:26+00:00",
+    "collectedAt": "2026-12-26T01:34:32+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Calabar rice stampede: Police grill senator as 19 feared dead",
+        "url": "https://businessday.ng/news-2/article/calabar-rice-stampede-police-grill-senator-as-19-feared-dead/",
+        "date": "2026-12-25",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "feed-f7c024d767d17eb5ac22ca12",
     "kind": "syndicated",
     "status": "published",
@@ -86966,35 +86995,6 @@
         "title": "Petra Diamonds CEO resigns amid fight for survival",
         "url": "https://miningmx.com/news/2026-11-25-petra-diamonds-ceo-resigns-amid-fight-for-survival",
         "date": "",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-da7a0a7da6da2c0b4901456c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s Petrol, LPG Reserves Below 30-Day Security Benchmark",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T13:33:17+00:00",
-    "collectedAt": "2026-11-27T13:43:42+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Nigeria’s Petrol, LPG Reserves Below 30-Day Security Benchmark",
-        "url": "https://businesspost.ng/general/nigerias-petrol-lpg-reserves-below-30-day-security-benchmark/",
-        "date": "2026-11-27",
         "checked": "2026-11-27"
       }
     ]
