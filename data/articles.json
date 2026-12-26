@@ -1,5 +1,556 @@
 [
   {
+    "id": "feed-d0f33e190480ef6ef51f275e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Cairo condemns Lake Chad attack that killed 56 Chadian soldiers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:43:45+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Cairo condemns Lake Chad attack that killed 56 Chadian soldiers",
+        "url": "https://dailynewsegypt.com/2026/12/26/cairo-condemns-lake-chad-attack-that-killed-56-chadian-soldiers/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-3065288e52bc84785420720e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ADC accuses APC of plotting Atiku’s exclusion, challenges Tinubu to face him in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:38:56+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "ADC accuses APC of plotting Atiku’s exclusion, challenges Tinubu to face him in 2027",
+        "url": "https://businessday.ng/politics/article/adc-accuses-apc-of-plotting-atikus-exclusion-challenges-tinubu-to-face-him-in-2027/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-119ce6de51e350d1123da1c1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AXA Mansard, DSVA partner to tackle child abuse through awareness campaign",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:34:37+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "AXA Mansard, DSVA partner to tackle child abuse through awareness campaign",
+        "url": "https://businessday.ng/life/article/axa-mansard-dsva-partner-to-tackle-child-abuse-through-awareness-campaign/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-c75e5846a7e874f2b35ee030",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Parliament to discuss new customs facilitation measures within days: Finance minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:32:36+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Parliament to discuss new customs facilitation measures within days: Finance minister",
+        "url": "https://dailynewsegypt.com/2026/12/26/parliament-to-discuss-new-customs-facilitation-measures-within-days-finance-minister/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-1c0fb160e107bd3ffa36a80e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lasaco Assurance strengthens bond with communities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:31:32+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Lasaco Assurance strengthens bond with communities",
+        "url": "https://businessday.ng/life/article/lasaco-assurance-strengthens-bond-with-communities/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-70cb8dde0868a0c0234e6556",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Issa calls for closer business-university ties to lift productivity and jobs",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:27:45+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Issa calls for closer business-university ties to lift productivity and jobs",
+        "url": "https://dailynewsegypt.com/2026/12/26/issa-calls-for-closer-business-university-ties-to-lift-productivity-and-jobs/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-1580c42b258ad924c476a53b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Abdelatty orders consular support for family of Egyptian killed in Riyadh attack",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:23:47+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Abdelatty orders consular support for family of Egyptian killed in Riyadh attack",
+        "url": "https://dailynewsegypt.com/2026/12/26/abdelatty-orders-consular-support-for-family-of-egyptian-killed-in-riyadh-attack/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-1d4d0c9f95a7b5a3eb0fc79a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Energy expert welcomes $1.65bn Indorama Methanol deal but demands for EIA report",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:21:39+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Energy expert welcomes $1.65bn Indorama Methanol deal but demands for EIA report",
+        "url": "https://businessday.ng/life/article/energy-expert-welcomes-1-65bn-indorama-methanol-deal-but-demands-for-eia-report/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-3bb5df67573179a9db2fb88a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Finance ministry taps Bibliotheca Alexandrina to document fiscal history ahead of museum opening",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:12:23+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Finance ministry taps Bibliotheca Alexandrina to document fiscal history ahead of museum opening",
+        "url": "https://dailynewsegypt.com/2026/12/26/finance-ministry-taps-bibliotheca-alexandrina-to-document-fiscal-history-ahead-of-museum-opening/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-f3ac8518be76f5094177796b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt establishes intellectual property unit to protect museums, archaeological sites",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T18:01:06+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt establishes intellectual property unit to protect museums, archaeological sites",
+        "url": "https://dailynewsegypt.com/2026/12/26/egypt-establishes-intellectual-property-unit-to-protect-museums-archaeological-sites/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-343b563b787b2797308807bf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T17:12:02+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion",
+        "url": "https://dailynewsegypt.com/2026/12/26/gold-prices-in-egypt-fall-egp-180-in-one-week-gold-bullion/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-4e1b8e6b273082a5a371b44c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBE to offer $750m in dollar-denominated T-bills",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T17:08:30+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "CBE to offer $750m in dollar-denominated T-bills",
+        "url": "https://dailynewsegypt.com/2026/12/26/cbe-to-offer-750m-in-dollar-denominated-t-bills/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-15f83879a3ebfd296366e069",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How Savannah Energy is turning energy investment into economic value across Africa",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T17:07:53+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "How Savannah Energy is turning energy investment into economic value across Africa",
+        "url": "https://businessday.ng/life/article/how-savannah-energy-is-turning-energy-investment-into-economic-value-across-africa/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-c6e60d95ac987552799e7abb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FRA reviews developments in consumer finance, microfinance activities",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T17:04:36+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "FRA reviews developments in consumer finance, microfinance activities",
+        "url": "https://dailynewsegypt.com/2026/12/26/fra-reviews-developments-in-consumer-finance-microfinance-activities/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-bc34107d83df88c384b3ca6d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "HDB targets stronger SME financing in Assiut: Deputy CEO",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T16:58:21+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "HDB targets stronger SME financing in Assiut: Deputy CEO",
+        "url": "https://dailynewsegypt.com/2026/12/26/hdb-targets-stronger-sme-financing-in-assiut-deputy-ceo/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-5f6fc1ebfc0a0b9e7f943bd9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Plinko Fever Hits Easybet: Inside the Big Wins",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T15:59:11+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Plinko Fever Hits Easybet: Inside the Big Wins",
+        "url": "https://businesspost.ng/sports/plinko-fever-hits-easybet-inside-the-big-wins/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-1f22d8516036f1eb70987221",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Premier League Festive Fixtures Bring Big Clashes Live on DStv, GOtv",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T15:51:34+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Premier League Festive Fixtures Bring Big Clashes Live on DStv, GOtv",
+        "url": "https://businesspost.ng/sports/premier-league-festive-fixtures-bring-big-clashes-live-on-dstv-gotv/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-f959ddfc7124d2ee4f913d6c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "20 killed in Bauchi Christmas stampede, second deadly crowd crush in two days",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T15:51:12+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "20 killed in Bauchi Christmas stampede, second deadly crowd crush in two days",
+        "url": "https://nairametrics.com/2026/12/26/20-killed-in-bauchi-christmas-stampede-second-deadly-crowd-crush-in-two-days/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-beb8474244d7cbf71023e2bd",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bauchi Government House Stampede Leaves 20 Dead",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T15:48:31+00:00",
+    "collectedAt": "2026-12-26T19:21:28+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Bauchi Government House Stampede Leaves 20 Dead",
+        "url": "https://businesspost.ng/general/bauchi-government-house-stampede-leaves-20-dead/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "feed-b37a4d865ff6b9e92187727b",
     "kind": "syndicated",
     "status": "published",
@@ -86445,557 +86996,6 @@
         "url": "https://techmoran.com/2026/11/28/ecitizen-data-leak-threatens-privacy-of-32-million-kenyans/",
         "date": "2026-11-28",
         "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-95fa4ff17d12915ec16cc6a6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania to Deploy Geospatial Science and AI in Land Surveying",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T04:00:20+00:00",
-    "collectedAt": "2026-11-28T04:12:34+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania to Deploy Geospatial Science and AI in Land Surveying",
-        "url": "https://www.tanzaniainvest.com/construction/realestate/geospatial-ai-land-surveying",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-5bac625067d4180581e953b7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "CAF introduces VAR for Champions League, Confederation Cup matches",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T21:54:30+00:00",
-    "collectedAt": "2026-11-28T04:12:34+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "CAF introduces VAR for Champions League, Confederation Cup matches",
-        "url": "https://businessday.ng/sports/article/caf-introduces-var-for-champions-league-confederation-cup-matches/",
-        "date": "2026-11-27",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-0fd14012fa843b9495e6b5af",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ebomhe: Oshoala’s master’s degree will inspire young female footballers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T21:21:43+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Ebomhe: Oshoala’s master’s degree will inspire young female footballers",
-        "url": "https://businessday.ng/sports/article/ebomhe-oshoalas-masters-degree-will-inspire-young-female-footballers/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-4c188fb30786a07035248062",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "BREAKING: Nigeria’s monthly remittances hit $1 billion, CBN sets new $1.5 billion target",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T21:06:15+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "BREAKING: Nigeria’s monthly remittances hit $1 billion, CBN sets new $1.5 billion target",
-        "url": "https://nairametrics.com/2026/11/27/breaking-nigerias-monthly-remittances-hit-1-billion-cbn-sets-new-1-5-billion-target/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-95b26c3445bedae2b90bfbde",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s monthly remittances hit $1 billion, CBN sets new $1.5 billion target",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T21:06:15+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Nigeria’s monthly remittances hit $1 billion, CBN sets new $1.5 billion target",
-        "url": "https://nairametrics.com/2026/11/27/nigerias-monthly-remittances-hit-1-billion-cbn-sets-new-1-5-billion-target/",
-        "date": "2026-11-27",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-c06b3d305c680730a1a5fd8a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Ten Super Falcons players arrive in Algiers for Algeria friendlies",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T20:30:23+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Ten Super Falcons players arrive in Algiers for Algeria friendlies",
-        "url": "https://businessday.ng/sports/article/ten-super-falcons-players-arrive-in-algiers-for-algeria-friendlies/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-f4dbea826c9df0e5054c5480",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria eyes $1.5bn monthly diaspora remittance after hitting $1bn target",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T20:24:20+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Nigeria eyes $1.5bn monthly diaspora remittance after hitting $1bn target",
-        "url": "https://businessday.ng/business-economy/article/nigeria-eyes-1-5bn-monthly-diaspora-remittance-after-hitting-1bn-target/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-08980f0df9b9654505a76465",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "CBN plans new regulatory rulebook to strengthen banking oversight",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T20:18:31+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "CBN plans new regulatory rulebook to strengthen banking oversight",
-        "url": "https://businessday.ng/business-economy/article/cbn-plans-new-regulatory-rulebook-to-strengthen-banking-oversight/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-d530a620276526ed9b5416d2",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Banks urged to lower lending costs as reforms target growth",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T20:17:58+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Banks urged to lower lending costs as reforms target growth",
-        "url": "https://businessday.ng/business-economy/article/banks-urged-to-lower-lending-costs-as-reforms-target-growth-2/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-93fc7bbc4256815395518c68",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NAFDAC shuts Zuba market after uncovering fake products worth N300 million",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T18:34:34+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "NAFDAC shuts Zuba market after uncovering fake products worth N300 million",
-        "url": "https://nairametrics.com/2026/11/27/nafdac-shuts-zuba-market-after-uncovering-fake-products-worth-n300-million/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-decb2a86fc79961413400520",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Oando closes at N39.90 after full-bid demand on rights issue announcement day",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T18:21:34+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Oando closes at N39.90 after full-bid demand on rights issue announcement day",
-        "url": "https://nairametrics.com/2026/11/27/oando-closes-at-n39-90-after-full-bid-demand-on-rights-issue-announcement-day/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-38b306c83daec7cd65319fdf",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Zenith, GTCO rally pushes NGX market value up N534 billion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T18:19:23+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Zenith, GTCO rally pushes NGX market value up N534 billion",
-        "url": "https://nairametrics.com/2026/11/27/zenith-gtco-rally-pushes-ngx-market-value-up-n534-billion/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-89c581996eb95114e93bfae8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Temu Affiliate Program Black Friday 2026: a guide to boosting your earnings",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T17:58:14+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Temu Affiliate Program Black Friday 2026: a guide to boosting your earnings",
-        "url": "https://nairametrics.com/2026/11/27/temu-affiliate-program-black-friday-2026-a-guide-to-boosting-your-earnings/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-ac16b486592847e0f6f65695",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EasyEquities says specific client accounts were targeted in attack",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T17:16:42+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "EasyEquities says specific client accounts were targeted in attack",
-        "url": "https://techcentral.co.za/easyequities-specific-client-accounts-targeted-attack/288820/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-8afc3192c0b9de28e9469c23",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Reps Probe Mining Marshals Over Legal Powers, Alleged N2bn Extortion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T17:01:19+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Reps Probe Mining Marshals Over Legal Powers, Alleged N2bn Extortion",
-        "url": "https://businesspost.ng/general/reps-probe-mining-marshals-over-legal-powers-alleged-n2bn-extortion/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-50749359f40a4747d79a64d3",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "What happens behind a successful business payment? Ann Mbene is building PIL around that question",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:54:46+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "What happens behind a successful business payment? Ann Mbene is building PIL around that question",
-        "url": "https://nairametrics.com/2026/11/27/what-happens-behind-a-successful-business-payment-ann-mbene-is-building-pil-around-that-question/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-21f6f092201af722336a4420",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "US dollar index at 22-month high as Naira struggles on",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:36:25+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "US dollar index at 22-month high as Naira struggles on",
-        "url": "https://nairametrics.com/2026/11/27/us-dollar-index-at-22-month-high-as-naira-struggles-on/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-9f87bf078c972b2cc1b840ee",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "MEXC’s Hacken-Audited November 2026 proof of reserves shows reserve ratios above 100% across major assets",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:34:54+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "MEXC’s Hacken-Audited November 2026 proof of reserves shows reserve ratios above 100% across major assets",
-        "url": "https://nairametrics.com/2026/11/27/mexcs-hacken-audited-november-2026-proof-of-reserves-shows-reserve-ratios-above-100-across-major-assets/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-3129719155c6f289d5cd4f4d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Aradel, Oando cut cost of producing a barrel by up to 28% in 9M 2026, Seplat’s rises to $16",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:29:50+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Aradel, Oando cut cost of producing a barrel by up to 28% in 9M 2026, Seplat’s rises to $16",
-        "url": "https://nairametrics.com/2026/11/27/aradel-oando-cut-cost-of-producing-a-barrel-by-up-to-28-in-9m-2026-seplats-rises-to-16/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
       }
     ]
   }
