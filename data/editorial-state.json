@@ -3469,7 +3469,21 @@
     "feed-dd53cd7e6922d52d4c17c844": "rejected",
     "feed-c77a541fa47a0d9a90ecdd28": "outside_freshness_window",
     "feed-9bc597221d26fbb5ca718b9c": "rejected",
-    "feed-4a358462fd9d5186bedbe76f": "rejected"
+    "feed-4a358462fd9d5186bedbe76f": "rejected",
+    "feed-47ca16ee7799dcb951d169dd": "outside_freshness_window",
+    "feed-f756636684941d7e67742bd7": "outside_freshness_window",
+    "feed-d7f9433bedf3033bbffd3def": "outside_freshness_window",
+    "feed-1a5ba9390df98a03027882bc": "outside_freshness_window",
+    "feed-71038b5476598b04b653dbfc": "outside_freshness_window",
+    "feed-70967cabb634316dde2a994d": "outside_freshness_window",
+    "feed-4711528eede039365119a9a5": "outside_freshness_window",
+    "feed-c36360aaac8ada2f26445159": "outside_freshness_window",
+    "feed-079462fd2a61d5b1a127fa7b": "outside_freshness_window",
+    "feed-d47bd447629bb08a60a4a12d": "outside_freshness_window",
+    "feed-a929fbe07088b56665801957": "outside_freshness_window",
+    "feed-35d050a014e48259c5d768cc": "outside_freshness_window",
+    "feed-b4a4bb351b26347f83abed5c": "outside_freshness_window",
+    "feed-9670d6b7bec0d10885062ae5": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4877,7 +4891,8 @@
     "f7c024d767d17eb5ac22ca12187caa72ef6756b6d8ca8f973eeeecc11d171016",
     "dd53cd7e6922d52d4c17c84466f25167080b61a4fbea5db77ec35e62585abbd0",
     "9bc597221d26fbb5ca718b9c7fdcd2ef42d8610451700c6af17016c6a8a933bf",
-    "4a358462fd9d5186bedbe76f032ccb59e9e9d6d53161193eb65718f361bd3f34"
+    "4a358462fd9d5186bedbe76f032ccb59e9e9d6d53161193eb65718f361bd3f34",
+    "9670d6b7bec0d10885062ae58a134b749c529f4e816b1f6d384fc608fed89470"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9598,6 +9613,28 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-9670d6b7bec0d10885062ae5": {
+      "started_at": "2026-12-26T07:46:51.459441+00:00",
+      "source_id": "businessday-ng",
+      "category": "tech",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-9670d6b7bec0d10885062ae5",
+        "version": "interest-popularity-v2",
+        "score": -7.61,
+        "signals": {
+          "No clear business-impact signal": -15,
+          "Freshness": 11.39,
+          "Publisher already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-26T01:36:30.183843+00:00",
@@ -9607,49 +9644,53 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-4a358462fd9d5186bedbe76f",
+      "id": "feed-9670d6b7bec0d10885062ae5",
       "version": "interest-popularity-v2",
-      "score": -5.93,
+      "score": -7.61,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 9.07
+        "Freshness": 11.39,
+        "Publisher already attempted today": -4
       }
     },
     {
-      "id": "feed-9bf38454a5d0204c46bcd1a3",
+      "id": "feed-40f1c902925a881732c3e7be",
       "version": "interest-popularity-v2",
-      "score": -6.87,
+      "score": -9.07,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 8.13
-      }
-    },
-    {
-      "id": "feed-45918d885537d9b601d566d7",
-      "version": "interest-popularity-v2",
-      "score": -6.89,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 10.11,
+        "Freshness": 7.93,
         "Topic already attempted today": -2
       }
     },
     {
-      "id": "feed-cf023e36528735f6876c5f0c",
+      "id": "feed-4f35444050092a5eab8e530c",
       "version": "interest-popularity-v2",
-      "score": -7.22,
+      "score": -9.27,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 7.78
+        "Freshness": 11.73,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2
       }
     },
     {
-      "id": "feed-ff8a09c9219218c041902fd5",
+      "id": "feed-91d48c1fa7b2d1795413f848",
       "version": "interest-popularity-v2",
-      "score": -7.49,
+      "score": -9.34,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 9.51,
+        "Freshness": 7.66,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-40080b58bd7e9cfba64c2414",
+      "version": "interest-popularity-v2",
+      "score": -9.48,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 7.52,
         "Topic already attempted today": -2
       }
     }
