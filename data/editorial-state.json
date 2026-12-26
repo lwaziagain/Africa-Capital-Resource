@@ -9885,11 +9885,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-26T14:51:59.517738+00:00",
+  "last_run": "2026-12-26T19:22:53.629117+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "3.959842",
-  "daily_attempts": 6,
+  "month_accounted_usd": "3.973634",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-70cb8dde0868a0c0234e6556",
