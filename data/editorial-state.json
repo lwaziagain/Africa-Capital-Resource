@@ -3544,7 +3544,7 @@
     "feed-b6d2882ee05dc7f9c89d28c0": "outside_freshness_window",
     "feed-6101187baf88a9680d3c19b2": "outside_freshness_window",
     "feed-bc34107d83df88c384b3ca6d": "rejected",
-    "feed-31d2b4502088fe1b02459012": "attempted"
+    "feed-31d2b4502088fe1b02459012": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -9926,8 +9926,8 @@
       "source_id": "businessday-ng",
       "category": "economy",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.005572",
       "actual_usd": "0.005572",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -9948,7 +9948,8 @@
           "Freshness": 11.18,
           "Tentative development or forecast": -8
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-26T19:22:53.629117+00:00",
