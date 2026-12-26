@@ -3537,7 +3537,8 @@
     "feed-bfc80c5b5839f9557782dc62": "outside_freshness_window",
     "feed-424fb3e13045adfbc7ea5f6e": "outside_freshness_window",
     "feed-8fcee19f46353242fc86b065": "outside_freshness_window",
-    "feed-15f83879a3ebfd296366e069": "rejected"
+    "feed-15f83879a3ebfd296366e069": "rejected",
+    "feed-70cb8dde0868a0c0234e6556": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4950,7 +4951,8 @@
     "40f1c902925a881732c3e7beebe3d0685432fd1f59a0a382766ff9a66f8de157",
     "febf35fd2b878823eab1c4c4fe825162c4a37879e5aeda4461590382bcef1965",
     "4fe695731a59ddc31e9a077c86f613fc037794971270e0030a28bdb56c90a70f",
-    "15f83879a3ebfd296366e069709bec4924834d1e448fcf5c106066445a978b3d"
+    "15f83879a3ebfd296366e069709bec4924834d1e448fcf5c106066445a978b3d",
+    "70cb8dde0868a0c0234e65567c0db1ceb7c7e51f53c7081b9ceb36308b162832"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9851,6 +9853,28 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-70cb8dde0868a0c0234e6556": {
+      "started_at": "2026-12-26T19:22:40.382381+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "economy",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-70cb8dde0868a0c0234e6556",
+        "version": "interest-popularity-v2",
+        "score": 29.77,
+        "signals": {
+          "Jobs, losses or service disruption": 20,
+          "Freshness": 11.77,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-26T14:51:59.517738+00:00",
@@ -9860,24 +9884,13 @@
   "daily_attempts": 6,
   "selection_preview": [
     {
-      "id": "feed-15f83879a3ebfd296366e069",
-      "version": "interest-popularity-v2",
-      "score": 45.44,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Cross-border reach": 6,
-        "Freshness": 11.44,
-        "Publisher already attempted today": -8
-      }
-    },
-    {
       "id": "feed-70cb8dde0868a0c0234e6556",
       "version": "interest-popularity-v2",
-      "score": 31.77,
+      "score": 29.77,
       "signals": {
         "Jobs, losses or service disruption": 20,
-        "Freshness": 11.77
+        "Freshness": 11.77,
+        "Topic already attempted today": -2
       }
     },
     {
@@ -9892,19 +9905,31 @@
     {
       "id": "feed-d0f33e190480ef6ef51f275e",
       "version": "interest-popularity-v2",
-      "score": -3.16,
+      "score": -5.16,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.84
+        "Freshness": 11.84,
+        "Topic already attempted today": -2
       }
     },
     {
       "id": "feed-c75e5846a7e874f2b35ee030",
       "version": "interest-popularity-v2",
-      "score": -3.21,
+      "score": -5.21,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.79
+        "Freshness": 11.79,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-1580c42b258ad924c476a53b",
+      "version": "interest-popularity-v2",
+      "score": -5.25,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.75,
+        "Topic already attempted today": -2
       }
     }
   ]
