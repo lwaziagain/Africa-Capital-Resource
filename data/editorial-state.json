@@ -3468,7 +3468,8 @@
     "feed-f7c024d767d17eb5ac22ca12": "rejected",
     "feed-dd53cd7e6922d52d4c17c844": "rejected",
     "feed-c77a541fa47a0d9a90ecdd28": "outside_freshness_window",
-    "feed-9bc597221d26fbb5ca718b9c": "rejected"
+    "feed-9bc597221d26fbb5ca718b9c": "rejected",
+    "feed-4a358462fd9d5186bedbe76f": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4875,7 +4876,8 @@
     "7fb788687e89a24005850b5fbefa9d0ff2ce05362fe7a947c3e04f2e994a8705",
     "f7c024d767d17eb5ac22ca12187caa72ef6756b6d8ca8f973eeeecc11d171016",
     "dd53cd7e6922d52d4c17c84466f25167080b61a4fbea5db77ec35e62585abbd0",
-    "9bc597221d26fbb5ca718b9c7fdcd2ef42d8610451700c6af17016c6a8a933bf"
+    "9bc597221d26fbb5ca718b9c7fdcd2ef42d8610451700c6af17016c6a8a933bf",
+    "4a358462fd9d5186bedbe76f032ccb59e9e9d6d53161193eb65718f361bd3f34"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9561,6 +9563,27 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-4a358462fd9d5186bedbe76f": {
+      "started_at": "2026-12-26T01:35:42.253685+00:00",
+      "source_id": "nairametrics-com",
+      "category": "infrastructure",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-4a358462fd9d5186bedbe76f",
+        "version": "interest-popularity-v2",
+        "score": -5.93,
+        "signals": {
+          "No clear business-impact signal": -15,
+          "Freshness": 9.07
+        }
+      }
     }
   },
   "last_run": "2026-12-25T21:31:34.748651+00:00",
@@ -9570,48 +9593,50 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-9bc597221d26fbb5ca718b9c",
+      "id": "feed-4a358462fd9d5186bedbe76f",
       "version": "interest-popularity-v2",
-      "score": -3.94,
+      "score": -5.93,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.06
+        "Freshness": 9.07
       }
     },
     {
-      "id": "feed-bfff2e9cdd4134fec75d2cfd",
+      "id": "feed-9bf38454a5d0204c46bcd1a3",
       "version": "interest-popularity-v2",
-      "score": -4.87,
+      "score": -6.87,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 10.13
+        "Freshness": 8.13
       }
     },
     {
       "id": "feed-45918d885537d9b601d566d7",
       "version": "interest-popularity-v2",
-      "score": -4.89,
+      "score": -6.89,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 10.11
+        "Freshness": 10.11,
+        "Topic already attempted today": -2
       }
     },
     {
-      "id": "feed-a9583a21feec400c54b7deba",
+      "id": "feed-cf023e36528735f6876c5f0c",
       "version": "interest-popularity-v2",
-      "score": -4.91,
+      "score": -7.22,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 10.09
+        "Freshness": 7.78
       }
     },
     {
-      "id": "feed-91d0eec8c1aef8280ff2dabf",
+      "id": "feed-ff8a09c9219218c041902fd5",
       "version": "interest-popularity-v2",
-      "score": -5.23,
+      "score": -7.49,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 9.77
+        "Freshness": 9.51,
+        "Topic already attempted today": -2
       }
     }
   ]
