@@ -1,5 +1,150 @@
 [
   {
+    "id": "feed-0a6fc3fe669cf3d21f26e1ea",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Rivers endless political crisis: RSU Vice chancellor, other experts say peace not real if not anchored on justice",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T22:31:05+00:00",
+    "collectedAt": "2026-12-26T22:58:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Rivers endless political crisis: RSU Vice chancellor, other experts say peace not real if not anchored on justice",
+        "url": "https://businessday.ng/life/article/rivers-endless-political-crisis-rsu-vice-chancellor-other-experts-say-peace-not-real-if-not-anchored-on-justice/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-b71a7a099a535c2b556da02b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Beyond the digital wallet: Designing financial products Africans can discover, trust and use",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T22:16:30+00:00",
+    "collectedAt": "2026-12-26T22:58:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Beyond the digital wallet: Designing financial products Africans can discover, trust and use",
+        "url": "https://businessday.ng/life/article/beyond-the-digital-wallet-designing-financial-products-africans-can-discover-trust-and-use/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-295d1dfde0a3b46dca2ccfce",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Of a radio and a microscope: A window into my daddy, Professor Turner Isoun",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T22:08:14+00:00",
+    "collectedAt": "2026-12-26T22:58:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Of a radio and a microscope: A window into my daddy, Professor Turner Isoun",
+        "url": "https://businessday.ng/life/article/of-a-radio-and-a-microscope-a-window-into-my-daddy-professor-turner-isoun/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-31d2b4502088fe1b02459012",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Diaspora Alliance seeks global investment, strategic partnerships to drive Abia’s economic growth",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T19:42:50+00:00",
+    "collectedAt": "2026-12-26T22:58:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Diaspora Alliance seeks global investment, strategic partnerships to drive Abia’s economic growth",
+        "url": "https://businessday.ng/news-2/article/diaspora-alliance-seeks-global-investment-strategic-partnerships-to-drive-abias-economic-growth/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-e9e58f34d81d71a7471c0523",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: INEC Ondo confirms arrival of PVCs for transfer voters",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T19:40:29+00:00",
+    "collectedAt": "2026-12-26T22:58:05+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: INEC Ondo confirms arrival of PVCs for transfer voters",
+        "url": "https://businessday.ng/news-2/article/2027-inec-ondo-confirms-arrival-of-pvcs-for-transfer-voters/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "feed-d0f33e190480ef6ef51f275e",
     "kind": "syndicated",
     "status": "published",
@@ -86849,151 +86994,6 @@
         "name": "Nairametrics",
         "title": "NGX suspends trading in Coronation Insurance shares ahead of voluntary delisting",
         "url": "https://nairametrics.com/2026/11/28/ngx-suspends-trading-in-coronation-insurance-shares-ahead-of-voluntary-delisting/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-1e21ee8be9db143004616fd4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "S&P lifts South Africa ratings on improving fiscal position",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T07:16:14+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "S&P lifts South Africa ratings on improving fiscal position",
-        "url": "https://cms.cnbcafrica.com/2026/sp-lifts-south-africa-ratings-on-improving-fiscal-position/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-532733ef63ec8e56652973c7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Naira extends recovery to N1,376/$ as Interbank FX turnover crashes 55%",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T07:07:43+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Naira extends recovery to N1,376/$ as Interbank FX turnover crashes 55%",
-        "url": "https://nairametrics.com/2026/11/28/naira-extends-recovery-to-n1376-as-interbank-fx-turnover-crashes-55/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-b7b1e980a8d3e16d4a8f0fec",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "FAAN opens new departure bridge at Lagos MMIA ahead of festive season",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T06:42:42+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "FAAN opens new departure bridge at Lagos MMIA ahead of festive season",
-        "url": "https://nairametrics.com/2026/11/28/faan-opens-new-departure-bridge-at-lagos-mmia-ahead-of-festive-season/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-82965ed3e315446d2d113dfb",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "JSE targets secondary listing of Dangote Refinery in Johannesburg",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T06:16:33+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "JSE targets secondary listing of Dangote Refinery in Johannesburg",
-        "url": "https://nairametrics.com/2026/11/28/jse-targets-secondary-listing-of-dangote-refinery-in-johannesburg/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-4fe7dc43db815ea6ee12c7cd",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "eCitizen Data Leak Threatens Privacy of 32 Million Kenyans",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T05:57:00+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "eCitizen Data Leak Threatens Privacy of 32 Million Kenyans",
-        "url": "https://techmoran.com/2026/11/28/ecitizen-data-leak-threatens-privacy-of-32-million-kenyans/",
         "date": "2026-11-28",
         "checked": "2026-11-28"
       }
