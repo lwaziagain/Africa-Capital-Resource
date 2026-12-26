@@ -1,5 +1,556 @@
 [
   {
+    "id": "feed-b37a4d865ff6b9e92187727b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "TCN announces power outages in Lagos after two transmission towers collapse",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T14:12:01+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "TCN announces power outages in Lagos after two transmission towers collapse",
+        "url": "https://nairametrics.com/2026/12/26/tcn-announces-power-outages-in-lagos-after-two-transmission-towers-collapse/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-5521e7efba5c272f8244a382",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bimbo Ademoye’s ‘A Child Called Stay’ crosses 6 million YouTube views in 24 hours",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T14:02:59+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Bimbo Ademoye’s ‘A Child Called Stay’ crosses 6 million YouTube views in 24 hours",
+        "url": "https://nairametrics.com/2026/12/26/bimbo-ademoyes-a-child-called-stay-crosses-6-million-youtube-views-in-24-hours/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-0a917f264aa164501bb7105e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Why the naira is depreciating despite CBN interventions",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T13:45:06+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Why the naira is depreciating despite CBN interventions",
+        "url": "https://nairametrics.com/2026/12/26/why-the-naira-is-depreciating-despite-cbn-interventions/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-59baf93e3d20976b243990b3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Otedola, Dangote, Elumelu lead wave of insider share buys in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T13:22:51+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Otedola, Dangote, Elumelu lead wave of insider share buys in 2026",
+        "url": "https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-dbc0f2a01270198b16ef843f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Fatal stampede hits Bauchi Government House during Christmas homage, many feared dead",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T12:59:22+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Fatal stampede hits Bauchi Government House during Christmas homage, many feared dead",
+        "url": "https://businessday.ng/news-2/article/fatal-stampede-hits-bauchi-government-house-during-christmas-homage-many-feared-dead/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-60da3848900db8306653da34",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Review: Universities end 2026 without national strike, but unpaid arrears threaten fragile peace",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T12:54:00+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Review: Universities end 2026 without national strike, but unpaid arrears threaten fragile peace",
+        "url": "https://businessday.ng/education/article/review-universities-end-2026-without-national-strike-but-unpaid-arrears-threaten-fragile-peace/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-d717ce9db98aebee4494af31",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG selects NERSI beneficiaries as OPay provides payment platform for N50,000 relief",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T12:53:42+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG selects NERSI beneficiaries as OPay provides payment platform for N50,000 relief",
+        "url": "https://businessday.ng/news-2/article/fg-selects-nersi-beneficiaries-as-opay-provides-payment-platform-for-n50000-relief/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-7d5cc909c9ca0de822a617d9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Best performing Nigerian stocks for the week ended December 24, 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T11:58:12+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Best performing Nigerian stocks for the week ended December 24, 2026",
+        "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-2984b7de92f3bb49f077a7d7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "LASTMA impounds over 200 vehicles for traffic obstruction in Lagos",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T11:24:23+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "LASTMA impounds over 200 vehicles for traffic obstruction in Lagos",
+        "url": "https://nairametrics.com/2026/12/26/lastma-impounds-over-200-vehicles-for-traffic-obstruction-in-lagos/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-397875b912a530a3b82cd954",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Stockbrokers list 5 bank stocks they think will boom in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T11:19:18+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Stockbrokers list 5 bank stocks they think will boom in 2027",
+        "url": "https://nairametrics.com/2026/12/26/stockbrokers-list-5-bank-stocks-they-think-will-boom-in-2027/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-820aa4356597db5b19693c37",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Dangote, Ovia, Otedola and Aig-Imoukhuede gain N1.8 trillion in pre-Christmas NGX rally",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T11:04:00+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Dangote, Ovia, Otedola and Aig-Imoukhuede gain N1.8 trillion in pre-Christmas NGX rally",
+        "url": "https://nairametrics.com/2026/12/26/dangote-ovia-otedola-and-aig-imoukhuede-gain-n1-8-trillion-in-pre-christmas-ngx-rally/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-febf35fd2b878823eab1c4c4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Africa’s public debt interest burden doubles to 8.8% of government revenue in 2025 – UNCTAD",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T10:37:46+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Africa’s public debt interest burden doubles to 8.8% of government revenue in 2025 – UNCTAD",
+        "url": "https://nairametrics.com/2026/12/26/africas-public-debt-interest-burden-doubles-to-8-8-of-government-revenue-in-2025-unctad/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-b886f089f46b522aca519655",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian stocks weigh continuity vs. relief as Tinubu, Atiku and Obi head to the polls",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T10:26:25+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian stocks weigh continuity vs. relief as Tinubu, Atiku and Obi head to the polls",
+        "url": "https://nairametrics.com/2026/12/26/nigerian-stocks-weigh-continuity-vs-relief-as-tinubu-atiku-and-obi-head-to-the-polls/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-02280344ce12036bbee54755",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Developing economies’ digital service exports jump 10% to $1.3 trillion – UNCTAD",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T10:13:27+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Developing economies’ digital service exports jump 10% to $1.3 trillion – UNCTAD",
+        "url": "https://nairametrics.com/2026/12/26/developing-economies-digital-service-exports-jump-10-to-1-3-trillion-unctad/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-450ef920d3814ee5e62af53b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Four places to eat out in Lagos this Boxing Day",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T10:10:48+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Four places to eat out in Lagos this Boxing Day",
+        "url": "https://businessday.ng/bd-weekender/article/four-places-to-eat-out-in-lagos-this-boxing-day/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-4fe695731a59ddc31e9a077c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The rooms where Nigeria’s digital economy lives",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T09:58:40+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "The rooms where Nigeria’s digital economy lives",
+        "url": "https://techcabal.com/2026/12/26/inside-nigerias-data-centres/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-37da13b3aa9022dfd13f119c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Christmas downpour hits parts of Nigeria, disrupts celebrations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T09:43:10+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Christmas downpour hits parts of Nigeria, disrupts celebrations",
+        "url": "https://businessday.ng/news-2/article/christmas-downpour-hits-parts-of-nigeria-disrupts-celebrations/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-9cc2a1a12df05b50f5d7cb07",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "DMO allots N13.59 trillion in FGN bonds in 2026, up 158% from 2025",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T08:24:46+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "DMO allots N13.59 trillion in FGN bonds in 2026, up 158% from 2025",
+        "url": "https://nairametrics.com/2026/12/26/dmo-allots-n13-59-trillion-in-fgn-bonds-in-2026-up-158-from-2025/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "feed-39ec710975fdd819789bfaa1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Peter Obi blames 19 Calabar stampede deaths on “politics of palliatives,” demands probe",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-26",
+    "eventDate": "",
+    "publishedAt": "2026-12-26T08:02:07+00:00",
+    "collectedAt": "2026-12-26T14:49:39+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Peter Obi blames 19 Calabar stampede deaths on “politics of palliatives,” demands probe",
+        "url": "https://nairametrics.com/2026/12/26/peter-obi-blames-19-calabar-stampede-deaths-on-politics-of-palliatives-demands-probe/",
+        "date": "2026-12-26",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "feed-74cc9610695772c5b2186b6f",
     "kind": "syndicated",
     "status": "published",
@@ -86443,557 +86994,6 @@
         "name": "Nairametrics",
         "title": "Aradel, Oando cut cost of producing a barrel by up to 28% in 9M 2026, Seplat’s rises to $16",
         "url": "https://nairametrics.com/2026/11/27/aradel-oando-cut-cost-of-producing-a-barrel-by-up-to-28-in-9m-2026-seplats-rises-to-16/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-59bc7e314c409b2c5a1fbf3c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "South Africa’s Purple Group investigating cybersecurity incident",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:21:35+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "South Africa’s Purple Group investigating cybersecurity incident",
-        "url": "https://cms.cnbcafrica.com/2026/south-africas-purple-group-investigating-cybersecurity-incident/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-a3901ef8ec9de2ab819bd3f7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Lagos Cancels November Sanitation Exercise",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:19:13+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Lagos Cancels November Sanitation Exercise",
-        "url": "https://businesspost.ng/general/lagos-cancels-november-sanitation-exercise/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-aea0a75e29e7d693521c15b2",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Uganda",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:17:45+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine",
-        "url": "https://cms.cnbcafrica.com/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-aced526bd7b95b60466fb3dc",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "These are the most profitable listed insurance companies in Nigeria in 9M 2026",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:10:42+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "These are the most profitable listed insurance companies in Nigeria in 9M 2026",
-        "url": "https://nairametrics.com/2026/11/27/these-are-the-most-profitable-listed-insurance-companies-in-nigeria-in-9m-2026/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-88cf3aeed442e2c0a31dbc78",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Fulum Announces Interim Results",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T16:05:00+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Fulum Announces Interim Results",
-        "url": "https://businesspost.ng/media-outreach/fulum-announces-interim-results/",
-        "date": "2026-11-27",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-857fdef4d084f42604a35923",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Inside landmark court cases facing listed companies",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T15:59:36+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Inside landmark court cases facing listed companies",
-        "url": "https://nairametrics.com/2026/11/27/banks-oil-giants-inside-landmark-court-cases-facing-listed-companies/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-ac91e27eb80a7099b3ede52d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Samsung and SIMS Nigeria announce massive Black Friday Sales Campaign with up to 80% off premium products",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T15:56:36+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Samsung and SIMS Nigeria announce massive Black Friday Sales Campaign with up to 80% off premium products",
-        "url": "https://nairametrics.com/2026/11/27/samsung-and-sims-nigeria-announce-massive-black-friday-sales-campaign-with-up-to-80-off-premium-products/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-3691cd707a5cc74d65680220",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "APC Promises 7,500MW Power, $15bn Annual Non-Oil Exports by 2031",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T15:46:18+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "APC Promises 7,500MW Power, $15bn Annual Non-Oil Exports by 2031",
-        "url": "https://businesspost.ng/general/apc-promises-7500mw-power-15bn-annual-non-oil-exports-by-2031/",
-        "date": "2026-11-27",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-74de3977295459ed80991928",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Coronation Insurance: understanding the ₦2.88 scheme of arrangement and the road ahead",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T15:36:25+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Coronation Insurance: understanding the ₦2.88 scheme of arrangement and the road ahead",
-        "url": "https://nairametrics.com/2026/11/27/coronation-insurance-understanding-the-%e2%82%a62-88-scheme-of-arrangement-and-the-road-ahead/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-de071ea12b7f784665930b89",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Group Urges Nigeria to Strengthen Aviation Emergency Preparedness",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T15:30:34+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Group Urges Nigeria to Strengthen Aviation Emergency Preparedness",
-        "url": "https://businesspost.ng/travel/group-urges-nigeria-to-strengthen-aviation-emergency-preparedness/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-c09d2dbcda128e4d3e7d96ab",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Arsenal-Man City Match of the Week Tops Weekend Football Live on DStv, GOtv",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T15:26:48+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Arsenal-Man City Match of the Week Tops Weekend Football Live on DStv, GOtv",
-        "url": "https://businesspost.ng/sports/arsenal-man-city-match-of-the-week-tops-weekend-football-live-on-dstv-gotv/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-487c409ed73ca348456b3abf",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Egypt Launches AI Hackathon Offering Startups Potential Government Contracts",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:50:37+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "techafricanews-com",
-    "sources": [
-      {
-        "name": "TechAfrica News",
-        "title": "Egypt Launches AI Hackathon Offering Startups Potential Government Contracts",
-        "url": "https://techafricanews.com/2026/11/27/egypt-ai-hackathon-startups-government-contracts/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-bd09f31d687ae26102d9d482",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Beyond Recordkeeping: how technology is transforming registrar services",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:50:21+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Beyond Recordkeeping: how technology is transforming registrar services",
-        "url": "https://nairametrics.com/2026/11/27/beyond-recordkeeping-how-technology-is-transforming-registrar-services/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-4cb65ef5fc202782b0d771b1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dubai is coming to Lagos: Binghatti developer lands at Eko Hotel on 28 November",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:32:23+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Dubai is coming to Lagos: Binghatti developer lands at Eko Hotel on 28 November",
-        "url": "https://nairametrics.com/2026/11/27/dubai-is-coming-to-lagos-binghatti-developer-lands-at-eko-hotel-on-28-november/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-cbd0eff272b6b9428ce8da91",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "The need for connectivity as the lifeline at the heart of Africa’s climate resilience",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:32:08+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "The need for connectivity as the lifeline at the heart of Africa’s climate resilience",
-        "url": "https://cms.cnbcafrica.com/2026/the-need-for-connectivity-as-the-lifeline-at-the-heart-of-africas-climate-resilience/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-f9e001e50d41627d9cf40a56",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Beyond the Gift: How Corporate Procurement Can Unlock Opportunities in Africa’s Creative Economy",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:24:46+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Beyond the Gift: How Corporate Procurement Can Unlock Opportunities in Africa’s Creative Economy",
-        "url": "https://cms.cnbcafrica.com/2026/beyond-the-gift-how-corporate-procurement-can-unlock-opportunities-in-africas-creative-economy/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-412c456031b105b9db6cb32e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Former Paramount Skydance Africa executive launches LivDot, a new platform taking African live events and entertainment content to global audiences",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:15:41+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Former Paramount Skydance Africa executive launches LivDot, a new platform taking African live events and entertainment content to global audiences",
-        "url": "https://nairametrics.com/2026/11/27/former-paramount-skydance-africa-executive-launches-livdot-a-new-platform-taking-african-live-events-and-entertainment-content-to-global-audiences/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-6c1cec51eddddf75199c6212",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Customs, NDLEA to Boost Port Security, Curb Drug Trafficking",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:06:40+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Customs, NDLEA to Boost Port Security, Curb Drug Trafficking",
-        "url": "https://businesspost.ng/general/customs-ndlea-to-boost-port-security-curb-drug-trafficking/",
-        "date": "2026-11-27",
-        "checked": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "feed-102969368b9889411285e2d4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "1xBet Chicken Road How to Play and Win – The Complete Guide",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-27",
-    "eventDate": "",
-    "publishedAt": "2026-11-27T14:04:52+00:00",
-    "collectedAt": "2026-11-27T22:37:08+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "1xBet Chicken Road How to Play and Win – The Complete Guide",
-        "url": "https://businesspost.ng/sports/1xbet-chicken-road-how-to-play-and-win-the-complete-guide/",
         "date": "2026-11-27",
         "checked": "2026-11-27"
       }
