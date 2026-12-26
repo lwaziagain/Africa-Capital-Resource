@@ -3538,7 +3538,12 @@
     "feed-424fb3e13045adfbc7ea5f6e": "outside_freshness_window",
     "feed-8fcee19f46353242fc86b065": "outside_freshness_window",
     "feed-15f83879a3ebfd296366e069": "rejected",
-    "feed-70cb8dde0868a0c0234e6556": "rejected"
+    "feed-70cb8dde0868a0c0234e6556": "rejected",
+    "feed-3fea49a4c9ef7b7f370a4031": "outside_freshness_window",
+    "feed-828037c2ae372cff367a51bb": "outside_freshness_window",
+    "feed-b6d2882ee05dc7f9c89d28c0": "outside_freshness_window",
+    "feed-6101187baf88a9680d3c19b2": "outside_freshness_window",
+    "feed-bc34107d83df88c384b3ca6d": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4952,7 +4957,8 @@
     "febf35fd2b878823eab1c4c4fe825162c4a37879e5aeda4461590382bcef1965",
     "4fe695731a59ddc31e9a077c86f613fc037794971270e0030a28bdb56c90a70f",
     "15f83879a3ebfd296366e069709bec4924834d1e448fcf5c106066445a978b3d",
-    "70cb8dde0868a0c0234e65567c0db1ceb7c7e51f53c7081b9ceb36308b162832"
+    "70cb8dde0868a0c0234e65567c0db1ceb7c7e51f53c7081b9ceb36308b162832",
+    "bc34107d83df88c384b3ca6d05cd29b59600257d9beb961783b97be8b5567a55"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9883,6 +9889,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-bc34107d83df88c384b3ca6d": {
+      "started_at": "2026-12-26T22:59:12.567812+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "banking",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-bc34107d83df88c384b3ca6d",
+        "version": "interest-popularity-v2",
+        "score": 28.5,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Freshness": 10.5
+        }
+      }
     }
   },
   "last_run": "2026-12-26T19:22:53.629117+00:00",
@@ -9892,52 +9919,49 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-70cb8dde0868a0c0234e6556",
-      "version": "interest-popularity-v2",
-      "score": 29.77,
-      "signals": {
-        "Jobs, losses or service disruption": 20,
-        "Freshness": 11.77,
-        "Topic already attempted today": -2
-      }
-    },
-    {
       "id": "feed-bc34107d83df88c384b3ca6d",
       "version": "interest-popularity-v2",
-      "score": 29.4,
+      "score": 28.5,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 11.4
+        "Freshness": 10.5
       }
     },
     {
-      "id": "feed-d0f33e190480ef6ef51f275e",
+      "id": "feed-31d2b4502088fe1b02459012",
       "version": "interest-popularity-v2",
-      "score": -5.16,
+      "score": 21.18,
       "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.84,
-        "Topic already attempted today": -2
+        "Investment, funding or ownership change": 18,
+        "Freshness": 11.18,
+        "Tentative development or forecast": -8
       }
     },
     {
-      "id": "feed-c75e5846a7e874f2b35ee030",
+      "id": "feed-0a6fc3fe669cf3d21f26e1ea",
       "version": "interest-popularity-v2",
-      "score": -5.21,
+      "score": -3.12,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.79,
-        "Topic already attempted today": -2
+        "Freshness": 11.88
       }
     },
     {
-      "id": "feed-1580c42b258ad924c476a53b",
+      "id": "feed-b71a7a099a535c2b556da02b",
       "version": "interest-popularity-v2",
-      "score": -5.25,
+      "score": -3.18,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.75,
-        "Topic already attempted today": -2
+        "Freshness": 11.82
+      }
+    },
+    {
+      "id": "feed-295d1dfde0a3b46dca2ccfce",
+      "version": "interest-popularity-v2",
+      "score": -3.21,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.79
       }
     }
   ]
