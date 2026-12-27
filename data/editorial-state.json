@@ -3544,7 +3544,8 @@
     "feed-b6d2882ee05dc7f9c89d28c0": "outside_freshness_window",
     "feed-6101187baf88a9680d3c19b2": "outside_freshness_window",
     "feed-bc34107d83df88c384b3ca6d": "rejected",
-    "feed-31d2b4502088fe1b02459012": "rejected"
+    "feed-31d2b4502088fe1b02459012": "rejected",
+    "feed-07183e685a057efd812c23bc": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4960,7 +4961,8 @@
     "15f83879a3ebfd296366e069709bec4924834d1e448fcf5c106066445a978b3d",
     "70cb8dde0868a0c0234e65567c0db1ceb7c7e51f53c7081b9ceb36308b162832",
     "bc34107d83df88c384b3ca6d05cd29b59600257d9beb961783b97be8b5567a55",
-    "31d2b4502088fe1b0245901295a9760e7d7fe4a11fd15a9cd327c9b90e02ffb8"
+    "31d2b4502088fe1b0245901295a9760e7d7fe4a11fd15a9cd327c9b90e02ffb8",
+    "07183e685a057efd812c23bc2081f0289f2d6643ccdaa21379f96b9733d9393e"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -9950,6 +9952,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-07183e685a057efd812c23bc": {
+      "started_at": "2026-12-27T02:26:01.340198+00:00",
+      "source_id": "tanzaniainvest-com",
+      "category": "companies",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-07183e685a057efd812c23bc",
+        "version": "interest-popularity-v2",
+        "score": -3.04,
+        "signals": {
+          "No clear business-impact signal": -15,
+          "Freshness": 11.96
+        }
+      }
     }
   },
   "last_run": "2026-12-26T22:59:26.522703+00:00",
@@ -9959,49 +9982,48 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-31d2b4502088fe1b02459012",
+      "id": "feed-07183e685a057efd812c23bc",
       "version": "interest-popularity-v2",
-      "score": 21.18,
+      "score": -3.04,
       "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 11.18,
-        "Tentative development or forecast": -8
+        "No clear business-impact signal": -15,
+        "Freshness": 11.96
       }
     },
     {
-      "id": "feed-0a6fc3fe669cf3d21f26e1ea",
+      "id": "feed-5f6fc1ebfc0a0b9e7f943bd9",
       "version": "interest-popularity-v2",
-      "score": -3.12,
+      "score": -5.61,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.88
+        "Freshness": 9.39
       }
     },
     {
-      "id": "feed-b71a7a099a535c2b556da02b",
+      "id": "feed-1f22d8516036f1eb70987221",
       "version": "interest-popularity-v2",
-      "score": -3.18,
+      "score": -5.64,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.82
+        "Freshness": 9.36
       }
     },
     {
-      "id": "feed-295d1dfde0a3b46dca2ccfce",
+      "id": "feed-f959ddfc7124d2ee4f913d6c",
       "version": "interest-popularity-v2",
-      "score": -3.21,
+      "score": -5.65,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.79
+        "Freshness": 9.35
       }
     },
     {
-      "id": "feed-e9e58f34d81d71a7471c0523",
+      "id": "feed-beb8474244d7cbf71023e2bd",
       "version": "interest-popularity-v2",
-      "score": -3.83,
+      "score": -5.66,
       "signals": {
         "No clear business-impact signal": -15,
-        "Freshness": 11.17
+        "Freshness": 9.34
       }
     }
   ]
