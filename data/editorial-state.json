@@ -3578,7 +3578,8 @@
     "feed-6870c7e57ec60676b76e79d1": "outside_freshness_window",
     "feed-47dd9068a4a791cc9535d4f6": "outside_freshness_window",
     "feed-9bf38454a5d0204c46bcd1a3": "outside_freshness_window",
-    "feed-5f6fc1ebfc0a0b9e7f943bd9": "rejected"
+    "feed-5f6fc1ebfc0a0b9e7f943bd9": "rejected",
+    "feed-d0f33e190480ef6ef51f275e": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -4999,7 +5000,8 @@
     "7d5cc909c9ca0de822a617d9a05a701a5410e39b8f7d1038a337df9c388163af",
     "c56234ef1ffc2e066889d2d290a0a659db9a69a4f5657483d9682888e6ca7e15",
     "95f90161f8d028e17380b56d2bca2f5cff2f9fdff8c4e27327f45321a21fb53a",
-    "5f6fc1ebfc0a0b9e7f943bd964f7a5a3cf496320f0245737735e0137def8539f"
+    "5f6fc1ebfc0a0b9e7f943bd964f7a5a3cf496320f0245737735e0137def8539f",
+    "d0f33e190480ef6ef51f275ec961a2d8da9ffc339dbb3abfa723652b8cbe892c"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -10159,6 +10161,30 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-d0f33e190480ef6ef51f275e": {
+      "started_at": "2026-12-27T16:32:10.623096+00:00",
+      "source_id": "dailynewsegypt-com",
+      "category": "economy",
+      "country": "Egypt",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-d0f33e190480ef6ef51f275e",
+        "version": "interest-popularity-v2",
+        "score": -16.45,
+        "signals": {
+          "No clear business-impact signal": -15,
+          "Freshness": 6.55,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-27T09:21:07.151265+00:00",
@@ -10167,36 +10193,6 @@
   "month_accounted_usd": "4.120974",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-5f6fc1ebfc0a0b9e7f943bd9",
-      "version": "interest-popularity-v2",
-      "score": -15.14,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 5.86,
-        "Topic already attempted today": -6
-      }
-    },
-    {
-      "id": "feed-1f22d8516036f1eb70987221",
-      "version": "interest-popularity-v2",
-      "score": -15.17,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 5.83,
-        "Topic already attempted today": -6
-      }
-    },
-    {
-      "id": "feed-beb8474244d7cbf71023e2bd",
-      "version": "interest-popularity-v2",
-      "score": -15.18,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 5.82,
-        "Topic already attempted today": -6
-      }
-    },
     {
       "id": "feed-d0f33e190480ef6ef51f275e",
       "version": "interest-popularity-v2",
@@ -10216,6 +10212,42 @@
       "signals": {
         "No clear business-impact signal": -15,
         "Freshness": 6.5,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-1580c42b258ad924c476a53b",
+      "version": "interest-popularity-v2",
+      "score": -16.53,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 6.47,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-3bb5df67573179a9db2fb88a",
+      "version": "interest-popularity-v2",
+      "score": -16.58,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 6.42,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-f3ac8518be76f5094177796b",
+      "version": "interest-popularity-v2",
+      "score": -16.63,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 6.37,
         "Publisher already attempted today": -4,
         "Topic already attempted today": -2,
         "Country already attempted today": -2
