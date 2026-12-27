@@ -3584,7 +3584,8 @@
     "feed-45918d885537d9b601d566d7": "outside_freshness_window",
     "feed-a9583a21feec400c54b7deba": "outside_freshness_window",
     "feed-91d0eec8c1aef8280ff2dabf": "outside_freshness_window",
-    "feed-dbedc5804975c5c36caadcd0": "rejected"
+    "feed-dbedc5804975c5c36caadcd0": "rejected",
+    "feed-e46b2dde825b4789d8cd87f1": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5007,7 +5008,8 @@
     "95f90161f8d028e17380b56d2bca2f5cff2f9fdff8c4e27327f45321a21fb53a",
     "5f6fc1ebfc0a0b9e7f943bd964f7a5a3cf496320f0245737735e0137def8539f",
     "d0f33e190480ef6ef51f275ec961a2d8da9ffc339dbb3abfa723652b8cbe892c",
-    "dbedc5804975c5c36caadcd09ae4411e3344f601fbc5e4fba9321832d34cc244"
+    "dbedc5804975c5c36caadcd09ae4411e3344f601fbc5e4fba9321832d34cc244",
+    "e46b2dde825b4789d8cd87f19441c3bf5da5f674592c0f7671cc6437bd897977"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -10233,6 +10235,30 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-e46b2dde825b4789d8cd87f1": {
+      "started_at": "2026-12-27T20:56:46.867165+00:00",
+      "source_id": "nairametrics-com",
+      "category": "economy",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-e46b2dde825b4789d8cd87f1",
+        "version": "interest-popularity-v2",
+        "score": 17.22,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Freshness": 11.22,
+          "Publisher already attempted today": -8,
+          "Topic already attempted today": -6,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-27T16:32:33.356959+00:00",
@@ -10242,52 +10268,38 @@
   "daily_attempts": 8,
   "selection_preview": [
     {
-      "id": "feed-dbedc5804975c5c36caadcd0",
+      "id": "feed-e46b2dde825b4789d8cd87f1",
       "version": "interest-popularity-v2",
-      "score": 41.26,
+      "score": 17.22,
       "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Freshness": 11.26,
+        "Household or economy-wide impact": 24,
+        "Freshness": 11.22,
         "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
+        "Topic already attempted today": -6,
         "Country already attempted today": -4
       }
     },
     {
       "id": "feed-7706abf71403a73a1cf164d5",
       "version": "interest-popularity-v2",
-      "score": 19.64,
+      "score": 15.64,
       "signals": {
         "Rules affecting businesses or customers": 20,
         "Freshness": 11.64,
-        "Publisher already attempted today": -8,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-e46b2dde825b4789d8cd87f1",
-      "version": "interest-popularity-v2",
-      "score": 19.22,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Freshness": 11.22,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
+        "Publisher already attempted today": -12,
         "Country already attempted today": -4
       }
     },
     {
       "id": "feed-5ee2fdd6944ccdc3a4846f11",
       "version": "interest-popularity-v2",
-      "score": -1.53,
+      "score": -7.53,
       "signals": {
         "No clear business-impact signal": -15,
         "Freshness": 11.47,
         "Listed as popular by the publisher": 18,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -6,
         "Country already attempted today": -4
       },
       "popularity": {
@@ -10300,13 +10312,32 @@
     {
       "id": "feed-310b631aadca1f3b474a7ea8",
       "version": "interest-popularity-v2",
-      "score": -1.54,
+      "score": -7.54,
       "signals": {
         "No clear business-impact signal": -15,
         "Freshness": 11.46,
         "Listed as popular by the publisher": 18,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -6,
+        "Country already attempted today": -4
+      },
+      "popularity": {
+        "sourceId": "dailynewsegypt-com",
+        "listUrl": "https://dailynewsegypt.com/",
+        "label": "Most Popular in This Month",
+        "observedAt": "2026-12-27T20:56:25.404805+00:00"
+      }
+    },
+    {
+      "id": "feed-343b563b787b2797308807bf",
+      "version": "interest-popularity-v2",
+      "score": -13.94,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 5.06,
+        "Listed as popular by the publisher": 18,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -6,
         "Country already attempted today": -4
       },
       "popularity": {
