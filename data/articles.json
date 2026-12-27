@@ -1,5 +1,237 @@
 [
   {
+    "id": "feed-c56234ef1ffc2e066889d2d2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Vitafoam grows full-year profit by 50% to N21.78 billion, proposes N5.30 dividend",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T09:08:25+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Vitafoam grows full-year profit by 50% to N21.78 billion, proposes N5.30 dividend",
+        "url": "https://nairametrics.com/2026/12/27/vitafoam-grows-full-year-profit-by-50-to-n21-78-billion-proposes-n5-30-dividend/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-aa1e73d3cd6e6f999d1793c9",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Education officers seek Tinubu’s waiver over 5-13 years of promotion stagnation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T08:58:51+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Education officers seek Tinubu’s waiver over 5-13 years of promotion stagnation",
+        "url": "https://nairametrics.com/2026/12/27/education-officers-seek-tinubus-waiver-over-5-13-years-of-promotion-stagnation/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-32e7229ddf351b7c47792bbf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu orders probe into Christmas stampedes in Cross River, Bauchi",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T08:31:10+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu orders probe into Christmas stampedes in Cross River, Bauchi",
+        "url": "https://nairametrics.com/2026/12/27/tinubu-orders-probe-into-christmas-stampedes-in-cross-river-bauchi/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-95f90161f8d028e17380b56d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Choices before Atiku if two court yellow cards end in red",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T08:25:59+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Choices before Atiku if two court yellow cards end in red",
+        "url": "https://businessday.ng/life/article/choices-before-atiku-if-two-court-yellow-cards-end-in-red/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-1f23cfc0518a5650529caeee",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The allegory of the goose and the gander: When NDC challenged Tinubu to disclose his record",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T08:13:31+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "The allegory of the goose and the gander: When NDC challenged Tinubu to disclose his record",
+        "url": "https://businessday.ng/politics/article/the-allegory-of-the-goose-and-the-gander-when-ndc-challenged-tinubu-to-disclose-his-record/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-e1631dde081128d6e2cd23a7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027: Atiku’s US lobbyists beg Musk for free Starlink: As internet has become Nigeria’s electoral albatross",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T07:22:11+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "2027: Atiku’s US lobbyists beg Musk for free Starlink: As internet has become Nigeria’s electoral albatross",
+        "url": "https://businessday.ng/politics/article/2027-atikus-us-lobbyists-beg-musk-for-free-starlink-as-internet-has-become-nigerias-electoral-albatross/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-a503244c7f5c358fe0d25e4f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Peter Obi: The cat with nine lives and the long road to 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T07:22:06+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Peter Obi: The cat with nine lives and the long road to 2027",
+        "url": "https://businessday.ng/life/article/peter-obi-the-cat-with-nine-lives-and-the-long-road-to-2027/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-43083f70f9f6b229021a8028",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Church of England in turmoil as 10 bishop positions remain unfilled",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-27",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T07:16:17+00:00",
+    "collectedAt": "2026-12-27T09:19:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Church of England in turmoil as 10 bishop positions remain unfilled",
+        "url": "https://businessday.ng/life/article/church-of-england-in-turmoil-as-10-bishop-positions-remain-unfilled/",
+        "date": "2026-12-27",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
     "id": "feed-07183e685a057efd812c23bc",
     "kind": "syndicated",
     "status": "published",
@@ -86762,238 +86994,6 @@
         "name": "Business Post Nigeria",
         "title": "Naira Trades N1,367/$1 at Official Market on Improved FX Liquidity",
         "url": "https://businesspost.ng/economy/naira-trades-n1367-1-at-official-market-on-improved-fx-liquidity/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-07073305fe28f4001b724785",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kenya Airways targets $1.5 billion strategic investment by mid-2027",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Kenya",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T11:34:23+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Kenya Airways targets $1.5 billion strategic investment by mid-2027",
-        "url": "https://nairametrics.com/2026/11/28/kenya-airways-targets-1-5-billion-strategic-investment-by-mid-2027/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-8222e4d2cc4d014f5f0e915b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Naija Liquor strengthens partnership with Celebr8Lyfe through product training",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T11:19:20+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Naija Liquor strengthens partnership with Celebr8Lyfe through product training",
-        "url": "https://businessday.ng/life/article/naija-liquor-strengthens-partnership-with-celebr8lyfe-through-product-training/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-c522840053194868dc896ee9",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AI will not replace workers who learn to govern it – Olayinka James",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T11:16:37+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "AI will not replace workers who learn to govern it – Olayinka James",
-        "url": "https://nairametrics.com/2026/11/28/ai-will-not-replace-workers-who-learn-to-govern-it-olayinka-james/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-6963834def2696a5e0adfb78",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "FCC lifts suspension of Customs recruitment training, exercise to resume",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T11:15:50+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "FCC lifts suspension of Customs recruitment training, exercise to resume",
-        "url": "https://nairametrics.com/2026/11/28/fcc-lifts-suspension-of-customs-recruitment-training-exercise-to-resume/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-d7b43a36af00c427fbad8401",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "World-Leading Scientific Minds to Gather at VinFuture Sci-Tech Week 2026",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T10:57:00+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "World-Leading Scientific Minds to Gather at VinFuture Sci-Tech Week 2026",
-        "url": "https://businesspost.ng/media-outreach/world-leading-scientific-minds-to-gather-at-vinfuture-sci-tech-week-2026/",
-        "date": "2026-11-28",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-7056d679d1b8e275e53e5e4e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "How two brothers turned a brokerage business into a cross-border payments fintech",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T10:42:24+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "techcabal-com",
-    "sources": [
-      {
-        "name": "TechCabal",
-        "title": "How two brothers turned a brokerage business into a cross-border payments fintech",
-        "url": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-abf26fa009d99d75910f519e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Crude Oil Records First Weekly Gain in November on Supply Fears",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T10:39:37+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Crude Oil Records First Weekly Gain in November on Supply Fears",
-        "url": "https://businesspost.ng/economy/crude-oil-records-first-weekly-gain-in-november-on-supply-fears/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-21e6606fea8e9e967e75ce7f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tinubu sees Nigeria’s admission into Global Bioenergy Partnership reducing dependence on petrol and diesel",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T10:32:55+00:00",
-    "collectedAt": "2026-11-28T13:30:04+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Tinubu sees Nigeria’s admission into Global Bioenergy Partnership reducing dependence on petrol and diesel",
-        "url": "https://businessday.ng/news/article/tinubu-sees-nigerias-admission-into-global-bioenergy-partnership-reducing-dependence-on-petrol-and-diesel/",
         "date": "2026-11-28",
         "checked": "2026-11-28"
       }
