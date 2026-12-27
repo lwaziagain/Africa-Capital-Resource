@@ -3545,7 +3545,7 @@
     "feed-6101187baf88a9680d3c19b2": "outside_freshness_window",
     "feed-bc34107d83df88c384b3ca6d": "rejected",
     "feed-31d2b4502088fe1b02459012": "rejected",
-    "feed-07183e685a057efd812c23bc": "attempted"
+    "feed-07183e685a057efd812c23bc": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -9958,8 +9958,8 @@
       "source_id": "tanzaniainvest-com",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.031176",
       "actual_usd": "0.031176",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -9985,7 +9985,8 @@
           "No clear business-impact signal": -15,
           "Freshness": 11.96
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-26T22:59:26.522703+00:00",
