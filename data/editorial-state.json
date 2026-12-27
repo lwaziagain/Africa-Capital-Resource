@@ -10195,11 +10195,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2026-12-27T09:21:07.151265+00:00",
+  "last_run": "2026-12-27T16:32:33.356959+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "4.120974",
-  "daily_attempts": 6,
+  "month_accounted_usd": "4.140714",
+  "daily_attempts": 8,
   "selection_preview": [
     {
       "id": "feed-d0f33e190480ef6ef51f275e",
