@@ -3596,7 +3596,38 @@
     "feed-b253222125bc3a0f206b90a9": "outside_freshness_window",
     "feed-7e4af9cfc1d02dfd43a70ecd": "outside_freshness_window",
     "feed-7706abf71403a73a1cf164d5": "rejected",
-    "feed-a7419a01ef202245dd461bfe": "rejected"
+    "feed-a7419a01ef202245dd461bfe": "rejected",
+    "feed-3065288e52bc84785420720e": "outside_freshness_window",
+    "feed-119ce6de51e350d1123da1c1": "outside_freshness_window",
+    "feed-c75e5846a7e874f2b35ee030": "outside_freshness_window",
+    "feed-1c0fb160e107bd3ffa36a80e": "outside_freshness_window",
+    "feed-1580c42b258ad924c476a53b": "outside_freshness_window",
+    "feed-1d4d0c9f95a7b5a3eb0fc79a": "outside_freshness_window",
+    "feed-3bb5df67573179a9db2fb88a": "outside_freshness_window",
+    "feed-f3ac8518be76f5094177796b": "outside_freshness_window",
+    "feed-343b563b787b2797308807bf": "outside_freshness_window",
+    "feed-4e1b8e6b273082a5a371b44c": "outside_freshness_window",
+    "feed-c6e60d95ac987552799e7abb": "outside_freshness_window",
+    "feed-1f22d8516036f1eb70987221": "outside_freshness_window",
+    "feed-f959ddfc7124d2ee4f913d6c": "outside_freshness_window",
+    "feed-beb8474244d7cbf71023e2bd": "outside_freshness_window",
+    "feed-b37a4d865ff6b9e92187727b": "outside_freshness_window",
+    "feed-5521e7efba5c272f8244a382": "outside_freshness_window",
+    "feed-0a917f264aa164501bb7105e": "outside_freshness_window",
+    "feed-59baf93e3d20976b243990b3": "outside_freshness_window",
+    "feed-dbc0f2a01270198b16ef843f": "outside_freshness_window",
+    "feed-60da3848900db8306653da34": "outside_freshness_window",
+    "feed-d717ce9db98aebee4494af31": "outside_freshness_window",
+    "feed-2984b7de92f3bb49f077a7d7": "outside_freshness_window",
+    "feed-397875b912a530a3b82cd954": "outside_freshness_window",
+    "feed-820aa4356597db5b19693c37": "outside_freshness_window",
+    "feed-b886f089f46b522aca519655": "outside_freshness_window",
+    "feed-02280344ce12036bbee54755": "outside_freshness_window",
+    "feed-450ef920d3814ee5e62af53b": "outside_freshness_window",
+    "feed-37da13b3aa9022dfd13f119c": "outside_freshness_window",
+    "feed-9cc2a1a12df05b50f5d7cb07": "outside_freshness_window",
+    "feed-39ec710975fdd819789bfaa1": "outside_freshness_window",
+    "feed-8e33e7d4124a0f83801f4fd9": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5024,7 +5055,8 @@
     "7142c136067a04653b8dc2707c0112ea3aa54228629a0275c28e5c8f9adeb80b",
     "3fd9913c6770369c26414b67fc8cade242b22d0ea03304a9f98f17bece1730b7",
     "7706abf71403a73a1cf164d54af08659a06bf95c508ab848f7cb1155fd6bcb3b",
-    "a7419a01ef202245dd461bfeb0f3d0e11b3c649b79c979f905afb9bbde4ca0b2"
+    "a7419a01ef202245dd461bfeb0f3d0e11b3c649b79c979f905afb9bbde4ca0b2",
+    "8e33e7d4124a0f83801f4fd9546ebc7e0d482ed4d526a037d0fde055247d7b64"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -10422,6 +10454,29 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-8e33e7d4124a0f83801f4fd9": {
+      "started_at": "2026-12-28T18:53:59.392107+00:00",
+      "source_id": "tanzaniainvest-com",
+      "category": "banking",
+      "country": "Tanzania",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-8e33e7d4124a0f83801f4fd9",
+        "version": "interest-popularity-v2",
+        "score": 53.78,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Reported concrete development": 10,
+          "Freshness": 7.78
+        }
+      }
     }
   },
   "last_run": "2026-12-28T07:58:13.282432+00:00",
@@ -10431,49 +10486,55 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-a7419a01ef202245dd461bfe",
+      "id": "feed-8e33e7d4124a0f83801f4fd9",
       "version": "interest-popularity-v2",
-      "score": -3.02,
+      "score": 53.78,
       "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.98
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Reported concrete development": 10,
+        "Freshness": 7.78
       }
     },
     {
-      "id": "feed-f12dfa80b0749ad9182b84c4",
+      "id": "feed-07bdf62d48a2fe09739b483f",
       "version": "interest-popularity-v2",
-      "score": -3.18,
+      "score": 44.62,
       "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.82
-      }
-    },
-    {
-      "id": "feed-713df38b17b97d093d82527b",
-      "version": "interest-popularity-v2",
-      "score": -3.24,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.76
-      }
-    },
-    {
-      "id": "feed-05f3d160f90ca3fad9eeb128",
-      "version": "interest-popularity-v2",
-      "score": -3.37,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.63
-      }
-    },
-    {
-      "id": "feed-10043401fdafb85223c3b269",
-      "version": "interest-popularity-v2",
-      "score": -5.01,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 11.99,
+        "Essential services or productive capacity": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 10.62,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-274cf391f48ef1b3cc8b228f",
+      "version": "interest-popularity-v2",
+      "score": 44.11,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Explicit African relevance": 18,
+        "Freshness": 10.11,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-1ff6434068cf3474435ae22f",
+      "version": "interest-popularity-v2",
+      "score": 21.87,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Freshness": 11.87,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-7643399273fa5717bf2e3382",
+      "version": "interest-popularity-v2",
+      "score": -3.27,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.73
       }
     }
   ]
