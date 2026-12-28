@@ -3586,7 +3586,7 @@
     "feed-91d0eec8c1aef8280ff2dabf": "outside_freshness_window",
     "feed-dbedc5804975c5c36caadcd0": "rejected",
     "feed-e46b2dde825b4789d8cd87f1": "rejected",
-    "feed-7142c136067a04653b8dc270": "attempted"
+    "feed-7142c136067a04653b8dc270": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10281,8 +10281,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004614",
       "actual_usd": "0.004614",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10303,7 +10303,8 @@
           "Reported concrete development": 10,
           "Freshness": 10.99
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-27T20:57:17.017457+00:00",
