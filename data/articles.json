@@ -1,5 +1,150 @@
 [
   {
+    "id": "feed-7142c136067a04653b8dc270",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "TAQA Arabia acquires 10% stake in Quick Fuel as NSPO finalises partnership agreements",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:51:29+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "TAQA Arabia acquires 10% stake in Quick Fuel as NSPO finalises partnership agreements",
+        "url": "https://dailynewsegypt.com/2026/12/27/taqa-arabia-acquires-10-stake-in-quick-fuel-as-nspo-finalises-partnership-agreements/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-dcc87265b84049719b7993f6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Sule frees 15 inmates to mark 67th birthday",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:47:29+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Sule frees 15 inmates to mark 67th birthday",
+        "url": "https://businessday.ng/news-2/article/sule-frees-15-inmates-to-mark-67th-birthday/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-ca48e8b782889eb6800e32a5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, Türkiye, Saudi Arabia, Qatar, Pakistan, Kuwait voice alarm over RSF crossing from Ethiopia",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:40:21+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, Türkiye, Saudi Arabia, Qatar, Pakistan, Kuwait voice alarm over RSF crossing from Ethiopia",
+        "url": "https://dailynewsegypt.com/2026/12/27/egypt-turkiye-saudi-arabia-qatar-pakistan-kuwait-voice-alarm-over-rsf-crossing-from-ethiopia/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-ff0a6f0a2df28aaed33ffb51",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Protesters petition DSS, police over alleged storming of Kano court",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:35:41+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Protesters petition DSS, police over alleged storming of Kano court",
+        "url": "https://businessday.ng/news-2/article/protesters-petition-dss-police-over-alleged-storming-of-kano-court/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-3fd9913c6770369c26414b67",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, Bahrain seek to double bilateral trade, expand investment partnerships",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:35:29+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, Bahrain seek to double bilateral trade, expand investment partnerships",
+        "url": "https://dailynewsegypt.com/2026/12/27/egypt-bahrain-seek-to-double-bilateral-trade-expand-investment-partnerships/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "feed-a8ea605964d123e744dda850",
     "kind": "syndicated",
     "status": "published",
@@ -25,6 +170,93 @@
         "url": "https://nairametrics.com/2026/12/27/apc-accuses-peter-obi-of-dodging-questions-over-asset-declaration/",
         "date": "2026-12-27",
         "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "feed-7309c3b4d595cbcf2b0d032b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "HAF Holding, Software House Solutions partner to introduce digital ID verification in Egypt’s gold market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:28:14+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "HAF Holding, Software House Solutions partner to introduce digital ID verification in Egypt’s gold market",
+        "url": "https://dailynewsegypt.com/2026/12/27/haf-holding-software-house-solutions-partner-to-introduce-digital-id-verification-in-egypts-gold-market/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-992d6ef025b6095fb41d0098",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "DP World appoints Nancy El Baroudy as Communications, Sustainability Director for Egypt, Levant",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:20:35+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "DP World appoints Nancy El Baroudy as Communications, Sustainability Director for Egypt, Levant",
+        "url": "https://dailynewsegypt.com/2026/12/27/dp-world-appoints-nancy-el-baroudy-as-communications-sustainability-director-for-egypt-levant/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-9ba9368fa6f11040ad25716c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Culture must reach every region, Konsowa tells New Valley conference",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-27T20:11:59+00:00",
+    "collectedAt": "2026-12-28T00:52:41+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Culture must reach every region, Konsowa tells New Valley conference",
+        "url": "https://dailynewsegypt.com/2026/12/27/culture-must-reach-every-region-konsowa-tells-new-valley-conference-2/",
+        "date": "2026-12-27",
+        "checked": "2026-12-28"
       }
     ]
   },
@@ -86764,238 +86996,6 @@
         "url": "https://businessday.ng/life/article/saraki-warns-abdulrazaq-against-intimidating-kwara-royal-fathers/",
         "date": "2026-11-29",
         "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-0697d9129a5588c010c84008",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TUC threatens action over 14-year pension remittance failure, workers’ welfare in Rivers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "personal-finance",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T01:45:23+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "TUC threatens action over 14-year pension remittance failure, workers’ welfare in Rivers",
-        "url": "https://businessday.ng/life/article/tuc-threatens-action-over-14-year-pension-remittance-failure-workers-welfare-in-rivers/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-68e3357fd53d9364bfecca5d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "African stories deserve a place on global animation, entertainment industry – Solesi",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T01:40:36+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "African stories deserve a place on global animation, entertainment industry – Solesi",
-        "url": "https://businessday.ng/life/article/african-stories-deserve-a-place-on-global-animation-entertainment-industry-solesi/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-9a0b02779deb81e4320ffd4e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Come to Singapore, Understand Asia: Singapore as a Gateway to the Region",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T01:00:00+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Come to Singapore, Understand Asia: Singapore as a Gateway to the Region",
-        "url": "https://businesspost.ng/media-outreach/come-to-singapore-understand-asia-singapore-as-a-gateway-to-the-region/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-d9a767a4095f708aa11467c8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "INEC says Edo mock accreditation successful despite late arrival of materials",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T19:46:57+00:00",
-    "collectedAt": "2026-11-28T21:14:09+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "INEC says Edo mock accreditation successful despite late arrival of materials",
-        "url": "https://businessday.ng/news/article/inec-says-edo-mock-accreditation-successful-despite-late-arrival-of-materials/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-658525062d146966d5adf9c1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Kano graduates first batch of National Forest Guards to strengthen border security",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T19:42:00+00:00",
-    "collectedAt": "2026-11-28T21:14:09+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Kano graduates first batch of National Forest Guards to strengthen border security",
-        "url": "https://businessday.ng/news/article/kano-graduates-first-batch-of-national-forest-guards-to-strengthen-border-security/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-009bf8ef187f00bc9efbb3f6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "​INEC mock election records poor turnout in Anambra, polling units empty as officials arrive ate",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T19:34:28+00:00",
-    "collectedAt": "2026-11-28T21:14:09+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "​INEC mock election records poor turnout in Anambra, polling units empty as officials arrive ate",
-        "url": "https://businessday.ng/news/article/inec-mock-election-records-poor-turnout-in-anambra-polling-units-empty-as-officials-arrive-ate/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-faa87459d3be86162262dade",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Adebule’s death throws APC’s Lagos West ticket into 14-day deadline contest",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T19:30:08+00:00",
-    "collectedAt": "2026-11-28T21:14:09+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Adebule’s death throws APC’s Lagos West ticket into 14-day deadline contest",
-        "url": "https://businessday.ng/politics/article/adebules-death-throws-apcs-lagos-west-ticket-into-14-day-deadline-contest/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "id": "feed-a188f5713734cdf7a8ae046c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Egypt seeks to turn AfCFTA into investment, trade opportunities",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-28",
-    "eventDate": "",
-    "publishedAt": "2026-11-28T19:05:35+00:00",
-    "collectedAt": "2026-11-28T21:14:09+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Egypt seeks to turn AfCFTA into investment, trade opportunities",
-        "url": "https://dailynewsegypt.com/2026/11/28/egypt-seeks-to-turn-afcfta-into-investment-trade-opportunities/",
-        "date": "2026-11-28",
-        "checked": "2026-11-28"
       }
     ]
   }
