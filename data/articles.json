@@ -1,5 +1,440 @@
 [
   {
+    "id": "feed-2baca8e2f8896797c9770774",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Chile to review Anglo, Codelco copper mine pact",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Chile to review Anglo, Codelco copper mine pact",
+        "url": "https://miningmx.com/2026-12-28-chile-to-review-anglo-codelco-copper-mine-pact",
+        "date": "",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-10043401fdafb85223c3b269",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gold price slump squeezes India's jewellery-backed borrowers",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": null,
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "miningmx-com",
+    "sources": [
+      {
+        "name": "Miningmx",
+        "title": "Gold price slump squeezes India's jewellery-backed borrowers",
+        "url": "https://miningmx.com/2026-12-28-gold-price-slump-squeezes-india-s-jewellery-backed-borrowers",
+        "date": "",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-a7419a01ef202245dd461bfe",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "What the US chip export bill means for the rest of the world",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:53:38+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "What the US chip export bill means for the rest of the world",
+        "url": "https://techcentral.co.za/us-chip-export-bill-global-impact/289878/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-cdc48d2734dd2e563115a688",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BREAKING: Trump announces US military strike on Cuba, claims destruction of Havana naval shipyard",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:39:54+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "BREAKING: Trump announces US military strike on Cuba, claims destruction of Havana naval shipyard",
+        "url": "https://nairametrics.com/2026/12/28/trump-announces-us-military-strike-on-cuba-claims-destruction-of-havana-naval-shipyard/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-6417f804a7b9640eb4fbad4e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Bimbo Ademoye’s ‘A Child Called Stay’ crosses 25 million YouTube views",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:35:49+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Bimbo Ademoye’s ‘A Child Called Stay’ crosses 25 million YouTube views",
+        "url": "https://nairametrics.com/2026/12/28/bimbo-ademoyes-a-child-called-stay-crosses-25-million-youtube-views/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-cdb9391019febfc9d2f293cb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "ONICCIMA demands comprehensive Onitsha harbour industrial estate master plan to prevent flooding",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:20:01+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "ONICCIMA demands comprehensive Onitsha harbour industrial estate master plan to prevent flooding",
+        "url": "https://businessday.ng/news-2/article/oniccima-demands-comprehensive-onitsha-harbour-industrial-estate-master-plan-to-prevent-flooding/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-f12dfa80b0749ad9182b84c4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ten NGX companies face shareholding shake-up over free float rules",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:15:00+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Ten NGX companies face shareholding shake-up over free float rules",
+        "url": "https://businessday.ng/companies/article/ten-ngx-companies-face-shareholding-shake-up-over-free-float-rules/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-f89df9c3f872f8a6e5c1878e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ten listed companies to watch in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:14:00+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Ten listed companies to watch in 2027",
+        "url": "https://businessday.ng/companies/article/ten-listed-companies-to-watch-in-2027/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-ef67e27b993b761f4cf089fb",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "HBM Nigeria trains 120 persons with disabilities in vocational, entrepreneurial skills",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T07:10:30+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "HBM Nigeria trains 120 persons with disabilities in vocational, entrepreneurial skills",
+        "url": "https://businessday.ng/companies/article/hbm-nigeria-trains-120-persons-with-disabilities-in-vocational-entrepreneurial-skills/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-713df38b17b97d093d82527b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AI fear: Everyone’s a zealot but me",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T06:59:09+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "AI fear: Everyone’s a zealot but me",
+        "url": "https://techcentral.co.za/ai-fear-everyones-a-zealot-but-me/289872/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-dc6e3812b9e0feab17b22be6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s modern grocery race heats up as French giant enters fray",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T06:58:35+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s modern grocery race heats up as French giant enters fray",
+        "url": "https://businessday.ng/companies/article/nigerias-modern-grocery-race-heats-up-as-french-giant-enters-fray/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-05f3d160f90ca3fad9eeb128",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SA among world's least prepared for AI apocalypse",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "tech",
+    "also": [],
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T06:28:36+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "itweb-co-za",
+    "sources": [
+      {
+        "name": "ITWeb",
+        "title": "SA among world's least prepared for AI apocalypse",
+        "url": "https://www.itweb.co.za/article/sa-among-worlds-least-prepared-for-ai-apocalypse/G98YdqLGexAMX2PD",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-a1f3b88e8ab6969f28e174f4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s FX reserves shed $2.55 billion in 17 trading days, fall below $51 billion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T06:09:57+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s FX reserves shed $2.55 billion in 17 trading days, fall below $51 billion",
+        "url": "https://nairametrics.com/2026/12/28/nigerias-fx-reserves-shed-2-55-billion-in-17-trading-days-fall-below-51-billion/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-fadb02762f86c93425160017",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Borrowed growth: inside Africa’s startup debt boom",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "startups",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T06:00:54+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "disruptafrica-com",
+    "sources": [
+      {
+        "name": "Disrupt Africa",
+        "title": "Borrowed growth: inside Africa’s startup debt boom",
+        "url": "https://disruptafrica.com/2026/12/28/borrowed-growth-inside-africas-startup-debt-boom/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-1349849cb7b157c425572102",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Police mandate advance notification for large gatherings after deadly stampedes",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-28",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T05:41:14+00:00",
+    "collectedAt": "2026-12-28T07:56:13+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Police mandate advance notification for large gatherings after deadly stampedes",
+        "url": "https://nairametrics.com/2026/12/28/police-mandate-advance-notification-for-large-gatherings-after-deadly-stampedes/",
+        "date": "2026-12-28",
+        "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "feed-7142c136067a04653b8dc270",
     "kind": "syndicated",
     "status": "published",
@@ -86559,441 +86994,6 @@
         "name": "Nairametrics",
         "title": "Nigeria’s foreign reserves lose $1.18 billion in 24 days, fall to $53.99 billion",
         "url": "https://nairametrics.com/2026/11/29/nigerias-foreign-reserves-lose-1-18-billion-in-24-days-fall-to-53-99-billion/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-215214d11f0216872111c33e",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T11:31:10+00:00",
-    "collectedAt": "2026-11-29T19:07:26+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
-        "url": "https://nairametrics.com/2026/11/29/ncdmb-commissions-monarch-alloys-lagos-plant-after-80-million-investment/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-4faaf410bd3bb1da34431539",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Before the ballots: Yayi’s invitation to accountability",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T10:46:49+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Before the ballots: Yayi’s invitation to accountability",
-        "url": "https://businessday.ng/life/article/before-the-ballots-yayis-invitation-to-accountability/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-2154f96e7eef0aad7778f909",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Akande Oluwatobi, Favour Emmanuel win N500,000 for Air Peace Rebrand Challenge at Think UX 2026",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T10:36:39+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Akande Oluwatobi, Favour Emmanuel win N500,000 for Air Peace Rebrand Challenge at Think UX 2026",
-        "url": "https://businessday.ng/aviation/article/akande-oluwatobi-favour-emmanuel-win-n500000-for-air-peace-rebrand-challenge-at-think-ux-2026/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-901a9d67636caee5210f7b60",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Streetbound: How a city can close its doors on homelessness",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T10:30:18+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Streetbound: How a city can close its doors on homelessness",
-        "url": "https://businessday.ng/life/article/streetbound-how-a-city-can-close-its-doors-on-homelessness/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-a30dadd6a95043de5582bcc6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Plateau parties delay campaigns, await presidential campaign council inauguration despite INEC nod",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T10:27:16+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Plateau parties delay campaigns, await presidential campaign council inauguration despite INEC nod",
-        "url": "https://businessday.ng/politics/article/plateau-parties-delay-campaigns-await-presidential-campaign-council-inauguration-despite-inec-nod/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-35b2ede7e8321c2c8ccca971",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Akande’s 10-year proposal for Tinubu presidency sparks fresh constitutional intrigues",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T10:20:22+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Akande’s 10-year proposal for Tinubu presidency sparks fresh constitutional intrigues",
-        "url": "https://businessday.ng/politics/article/akandes-10-year-proposal-for-tinubu-presidency-sparks-fresh-constitutional-intrigues/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-316224d3bfb67b951e11671d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T10:12:22+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities",
-        "url": "https://nairametrics.com/2026/11/29/nigerian-fmcg-stocks-rally-71-4-as-sector-begins-real-growth-recovery-sbg-securities/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-ecb44d211e3734801d99a691",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Moniepoint CEO warns AI could displace millions of white-collar workers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T09:55:08+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Moniepoint CEO warns AI could displace millions of white-collar workers",
-        "url": "https://nairametrics.com/2026/11/29/moniepoint-ceo-warns-ai-could-displace-millions-of-white-collar-workers/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-a30ae3375d0a49765515be81",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T09:37:44+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
-        "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-9931c8b73bce0627095cbaa9",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzanian Government Increases Shareholding in Mortgage Refinance Company to 27.73% and Becomes Largest Shareholder",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T07:44:47+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzanian Government Increases Shareholding in Mortgage Refinance Company to 27.73% and Becomes Largest Shareholder",
-        "url": "https://www.tanzaniainvest.com/construction/realestate/government-otr-tmrc-stake",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-012da8edc3abf85ee26bb1cb",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Why converting crypto to naira remains difficult – MyPadi AI CEO",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "crypto",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T07:40:48+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Why converting crypto to naira remains difficult – MyPadi AI CEO",
-        "url": "https://nairametrics.com/2026/11/29/why-converting-crypto-to-naira-remains-difficult-mypadi-ai-ceo/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-bb61fbf92e1c2e59331fed6a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TCN announces two-day electricity outage on Katsina-Daura line for railway project",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T06:46:41+00:00",
-    "collectedAt": "2026-11-29T10:55:05+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "TCN announces two-day electricity outage on Katsina-Daura line for railway project",
-        "url": "https://nairametrics.com/2026/11/29/tcn-announces-two-day-electricity-outage-on-katsina-daura-line-for-railway-project/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-24cc3cc88cc4f0a42737d13f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Otti flags off 2026 Abia Secondary Schools Games with torch lighting",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T01:57:23+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Otti flags off 2026 Abia Secondary Schools Games with torch lighting",
-        "url": "https://businessday.ng/life/article/otti-flags-off-2026-abia-secondary-schools-games-with-torch-lighting/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-f9f7b64d1f8545f879e8639f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s improving fundamentals strengthen prospects for monetary easing",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T01:51:59+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Nigeria’s improving fundamentals strengthen prospects for monetary easing",
-        "url": "https://businessday.ng/life/article/nigerias-improving-fundamentals-strengthen-prospects-for-monetary-easing/",
-        "date": "2026-11-29",
-        "checked": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "id": "feed-3eb5f35e8e1a99a47fd3a091",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Saraki warns Abdulrazaq against intimidating Kwara royal fathers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-29",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T01:49:37+00:00",
-    "collectedAt": "2026-11-29T02:34:01+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Saraki warns Abdulrazaq against intimidating Kwara royal fathers",
-        "url": "https://businessday.ng/life/article/saraki-warns-abdulrazaq-against-intimidating-kwara-royal-fathers/",
         "date": "2026-11-29",
         "checked": "2026-11-29"
       }
