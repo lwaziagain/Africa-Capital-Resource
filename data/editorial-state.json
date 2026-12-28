@@ -3595,7 +3595,8 @@
     "feed-f2d6da81f7bfe1ff798be547": "outside_freshness_window",
     "feed-b253222125bc3a0f206b90a9": "outside_freshness_window",
     "feed-7e4af9cfc1d02dfd43a70ecd": "outside_freshness_window",
-    "feed-7706abf71403a73a1cf164d5": "rejected"
+    "feed-7706abf71403a73a1cf164d5": "rejected",
+    "feed-a7419a01ef202245dd461bfe": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5022,7 +5023,8 @@
     "e46b2dde825b4789d8cd87f19441c3bf5da5f674592c0f7671cc6437bd897977",
     "7142c136067a04653b8dc2707c0112ea3aa54228629a0275c28e5c8f9adeb80b",
     "3fd9913c6770369c26414b67fc8cade242b22d0ea03304a9f98f17bece1730b7",
-    "7706abf71403a73a1cf164d54af08659a06bf95c508ab848f7cb1155fd6bcb3b"
+    "7706abf71403a73a1cf164d54af08659a06bf95c508ab848f7cb1155fd6bcb3b",
+    "a7419a01ef202245dd461bfeb0f3d0e11b3c649b79c979f905afb9bbde4ca0b2"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -10385,6 +10387,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-a7419a01ef202245dd461bfe": {
+      "started_at": "2026-12-28T07:57:37.899610+00:00",
+      "source_id": "techcentral-co-za",
+      "category": "tech",
+      "country": "South Africa",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-a7419a01ef202245dd461bfe",
+        "version": "interest-popularity-v2",
+        "score": -3.02,
+        "signals": {
+          "No clear business-impact signal": -15,
+          "Freshness": 11.98
+        }
+      }
     }
   },
   "last_run": "2026-12-28T00:54:12.400402+00:00",
@@ -10393,55 +10416,6 @@
   "month_accounted_usd": "4.229656",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-7706abf71403a73a1cf164d5",
-      "version": "interest-popularity-v2",
-      "score": 18.89,
-      "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Freshness": 8.89,
-        "Publisher already attempted today": -8,
-        "Country already attempted today": -2
-      }
-    },
-    {
-      "id": "feed-5ee2fdd6944ccdc3a4846f11",
-      "version": "interest-popularity-v2",
-      "score": -0.28,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 8.72,
-        "Listed as popular by the publisher": 18,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      },
-      "popularity": {
-        "sourceId": "dailynewsegypt-com",
-        "listUrl": "https://dailynewsegypt.com/",
-        "label": "Most Popular in This Month",
-        "observedAt": "2026-12-28T07:57:18.685128+00:00"
-      }
-    },
-    {
-      "id": "feed-310b631aadca1f3b474a7ea8",
-      "version": "interest-popularity-v2",
-      "score": -0.29,
-      "signals": {
-        "No clear business-impact signal": -15,
-        "Freshness": 8.71,
-        "Listed as popular by the publisher": 18,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -2,
-        "Country already attempted today": -2
-      },
-      "popularity": {
-        "sourceId": "dailynewsegypt-com",
-        "listUrl": "https://dailynewsegypt.com/",
-        "label": "Most Popular in This Month",
-        "observedAt": "2026-12-28T07:57:18.685128+00:00"
-      }
-    },
     {
       "id": "feed-a7419a01ef202245dd461bfe",
       "version": "interest-popularity-v2",
@@ -10458,6 +10432,34 @@
       "signals": {
         "No clear business-impact signal": -15,
         "Freshness": 11.82
+      }
+    },
+    {
+      "id": "feed-713df38b17b97d093d82527b",
+      "version": "interest-popularity-v2",
+      "score": -3.24,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.76
+      }
+    },
+    {
+      "id": "feed-05f3d160f90ca3fad9eeb128",
+      "version": "interest-popularity-v2",
+      "score": -3.37,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.63
+      }
+    },
+    {
+      "id": "feed-10043401fdafb85223c3b269",
+      "version": "interest-popularity-v2",
+      "score": -5.01,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.99,
+        "Topic already attempted today": -2
       }
     }
   ]
