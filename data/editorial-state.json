@@ -10395,7 +10395,7 @@
       "country": "South Africa",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0.02159",
+      "actual_usd": "0.03981",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
@@ -10405,10 +10405,13 @@
           "output_tokens": 1679
         },
         "draft": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.01822",
+          "input_tokens": 3305,
+          "output_tokens": 1161
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-a7419a01ef202245dd461bfe",
         "version": "interest-popularity-v2",
