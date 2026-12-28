@@ -3627,7 +3627,8 @@
     "feed-37da13b3aa9022dfd13f119c": "outside_freshness_window",
     "feed-9cc2a1a12df05b50f5d7cb07": "outside_freshness_window",
     "feed-39ec710975fdd819789bfaa1": "outside_freshness_window",
-    "feed-8e33e7d4124a0f83801f4fd9": "rejected"
+    "feed-8e33e7d4124a0f83801f4fd9": "rejected",
+    "feed-07bdf62d48a2fe09739b483f": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5056,7 +5057,8 @@
     "3fd9913c6770369c26414b67fc8cade242b22d0ea03304a9f98f17bece1730b7",
     "7706abf71403a73a1cf164d54af08659a06bf95c508ab848f7cb1155fd6bcb3b",
     "a7419a01ef202245dd461bfeb0f3d0e11b3c649b79c979f905afb9bbde4ca0b2",
-    "8e33e7d4124a0f83801f4fd9546ebc7e0d482ed4d526a037d0fde055247d7b64"
+    "8e33e7d4124a0f83801f4fd9546ebc7e0d482ed4d526a037d0fde055247d7b64",
+    "07bdf62d48a2fe09739b483ff7a9001ba9a1fc3a14bc4491a226e8e8d0c55fc9"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -10485,6 +10487,29 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-07bdf62d48a2fe09739b483f": {
+      "started_at": "2026-12-28T18:53:59.392107+00:00",
+      "source_id": "nairametrics-com",
+      "category": "tech",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-07bdf62d48a2fe09739b483f",
+        "version": "interest-popularity-v2",
+        "score": 44.62,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 10.62,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-28T07:58:13.282432+00:00",
@@ -10493,17 +10518,6 @@
   "month_accounted_usd": "4.274340",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-8e33e7d4124a0f83801f4fd9",
-      "version": "interest-popularity-v2",
-      "score": 53.78,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Reported concrete development": 10,
-        "Freshness": 7.78
-      }
-    },
     {
       "id": "feed-07bdf62d48a2fe09739b483f",
       "version": "interest-popularity-v2",
@@ -10543,6 +10557,16 @@
       "signals": {
         "No clear business-impact signal": -15,
         "Freshness": 11.73
+      }
+    },
+    {
+      "id": "feed-a2f034500fc0ffbaca2fc0a1",
+      "version": "interest-popularity-v2",
+      "score": -5.01,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.99,
+        "Topic already attempted today": -2
       }
     }
   ]
