@@ -3628,7 +3628,7 @@
     "feed-9cc2a1a12df05b50f5d7cb07": "outside_freshness_window",
     "feed-39ec710975fdd819789bfaa1": "outside_freshness_window",
     "feed-8e33e7d4124a0f83801f4fd9": "rejected",
-    "feed-07bdf62d48a2fe09739b483f": "attempted"
+    "feed-07bdf62d48a2fe09739b483f": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10493,8 +10493,8 @@
       "source_id": "nairametrics-com",
       "category": "tech",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.036574",
       "actual_usd": "0.036574",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10522,7 +10522,8 @@
           "Freshness": 10.62,
           "Topic already attempted today": -2
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-28T07:58:13.282432+00:00",
