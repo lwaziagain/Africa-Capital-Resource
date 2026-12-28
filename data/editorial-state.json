@@ -10315,14 +10315,17 @@
       "country": "Egypt",
       "status": "reserved",
       "accounted_usd": "0.462288",
-      "actual_usd": "0",
+      "actual_usd": "0.024384",
       "model": "claude-sonnet-5-5",
       "stages": {
         "facts": {
-          "status": "reserved"
+          "status": "received",
+          "cost_usd": "0.024384",
+          "input_tokens": 2612,
+          "output_tokens": 1916
         }
       },
-      "ambiguous_charge": true,
+      "ambiguous_charge": false,
       "selection": {
         "id": "feed-3fd9913c6770369c26414b67",
         "version": "interest-popularity-v2",
