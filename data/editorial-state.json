@@ -3647,7 +3647,7 @@
     "feed-e1631dde081128d6e2cd23a7": "outside_freshness_window",
     "feed-a503244c7f5c358fe0d25e4f": "outside_freshness_window",
     "feed-43083f70f9f6b229021a8028": "outside_freshness_window",
-    "feed-387300313abf6cfb5401793e": "attempted"
+    "feed-387300313abf6cfb5401793e": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10623,8 +10623,8 @@
       "source_id": "miningmx-com",
       "category": "banking",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.002732",
       "actual_usd": "0.002732",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10646,7 +10646,8 @@
           "Quantified financial development": 5,
           "Freshness": 11.99
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-29T02:19:33.834679+00:00",
