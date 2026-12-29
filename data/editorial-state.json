@@ -3659,7 +3659,7 @@
     "feed-4a96b604b3b95a0149dd754b": "outside_freshness_window",
     "feed-80b8a46c6d2f69002a8ae61c": "outside_freshness_window",
     "feed-cf0ab9d1d2e8b12b1e853170": "outside_freshness_window",
-    "feed-2f2a67f0ee0e43c7150dbef6": "attempted"
+    "feed-2f2a67f0ee0e43c7150dbef6": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10704,8 +10704,8 @@
       "source_id": "nairametrics-com",
       "category": "economy",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.060312",
       "actual_usd": "0.060312",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10741,7 +10741,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -2
         }
-      }
+      },
+      "reason": "Draft failed automated factual/editorial review."
     }
   },
   "last_run": "2026-12-29T09:57:49.015673+00:00",
