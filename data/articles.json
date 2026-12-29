@@ -1,5 +1,469 @@
 [
   {
+    "id": "feed-7fe0198d358aca0bdf613ecf",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Gain City Opens Its New, Bigger & Better Development to Date, a 10-Storey Megastore in Tampines",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-29T01:00:00+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Gain City Opens Its New, Bigger & Better Development to Date, a 10-Storey Megastore in Tampines",
+        "url": "https://businesspost.ng/media-outreach/gain-city-opens-its-new-bigger-better-development-to-date-a-10-storey-megastore-in-tampines/",
+        "date": "2026-12-29",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-b09d59de873344cde98de599",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FEC to approve $74.50 oil benchmark, 1.92 mbpd target ahead of 2027 budget presentation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T23:25:49+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FEC to approve $74.50 oil benchmark, 1.92 mbpd target ahead of 2027 budget presentation",
+        "url": "https://businessday.ng/news-2/article/fec-to-approve-74-50-oil-benchmark-1-92-mbpd-target-ahead-of-2027-budget-presentation/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-f7a526f088d96a26a666fbd2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "JAMB appeals ruling nullifying 16-year minimum admission age policy",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T23:02:52+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "JAMB appeals ruling nullifying 16-year minimum admission age policy",
+        "url": "https://businessday.ng/education/article/jamb-appeals-ruling-nullifying-16-year-minimum-admission-age-policy/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-94182b62f937d05fd093e099",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "10 things to know about the US strike on Cuba",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T22:22:33+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "10 things to know about the US strike on Cuba",
+        "url": "https://businessday.ng/world/article/10-things-to-know-about-the-us-strike-on-cuba/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-0052025cdafa47e1efde01f2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt’s post-IMF growth plan begins with $5.7bn due to the Fund by 2030",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T20:39:06+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt’s post-IMF growth plan begins with $5.7bn due to the Fund by 2030",
+        "url": "https://dailynewsegypt.com/2026/12/28/egypt-post-imf-growth-plan-begins-with-5-7bn-due-to-fund-by-2030/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-34e12d01430cccfa4206412f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "London tops global sports cities ranking, Dubai places 18th",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T20:10:35+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "London tops global sports cities ranking, Dubai places 18th",
+        "url": "https://businessday.ng/sports/article/london-tops-global-sports-cities-ranking-dubai-places-18th/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-8ef40f6cee3e314b5b92a4f7",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Madbouly reviews funding for strategic reserves of fuel and basic goods",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T20:03:09+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Madbouly reviews funding for strategic reserves of fuel and basic goods",
+        "url": "https://dailynewsegypt.com/2026/12/28/madbouly-reviews-funding-for-strategic-reserves-of-fuel-and-basic-goods/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-06121dd67ad43cfdf17b2a30",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt, Syria seek joint industrial investments, integration of production chains",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:57:41+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt, Syria seek joint industrial investments, integration of production chains",
+        "url": "https://dailynewsegypt.com/2026/12/28/egypt-syria-seek-joint-industrial-investments-integration-of-production-chains/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-b87600f183468918d3e36356",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Damascus business forum draws 290 executives as Egypt and Syria set reconstruction timelines",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:55:00+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Damascus business forum draws 290 executives as Egypt and Syria set reconstruction timelines",
+        "url": "https://dailynewsegypt.com/2026/12/28/damascus-business-forum-draws-290-executives-as-egypt-and-syria-set-reconstruction-timelines/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-ffaffd5b9ba576bb9da819b2",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Abdelatty meets Sharaa in Damascus, demands Israeli withdrawal from Syrian territory",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:50:43+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Abdelatty meets Sharaa in Damascus, demands Israeli withdrawal from Syrian territory",
+        "url": "https://dailynewsegypt.com/2026/12/28/abdelatty-meets-sharaa-in-damascus-demands-israeli-withdrawal-from-syrian-territory/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-472afad56eb2397d928b84da",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Opinion | Around the Word: How Dictionaries Defined 2026’s Anxieties and Aspirations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:43:50+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Opinion | Around the Word: How Dictionaries Defined 2026’s Anxieties and Aspirations",
+        "url": "https://dailynewsegypt.com/2026/12/28/opinion-around-the-word-how-dictionaries-defined-2026s-anxieties-and-aspirations/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-89bec9c50c08d9e29ef99b18",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CI Capital advises NSPO on TAQA Arabia’s acquisition of 10% stake in Quick Fuel",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:37:46+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "CI Capital advises NSPO on TAQA Arabia’s acquisition of 10% stake in Quick Fuel",
+        "url": "https://dailynewsegypt.com/2026/12/28/ci-capital-advises-nspo-on-taqa-arabias-acquisition-of-10-stake-in-quick-fuel/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-5ada89209338f0155097460c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Human development at heart of Egypt’s Economic Transformation Programme",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:35:40+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Human development at heart of Egypt’s Economic Transformation Programme",
+        "url": "https://dailynewsegypt.com/2026/12/28/human-development-at-heart-of-egypts-economic-transformation-programme/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-42867de0ef09ce096520ef19",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Making reform work: Lessons from business registration",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:35:34+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Making reform work: Lessons from business registration",
+        "url": "https://businessday.ng/life/article/making-reform-work-lessons-from-business-registration/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-8dcea327a0a931bad729c8e6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Three days left to apply for amicable settlement of tax disputes: ETA",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:32:40+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Three days left to apply for amicable settlement of tax disputes: ETA",
+        "url": "https://dailynewsegypt.com/2026/12/28/three-days-left-to-apply-for-amicable-settlement-of-tax-disputes-eta/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "feed-d665b3e63d9a43bb9636ad65",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Egypt to expand services centres to improve public service quality, advance digital transformation: Planning minister",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Egypt",
+    "region": "North Africa",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T19:29:48+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "dailynewsegypt-com",
+    "sources": [
+      {
+        "name": "Daily News Egypt",
+        "title": "Egypt to expand services centres to improve public service quality, advance digital transformation: Planning minister",
+        "url": "https://dailynewsegypt.com/2026/12/28/egypt-to-expand-services-centres-to-improve-public-service-quality-advance-digital-transformation-planning-minister/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "feed-a2f034500fc0ffbaca2fc0a1",
     "kind": "syndicated",
     "status": "published",
@@ -402,6 +866,35 @@
         "url": "https://nairametrics.com/2026/12/28/what-the-us-strike-on-cuba-means-for-nigeria-and-africa/",
         "date": "2026-12-28",
         "checked": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "feed-0507f7d74351e8a3b0f56a87",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World’s First Intercontinental Humanoid Robot Teleoperation Demonstration",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-29",
+    "eventDate": "",
+    "publishedAt": "2026-12-28T15:55:00+00:00",
+    "collectedAt": "2026-12-29T02:17:40+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World’s First Intercontinental Humanoid Robot Teleoperation Demonstration",
+        "url": "https://businesspost.ng/media-outreach/vinmotion-wins-award-at-ieee-ras-humanoids-2026-with-worlds-first-intercontinental-humanoid-robot-teleoperation-demonstration/",
+        "date": "2026-12-28",
+        "checked": "2026-12-29"
       }
     ]
   },
@@ -86502,499 +86995,6 @@
         "title": "Egyptian logistics startup Trella raises $22m pre-Series C funding round",
         "url": "https://disruptafrica.com/2026/11/30/egyptian-logistics-startup-trella-raises-22m-pre-series-c-funding-round/",
         "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-62750a50c6619b3639d25234",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EasyEquities begins phased restoration after cyberattack",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T05:45:02+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "EasyEquities begins phased restoration after cyberattack",
-        "url": "https://techcentral.co.za/easyequities-phased-restoration-cyberattack/288837/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-f057a1f7140fb538f391c260",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NAFF-HAM plans $60 million agro-industrial investment across Nigeria, starts with Nasarawa",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T05:41:05+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "NAFF-HAM plans $60 million agro-industrial investment across Nigeria, starts with Nasarawa",
-        "url": "https://nairametrics.com/2026/11/30/naff-ham-plans-60-million-agro-industrial-investment-across-nigeria-starts-with-nasarawa/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-750ee8d835af584371a1990a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Samsung to unveil its first humanoid robot at CES",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T05:29:14+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Samsung to unveil its first humanoid robot at CES",
-        "url": "https://techcentral.co.za/samsung-first-humanoid-robot-ces/288835/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-504846ba52f1fe44b3c7ebca",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EFCC disowns viral recruitment update, warns applicants against fraudsters",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T05:24:42+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "EFCC disowns viral recruitment update, warns applicants against fraudsters",
-        "url": "https://nairametrics.com/2026/11/30/efcc-disowns-viral-recruitment-update-warns-applicants-against-fraudsters/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-c9a0957ec6acb375d6b57f74",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dangote Refinery, DR Congo Seal $60m Petroleum Products Supply Deal",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T05:09:45+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Dangote Refinery, DR Congo Seal $60m Petroleum Products Supply Deal",
-        "url": "https://businesspost.ng/economy/dangote-refinery-dr-congo-seal-60m-petroleum-products-supply-deal/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-7abaa0733897817e20a57e95",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Strengthens Customs Cooperation With China and South Korea to Speed Up Cargo Clearance",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T05:06:06+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Strengthens Customs Cooperation With China and South Korea to Speed Up Cargo Clearance",
-        "url": "https://www.tanzaniainvest.com/economy/trade/tra-china-south-korea-customs-cooperation",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-1ca9d6d0ca296e6266d0a03a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Dominion City Prepares for Port Harcourt Fire Conference, Night of Glory",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T04:48:01+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Dominion City Prepares for Port Harcourt Fire Conference, Night of Glory",
-        "url": "https://businesspost.ng/general/dominion-city-prepares-for-port-harcourt-fire-conference-night-of-glory/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-4bf6205894725485fcfafe0c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "TotalEnergies Awards Ima Gas Project to Nigerian-UK Consortium",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T04:29:51+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "TotalEnergies Awards Ima Gas Project to Nigerian-UK Consortium",
-        "url": "https://businesspost.ng/economy/totalenergies-awards-ima-gas-project-to-nigerian-uk-consortium/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-a2d5a1dd49017961ce2ec740",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "How microwave is helping Africa accelerate 5G business success",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T04:28:00+00:00",
-    "collectedAt": "2026-11-30T23:37:33+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "How microwave is helping Africa accelerate 5G business success",
-        "url": "https://techcentral.co.za/huawei-microwave-backhaul-5g-africa/288866/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-b09b035483c86fc2ab4077b7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nomad eSIM Approaches 5 Million Registered Users as Asia Pacific Drives Its Next Phase of Growth",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T02:00:00+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Nomad eSIM Approaches 5 Million Registered Users as Asia Pacific Drives Its Next Phase of Growth",
-        "url": "https://businesspost.ng/media-outreach/nomad-esim-approaches-5-million-registered-users-as-asia-pacific-drives-its-next-phase-of-growth/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-83266ec1d462d1e0ec95f823",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EPOST International Logistics Outlines Supply Chain Focus in Cross-Border Digital Commerce",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T02:00:00+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "EPOST International Logistics Outlines Supply Chain Focus in Cross-Border Digital Commerce",
-        "url": "https://businesspost.ng/media-outreach/epost-international-logistics-outlines-supply-chain-focus-in-cross-border-digital-commerce/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-16985aae8ded06cbfb04b05d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Mart Networks seeks to strengthen Nigeria’s IT ecosystem with integrated technology solutions",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T00:28:54+00:00",
-    "collectedAt": "2026-11-30T01:34:26+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Mart Networks seeks to strengthen Nigeria’s IT ecosystem with integrated technology solutions",
-        "url": "https://businessday.ng/news/article/mart-networks-seeks-to-strengthen-nigerias-it-ecosystem-with-integrated-technology-solutions/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-421d6b850cabe7a68890d4ee",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Akano Diamonds draws on African heritage to redefine luxury jewellery",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-30T00:23:07+00:00",
-    "collectedAt": "2026-11-30T01:34:26+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Akano Diamonds draws on African heritage to redefine luxury jewellery",
-        "url": "https://businessday.ng/life-culture/article/akano-diamonds-draws-on-african-heritage-to-redefine-luxury-jewellery/",
-        "date": "2026-11-30",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-76895ce78728e66a17a629cd",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria to Launch Interbank Repo, Overnight Swap Markets in Q1 2027",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T23:30:08+00:00",
-    "collectedAt": "2026-11-30T10:30:34+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Nigeria to Launch Interbank Repo, Overnight Swap Markets in Q1 2027",
-        "url": "https://businesspost.ng/banking/nigeria-to-launch-interbank-repo-overnight-swap-markets-in-q1-2027/",
-        "date": "2026-11-29",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-7920472dc2bbc3c5013a77e7",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Adebayo warns opposition against Anti-Tinubu coalition without clear agenda",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T22:00:09+00:00",
-    "collectedAt": "2026-11-30T01:34:26+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Adebayo warns opposition against Anti-Tinubu coalition without clear agenda",
-        "url": "https://businessday.ng/politics/article/adebayo-warns-opposition-against-anti-tinubu-coalition-without-clear-agenda/",
-        "date": "2026-11-29",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-d95cad0c5ea9cd55f4a0d4f5",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NCX, Jigawa build $6m agro-industrial clusters, set to create rural jobs",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T21:35:39+00:00",
-    "collectedAt": "2026-11-30T01:34:26+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "NCX, Jigawa build $6m agro-industrial clusters, set to create rural jobs",
-        "url": "https://businessday.ng/labour/article/ncx-jigawa-build-6m-agro-industrial-clusters-set-to-create-rural-jobs/",
-        "date": "2026-11-29",
-        "checked": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "feed-6f67b839d171f0eb82b26b37",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigerian developers will fail without construction economics – Ameh",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-11-30",
-    "eventDate": "",
-    "publishedAt": "2026-11-29T21:32:07+00:00",
-    "collectedAt": "2026-11-30T01:34:26+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Nigerian developers will fail without construction economics – Ameh",
-        "url": "https://businessday.ng/real-estate/article/nigerian-developers-will-fail-without-construction-economics-ameh/",
-        "date": "2026-11-29",
         "checked": "2026-11-30"
       }
     ]
