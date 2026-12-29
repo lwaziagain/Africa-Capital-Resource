@@ -3639,7 +3639,7 @@
     "feed-295d1dfde0a3b46dca2ccfce": "outside_freshness_window",
     "feed-e9e58f34d81d71a7471c0523": "outside_freshness_window",
     "feed-274cf391f48ef1b3cc8b228f": "rejected",
-    "feed-8ef40f6cee3e314b5b92a4f7": "attempted"
+    "feed-8ef40f6cee3e314b5b92a4f7": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10579,8 +10579,8 @@
       "source_id": "dailynewsegypt-com",
       "category": "economy",
       "country": "Egypt",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.027700",
       "actual_usd": "0.027700",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10606,7 +10606,8 @@
           "Investment, funding or ownership change": 18,
           "Freshness": 10.43
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-28T18:54:38.280410+00:00",
