@@ -3648,7 +3648,7 @@
     "feed-a503244c7f5c358fe0d25e4f": "outside_freshness_window",
     "feed-43083f70f9f6b229021a8028": "outside_freshness_window",
     "feed-387300313abf6cfb5401793e": "rejected",
-    "feed-5e8757549664b71c66421a16": "attempted"
+    "feed-5e8757549664b71c66421a16": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10656,8 +10656,8 @@
       "source_id": "nairametrics-com",
       "category": "infrastructure",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.030728",
       "actual_usd": "0.030728",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10684,7 +10684,8 @@
           "Freshness": 10.98,
           "Publisher already attempted today": -4
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-29T02:19:33.834679+00:00",
