@@ -3684,7 +3684,8 @@
     "feed-e1d823ce3a9f4d5d9689177b": "outside_freshness_window",
     "feed-58005eaeff109e80018b2a6f": "source_unavailable_or_insufficient",
     "feed-c419610168233f28839645d0": "rejected",
-    "feed-2fd5fd50f17893e90305e2cc": "rejected"
+    "feed-2fd5fd50f17893e90305e2cc": "rejected",
+    "feed-90eaaa32561fcc469ff9b80f": "source_unavailable_or_insufficient"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10876,53 +10877,51 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-2fd5fd50f17893e90305e2cc",
+      "id": "feed-90eaaa32561fcc469ff9b80f",
       "version": "interest-popularity-v2",
-      "score": 23.06,
+      "score": 33.82,
       "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 11.06,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -2
+        "Company performance or market movement": 12,
+        "Explicit African relevance": 18,
+        "Freshness": 11.82,
+        "Tentative development or forecast": -8
       }
     },
     {
       "id": "feed-58c9ceb0c58ab4203a8a043d",
       "version": "interest-popularity-v2",
-      "score": 22.09,
+      "score": 21.02,
       "signals": {
         "Company performance or market movement": 12,
-        "Freshness": 10.09
+        "Freshness": 9.02
       }
     },
     {
       "id": "feed-d8648fcd4158849a3690cc44",
       "version": "interest-popularity-v2",
-      "score": 21.17,
+      "score": 20.1,
       "signals": {
         "Company performance or market movement": 12,
-        "Freshness": 9.17
+        "Freshness": 8.1
       }
     },
     {
       "id": "feed-8470c116516d5c41c5cd6291",
       "version": "interest-popularity-v2",
-      "score": 20.43,
+      "score": 19.37,
       "signals": {
         "Company performance or market movement": 12,
-        "Freshness": 10.43,
+        "Freshness": 9.37,
         "Topic already attempted today": -2
       }
     },
     {
-      "id": "feed-89bec9c50c08d9e29ef99b18",
+      "id": "feed-1ff6434068cf3474435ae22f",
       "version": "interest-popularity-v2",
-      "score": 17.05,
+      "score": 15.67,
       "signals": {
-        "Investment, funding or ownership change": 18,
-        "Freshness": 5.05,
-        "Publisher already attempted today": -4,
-        "Country already attempted today": -2
+        "Company performance or market movement": 12,
+        "Freshness": 3.67
       }
     }
   ]
