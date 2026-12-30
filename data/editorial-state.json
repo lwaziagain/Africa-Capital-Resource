@@ -3686,7 +3686,7 @@
     "feed-c419610168233f28839645d0": "rejected",
     "feed-2fd5fd50f17893e90305e2cc": "rejected",
     "feed-90eaaa32561fcc469ff9b80f": "source_unavailable_or_insufficient",
-    "feed-58c9ceb0c58ab4203a8a043d": "attempted"
+    "feed-58c9ceb0c58ab4203a8a043d": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -10876,8 +10876,8 @@
       "source_id": "nairametrics-com",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.030810",
       "actual_usd": "0.030810",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -10903,7 +10903,8 @@
           "Company performance or market movement": 12,
           "Freshness": 9.02
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-29T23:26:29.435475+00:00",
