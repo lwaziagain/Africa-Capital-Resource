@@ -3750,7 +3750,8 @@
     "feed-a74b2847380b4d74919eefcc": "outside_freshness_window",
     "feed-75ab170d0b2710fb9b6d4f32": "outside_freshness_window",
     "feed-a9a5ffdb308426e5cf0be19f": "outside_freshness_window",
-    "feed-2a2a168f67605c633bf11a19": "rejected"
+    "feed-2a2a168f67605c633bf11a19": "rejected",
+    "feed-d12b6a667584d90f5a1dc369": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5193,7 +5194,8 @@
     "d8648fcd4158849a3690cc4457c7ec60627c10d2cf5a6c1a08b3071472fcaf65",
     "8bc1306a73aa82cf3233a25815908336eb7ded05ba7044a2239c1ac4f8dc7d18",
     "0d21ec47ce84ebb42cd212f6d0ab2331269da8dc349a2d632ee9a5d6f240adc6",
-    "2a2a168f67605c633bf11a19279fba05147209c12f3337dbb56fffeaff05cba2"
+    "2a2a168f67605c633bf11a19279fba05147209c12f3337dbb56fffeaff05cba2",
+    "d12b6a667584d90f5a1dc369f480585ff704a6b83c7770f50aaf558bbe6173cd"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -11131,6 +11133,27 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-d12b6a667584d90f5a1dc369": {
+      "started_at": "2026-12-30T19:23:33.728838+00:00",
+      "source_id": "itweb-co-za",
+      "category": "tech",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-d12b6a667584d90f5a1dc369",
+        "version": "interest-popularity-v2",
+        "score": 26.95,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Freshness": 8.95
+        }
+      }
     }
   },
   "last_run": "2026-12-30T11:45:40.754078+00:00",
@@ -11139,47 +11162,6 @@
   "month_accounted_usd": "4.651260",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-2a2a168f67605c633bf11a19",
-      "version": "interest-popularity-v2",
-      "score": 36.35,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Explicit African relevance": 18,
-        "Freshness": 10.35,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-59258a908c7fd78d5f960739",
-      "version": "interest-popularity-v2",
-      "score": 28.81,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 10.81,
-        "Coverage by multiple publishers": 6,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-2bbacb76cb15d0dd346bfd66",
-      "version": "interest-popularity-v2",
-      "score": 28.5,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 10.5,
-        "Coverage by multiple publishers": 6,
-        "Publisher already attempted today": -8,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
-      }
-    },
     {
       "id": "feed-d12b6a667584d90f5a1dc369",
       "version": "interest-popularity-v2",
@@ -11190,13 +11172,54 @@
       }
     },
     {
+      "id": "feed-59258a908c7fd78d5f960739",
+      "version": "interest-popularity-v2",
+      "score": 26.81,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 10.81,
+        "Coverage by multiple publishers": 6,
+        "Publisher already attempted today": -8,
+        "Topic already attempted today": -6,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-2bbacb76cb15d0dd346bfd66",
+      "version": "interest-popularity-v2",
+      "score": 22.5,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 10.5,
+        "Coverage by multiple publishers": 6,
+        "Publisher already attempted today": -12,
+        "Topic already attempted today": -6,
+        "Country already attempted today": -4
+      }
+    },
+    {
       "id": "feed-e1584948e2667f5d44f35d24",
       "version": "interest-popularity-v2",
-      "score": 22.09,
+      "score": 20.09,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
         "Freshness": 10.09,
+        "Publisher already attempted today": -8,
+        "Topic already attempted today": -6,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-e6f9188f5450c3050ac50564",
+      "version": "interest-popularity-v2",
+      "score": 18.88,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Quantified financial development": 5,
+        "Freshness": 11.88,
         "Publisher already attempted today": -8,
         "Topic already attempted today": -4,
         "Country already attempted today": -4
