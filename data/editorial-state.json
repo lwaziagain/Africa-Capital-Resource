@@ -3751,7 +3751,7 @@
     "feed-75ab170d0b2710fb9b6d4f32": "outside_freshness_window",
     "feed-a9a5ffdb308426e5cf0be19f": "outside_freshness_window",
     "feed-2a2a168f67605c633bf11a19": "rejected",
-    "feed-d12b6a667584d90f5a1dc369": "attempted"
+    "feed-d12b6a667584d90f5a1dc369": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -11139,8 +11139,8 @@
       "source_id": "itweb-co-za",
       "category": "tech",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.021014",
       "actual_usd": "0.021014",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -11166,7 +11166,8 @@
           "Investment, funding or ownership change": 18,
           "Freshness": 8.95
         }
-      }
+      },
+      "reason": "Draft contains a long verbatim source passage."
     }
   },
   "last_run": "2026-12-30T11:45:40.754078+00:00",
