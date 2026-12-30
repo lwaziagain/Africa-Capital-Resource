@@ -3687,7 +3687,8 @@
     "feed-2fd5fd50f17893e90305e2cc": "rejected",
     "feed-90eaaa32561fcc469ff9b80f": "source_unavailable_or_insufficient",
     "feed-58c9ceb0c58ab4203a8a043d": "rejected",
-    "feed-8470c116516d5c41c5cd6291": "source_unavailable_or_insufficient"
+    "feed-8470c116516d5c41c5cd6291": "source_unavailable_or_insufficient",
+    "feed-d8648fcd4158849a3690cc44": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5126,7 +5127,8 @@
     "e4d23a61ffe628dcdeb35987b8b338a21f20b262b74fb23566972addbbb992cc",
     "c419610168233f28839645d019617252416e3de1c00df2e026b1a5147ade3d61",
     "2fd5fd50f17893e90305e2cc51778a3e04a4f756762f93086bd5aebca6cfe2ae",
-    "58c9ceb0c58ab4203a8a043d7be4d8badc4477d29463f1d7afcfe84697ad9a44"
+    "58c9ceb0c58ab4203a8a043d7be4d8badc4477d29463f1d7afcfe84697ad9a44",
+    "d8648fcd4158849a3690cc4457c7ec60627c10d2cf5a6c1a08b3071472fcaf65"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -10906,6 +10908,28 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-d8648fcd4158849a3690cc44": {
+      "started_at": "2026-12-30T03:42:22.448424+00:00",
+      "source_id": "businesspost-ng",
+      "category": "companies",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-d8648fcd4158849a3690cc44",
+        "version": "interest-popularity-v2",
+        "score": 18.1,
+        "signals": {
+          "Company performance or market movement": 12,
+          "Freshness": 8.1,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-29T23:26:29.435475+00:00",
@@ -10914,16 +10938,6 @@
   "month_accounted_usd": "4.493472",
   "daily_attempts": 2,
   "selection_preview": [
-    {
-      "id": "feed-8470c116516d5c41c5cd6291",
-      "version": "interest-popularity-v2",
-      "score": 19.37,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Freshness": 9.37,
-        "Topic already attempted today": -2
-      }
-    },
     {
       "id": "feed-d8648fcd4158849a3690cc44",
       "version": "interest-popularity-v2",
@@ -10963,6 +10977,16 @@
       "signals": {
         "No clear business-impact signal": -15,
         "Freshness": 9.76
+      }
+    },
+    {
+      "id": "feed-5b5d7c6dcf412ccdfc9a1f0c",
+      "version": "interest-popularity-v2",
+      "score": -5.34,
+      "signals": {
+        "No clear business-impact signal": -15,
+        "Freshness": 11.66,
+        "Topic already attempted today": -2
       }
     }
   ]
