@@ -3782,7 +3782,8 @@
     "feed-a46184740d89c5fdce376806": "outside_freshness_window",
     "feed-b538cbe2b9f3bd1aaeb87eb2": "outside_freshness_window",
     "feed-7fe0198d358aca0bdf613ecf": "outside_freshness_window",
-    "feed-75afe38e07e3a69d924c0be7": "rejected"
+    "feed-75afe38e07e3a69d924c0be7": "rejected",
+    "feed-c24088ca88a69d85b51c6688": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5229,7 +5230,8 @@
     "d12b6a667584d90f5a1dc369f480585ff704a6b83c7770f50aaf558bbe6173cd",
     "59258a908c7fd78d5f960739a8e7c044e84da95ef81039ad84df9048fc2ea9b1",
     "2bbacb76cb15d0dd346bfd6678440814f3e0aa5f8e1f10d2c246a15ad0612840",
-    "75afe38e07e3a69d924c0be7dc6cd5a2a9e4b956451e97984c71b80aa24bab7c"
+    "75afe38e07e3a69d924c0be7dc6cd5a2a9e4b956451e97984c71b80aa24bab7c",
+    "c24088ca88a69d85b51c66888a563ff0c995bb31727e9040d628b8caff0aa849"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -11315,6 +11317,31 @@
         }
       },
       "reason": "Draft contains a long verbatim source passage."
+    },
+    "feed-c24088ca88a69d85b51c6688": {
+      "started_at": "2026-12-31T07:15:44.284498+00:00",
+      "source_id": "businesspost-ng",
+      "category": "economy",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-c24088ca88a69d85b51c6688",
+        "version": "interest-popularity-v2",
+        "score": 37.95,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Company performance or market movement": 12,
+          "Freshness": 11.95,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2026-12-31T00:38:33.608803+00:00",
@@ -11324,25 +11351,15 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-75afe38e07e3a69d924c0be7",
-      "version": "interest-popularity-v2",
-      "score": 40.68,
-      "signals": {
-        "Rules affecting businesses or customers": 20,
-        "Explicit African relevance": 18,
-        "Freshness": 10.68,
-        "Tentative development or forecast": -8
-      }
-    },
-    {
       "id": "feed-c24088ca88a69d85b51c6688",
       "version": "interest-popularity-v2",
-      "score": 39.95,
+      "score": 37.95,
       "signals": {
         "Household or economy-wide impact": 24,
         "Company performance or market movement": 12,
         "Freshness": 11.95,
         "Publisher already attempted today": -4,
+        "Topic already attempted today": -2,
         "Country already attempted today": -4
       }
     },
@@ -11360,11 +11377,12 @@
     {
       "id": "feed-e6f9188f5450c3050ac50564",
       "version": "interest-popularity-v2",
-      "score": 31.91,
+      "score": 29.91,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Quantified financial development": 5,
-        "Freshness": 8.91
+        "Freshness": 8.91,
+        "Topic already attempted today": -2
       }
     },
     {
@@ -11378,6 +11396,15 @@
         "Publisher already attempted today": -4,
         "Topic already attempted today": -4,
         "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-296d44d28935f9c5986fb925",
+      "version": "interest-popularity-v2",
+      "score": 21.44,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Freshness": 9.44
       }
     }
   ]
