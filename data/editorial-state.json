@@ -3821,7 +3821,7 @@
     "feed-490e427f9d1007656e218964": "outside_freshness_window",
     "feed-b6e75a034416f3efb7775f54": "outside_freshness_window",
     "feed-cdd466d4f6590fb2d552d9a9": "rejected",
-    "feed-de898925b9d2f124fd6ebdbb": "attempted"
+    "feed-de898925b9d2f124fd6ebdbb": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -11426,8 +11426,8 @@
       "source_id": "techcabal-com",
       "category": "banking",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004502",
       "actual_usd": "0.004502",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -11450,7 +11450,8 @@
           "Publisher already attempted today": -4,
           "Topic already attempted today": -2
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-31T07:16:20.675352+00:00",
