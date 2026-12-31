@@ -3783,7 +3783,7 @@
     "feed-b538cbe2b9f3bd1aaeb87eb2": "outside_freshness_window",
     "feed-7fe0198d358aca0bdf613ecf": "outside_freshness_window",
     "feed-75afe38e07e3a69d924c0be7": "rejected",
-    "feed-c24088ca88a69d85b51c6688": "attempted"
+    "feed-c24088ca88a69d85b51c6688": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -11323,8 +11323,8 @@
       "source_id": "businesspost-ng",
       "category": "economy",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.005234",
       "actual_usd": "0.005234",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -11348,7 +11348,8 @@
           "Topic already attempted today": -2,
           "Country already attempted today": -4
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-31T00:38:33.608803+00:00",
