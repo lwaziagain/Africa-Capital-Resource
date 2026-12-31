@@ -1,5 +1,150 @@
 [
   {
+    "id": "feed-b92d4a0ed328bf15ac380c47",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NFF confirms Ikpeme as general secretary with one-year extension",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-31",
+    "eventDate": "",
+    "publishedAt": "2026-12-30T21:56:06+00:00",
+    "collectedAt": "2026-12-31T00:36:53+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NFF confirms Ikpeme as general secretary with one-year extension",
+        "url": "https://businessday.ng/sports/article/nff-confirms-ikpeme-as-general-secretary-with-one-year-extension/",
+        "date": "2026-12-30",
+        "checked": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "feed-c51c084001d189682a963919",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Infantino sends New Year message to NFF, wishes Nigeria success in 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2026-12-31",
+    "eventDate": "",
+    "publishedAt": "2026-12-30T21:36:06+00:00",
+    "collectedAt": "2026-12-31T00:36:53+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Infantino sends New Year message to NFF, wishes Nigeria success in 2027",
+        "url": "https://businessday.ng/sports/article/infantino-sends-new-year-message-to-nff-wishes-nigeria-success-in-2027/",
+        "date": "2026-12-30",
+        "checked": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "feed-345d971c239d8d820086ef66",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "APC, APM in Oyo exchange words over LG elections",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-31",
+    "eventDate": "",
+    "publishedAt": "2026-12-30T21:31:17+00:00",
+    "collectedAt": "2026-12-31T00:36:53+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "APC, APM in Oyo exchange words over LG elections",
+        "url": "https://businessday.ng/politics/article/apc-apm-in-oyo-exchange-words-over-lg-elections/",
+        "date": "2026-12-30",
+        "checked": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "feed-22630f9291ca5ef7595a6b9f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Arewa group mobilises Katsina residents for Tinubu’s reelection, cites federal projects",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-31",
+    "eventDate": "",
+    "publishedAt": "2026-12-30T21:29:50+00:00",
+    "collectedAt": "2026-12-31T00:36:53+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Arewa group mobilises Katsina residents for Tinubu’s reelection, cites federal projects",
+        "url": "https://businessday.ng/politics/article/arewa-group-mobilises-katsina-residents-for-tinubus-reelection-cites-federal-projects/",
+        "date": "2026-12-30",
+        "checked": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "feed-296d44d28935f9c5986fb925",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How we turned local-currency pension savings into infrastructure finance — InfraCredit’s Azubike",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "personal-finance",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2026-12-31",
+    "eventDate": "",
+    "publishedAt": "2026-12-30T21:02:24+00:00",
+    "collectedAt": "2026-12-31T00:36:53+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "How we turned local-currency pension savings into infrastructure finance — InfraCredit’s Azubike",
+        "url": "https://businessday.ng/exclusives/article/how-we-turned-local-currency-pension-savings-into-infrastructure-finance-infracredits-azubike/",
+        "date": "2026-12-30",
+        "checked": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "feed-96988decdb791ee8da032194",
     "kind": "syndicated",
     "status": "published",
@@ -86849,151 +86994,6 @@
         "name": "TechCentral",
         "title": "Blu Label refinances Cell C empowerment loan but keeps the risk",
         "url": "https://techcentral.co.za/blu-label-sisonke-cell-c-refinancing/288893/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-7cfd692fbb8d606bb987f6be",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Follow the money: The data resilience opportunity lies with Africa’s partners",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T06:39:00+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Follow the money: The data resilience opportunity lies with Africa’s partners",
-        "url": "https://www.itweb.co.za/article/follow-the-money-the-data-resilience-opportunity-lies-with-africas-partners/JBwErvn3jnz76Db2",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-071b5b3b1a344c1ec551c56f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "NEC XON helps Wits University transform its cyber security operations",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T06:38:00+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "NEC XON helps Wits University transform its cyber security operations",
-        "url": "https://www.itweb.co.za/article/nec-xon-helps-wits-university-transform-its-cyber-security-operations/KBpdgvpmV2x7LEew",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-9c6103745bd45bb5f40af8f4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "H3C successfully hosts 2026 South Africa Partner Summit, highlighting global strategy, local ecosystem collaboration",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T06:37:00+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "H3C successfully hosts 2026 South Africa Partner Summit, highlighting global strategy, local ecosystem collaboration",
-        "url": "https://www.itweb.co.za/article/h3c-successfully-hosts-2026-south-africa-partner-summit-highlighting-global-strategy-local-ecosystem-collaboration/rW1xLv5nk4E7Rk6m",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-80e147695b2a2817b1767808",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Fighting SMS fraud: Stop asking customers to guess who to trust",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T06:36:00+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Fighting SMS fraud: Stop asking customers to guess who to trust",
-        "url": "https://www.itweb.co.za/article/fighting-sms-fraud-stop-asking-customers-to-guess-who-to-trust/8OKdWMDXmbPMbznQ",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-3ac591470b868f804a854829",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "From Cape Town start-up to trusted B2B technology partner: Digicape marks 25 years",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T06:35:00+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "From Cape Town start-up to trusted B2B technology partner: Digicape marks 25 years",
-        "url": "https://www.itweb.co.za/article/from-cape-town-start-up-to-trusted-b2b-technology-partner-digicape-marks-25-years/LPwQ57lbgpPqNgkj",
         "date": "2026-12-01",
         "checked": "2026-12-01"
       }
