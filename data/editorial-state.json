@@ -3820,7 +3820,8 @@
     "feed-371ffdb393810a5e536f8c1e": "outside_freshness_window",
     "feed-490e427f9d1007656e218964": "outside_freshness_window",
     "feed-b6e75a034416f3efb7775f54": "outside_freshness_window",
-    "feed-cdd466d4f6590fb2d552d9a9": "rejected"
+    "feed-cdd466d4f6590fb2d552d9a9": "rejected",
+    "feed-de898925b9d2f124fd6ebdbb": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5269,7 +5270,8 @@
     "2bbacb76cb15d0dd346bfd6678440814f3e0aa5f8e1f10d2c246a15ad0612840",
     "75afe38e07e3a69d924c0be7dc6cd5a2a9e4b956451e97984c71b80aa24bab7c",
     "c24088ca88a69d85b51c66888a563ff0c995bb31727e9040d628b8caff0aa849",
-    "cdd466d4f6590fb2d552d9a9300142bf5a06bbabb493109c4652cbca3bb31985"
+    "cdd466d4f6590fb2d552d9a9300142bf5a06bbabb493109c4652cbca3bb31985",
+    "de898925b9d2f124fd6ebdbbe26c88413b83e1379a4046f94532f8024ae1d2e1"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -11418,6 +11420,30 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-de898925b9d2f124fd6ebdbb": {
+      "started_at": "2026-12-31T15:40:07.529354+00:00",
+      "source_id": "techcabal-com",
+      "category": "banking",
+      "country": "Pan-African",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-de898925b9d2f124fd6ebdbb",
+        "version": "interest-popularity-v2",
+        "score": 40.81,
+        "signals": {
+          "Essential services or productive capacity": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 10.81,
+          "Publisher already attempted today": -4,
+          "Topic already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2026-12-31T07:16:20.675352+00:00",
@@ -11427,23 +11453,15 @@
   "daily_attempts": 4,
   "selection_preview": [
     {
-      "id": "feed-cdd466d4f6590fb2d552d9a9",
-      "version": "interest-popularity-v2",
-      "score": 46.92,
-      "signals": {
-        "Essential services or productive capacity": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 10.92
-      }
-    },
-    {
       "id": "feed-de898925b9d2f124fd6ebdbb",
       "version": "interest-popularity-v2",
-      "score": 46.81,
+      "score": 40.81,
       "signals": {
         "Essential services or productive capacity": 18,
         "Explicit African relevance": 18,
-        "Freshness": 10.81
+        "Freshness": 10.81,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -2
       }
     },
     {
@@ -11475,6 +11493,19 @@
         "Explicit African relevance": 18,
         "Freshness": 9.99,
         "Publisher already attempted today": -8,
+        "Country already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-75e57a0b4d3515e3dc3f3038",
+      "version": "interest-popularity-v2",
+      "score": 27.28,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 11.28,
+        "Publisher already attempted today": -4,
+        "Topic already attempted today": -4,
         "Country already attempted today": -4
       }
     }
