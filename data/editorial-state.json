@@ -11642,11 +11642,11 @@
       "reason": "Insufficient supported facts."
     }
   },
-  "last_run": "2027-01-01T02:37:53.992543+00:00",
+  "last_run": "2027-01-01T10:10:44.904507+00:00",
   "status": "ready",
   "last_published": 0,
-  "month_accounted_usd": "0.010032",
-  "daily_attempts": 2,
+  "month_accounted_usd": "0.018554",
+  "daily_attempts": 4,
   "selection_preview": [
     {
       "id": "feed-0aef0f40b437a772defbf373",
