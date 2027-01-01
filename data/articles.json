@@ -1,5 +1,353 @@
 [
   {
+    "id": "feed-0376f02eaded6eaa2e526b4a",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Jan 16 Polls: Ondo youths urged to shun violence, embrace peace",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T16:36:22+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Jan 16 Polls: Ondo youths urged to shun violence, embrace peace",
+        "url": "https://businessday.ng/news-2/article/jan-16-polls-ondo-youths-urged-to-shun-violence-embrace-peace/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-da7d5a969e40dc7834264845",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos welcomes 2027 first babies, advocates exclusive breastfeeding",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T16:34:41+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Lagos welcomes 2027 first babies, advocates exclusive breastfeeding",
+        "url": "https://businessday.ng/health/article/lagos-welcomes-2027-first-babies-advocates-exclusive-breastfeeding/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-4091f17e45c11ac8fcc0d9f4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "AfDB approves $6.14 million to support 100 youth-led climate businesses",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T16:12:37+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "AfDB approves $6.14 million to support 100 youth-led climate businesses",
+        "url": "https://nairametrics.com/2027/01/01/afdb-approves-6-14-million-to-support-100-youth-led-climate-businesses/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-3a7bd77c0d851a4cac12c70b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigerian companies with the fastest-rising staff costs in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T16:10:44+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigerian companies with the fastest-rising staff costs in 2026",
+        "url": "https://nairametrics.com/2027/01/01/nigerian-companies-with-the-fastest-rising-staff-costs-in-2026/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-4be285c2d1795cdd1d24a961",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tony Elumelu assumes role as Seplat Energy Chairman",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T15:02:34+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tony Elumelu assumes role as Seplat Energy Chairman",
+        "url": "https://nairametrics.com/2027/01/01/tony-elumelu-assumes-role-as-seplat-energy-chairman/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-af2956fe8b0158643546498e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "3.2km of Abuja’s Southern Parkway roads completed in six months to ease congestion",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T13:35:36+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "3.2km of Abuja’s Southern Parkway roads completed in six months to ease congestion",
+        "url": "https://businessday.ng/news-2/article/3-2km-of-abujas-southern-parkway-roads-completed-in-six-months-to-ease-congestion/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-c34bd5ff859ba9843eae260d",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "I never ordered Monday sit-at-home, says Nnamdi Kanu",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T13:33:28+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "I never ordered Monday sit-at-home, says Nnamdi Kanu",
+        "url": "https://businessday.ng/politics/article/i-never-ordered-monday-sit-at-home-says-nnamdi-kanu/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-55a2369ae1197b657fdde77e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NDC gives INEC 24 hours to publish BVAS reconfiguration directive",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T13:31:15+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "NDC gives INEC 24 hours to publish BVAS reconfiguration directive",
+        "url": "https://businessday.ng/politics/article/ndc-gives-inec-24-hours-to-publish-bvas-reconfiguration-directive/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-cd66c143db24882a08802e95",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "How to achieve financial independence in Nigeria: Here are 7 steps",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T12:39:00+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "How to achieve financial independence in Nigeria: Here are 7 steps",
+        "url": "https://nairametrics.com/2027/01/01/how-to-achieve-financial-independence-in-nigeria-here-are-7-steps/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-da50130fdb7279ee41496e25",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Ghana leads Africa’s stock markets in 2026, Nigeria ranks second with 52.33% gain",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T12:20:57+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Ghana leads Africa’s stock markets in 2026, Nigeria ranks second with 52.33% gain",
+        "url": "https://nairametrics.com/2027/01/01/ghana-leads-africas-stock-markets-in-2026-nigeria-ranks-second-with-52-33-gain/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-73fcc2b749f8c2d0200a614b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s Worst-Performing Stocks of 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T11:28:22+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s Worst-Performing Stocks of 2026",
+        "url": "https://nairametrics.com/2027/01/01/nigerias-worst-performing-stocks-of-2026/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-f28a52d1ae4cc6e3db52e852",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Huge Group and Altron led the JSE’s tech shares in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T11:11:42+00:00",
+    "collectedAt": "2027-01-01T18:27:15+00:00",
+    "sourceId": "techcentral-co-za",
+    "sources": [
+      {
+        "name": "TechCentral",
+        "title": "Huge Group and Altron led the JSE’s tech shares in 2026",
+        "url": "https://techcentral.co.za/jse-tech-shares-2026/289965/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "feed-5bd83364aa4d67aaaac50099",
     "kind": "syndicated",
     "status": "published",
@@ -86646,354 +86994,6 @@
         "name": "TechCentral",
         "title": "AI won’t replace people but it will expose them",
         "url": "https://techcentral.co.za/ai-wont-replace-people-it-will-expose-them/288943/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-4d5bcb753862eafa6ecec967",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "The payment is instant. What happens next?",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:33:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "The payment is instant. What happens next?",
-        "url": "https://www.itweb.co.za/article/the-payment-is-instant-what-happens-next/xA9POvNEn4dqo4J8",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-d97616b4538a2396a736e485",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Klipboard redefines industry-specific business software with next-generation ERP, connected technology ecosystem",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:32:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Klipboard redefines industry-specific business software with next-generation ERP, connected technology ecosystem",
-        "url": "https://www.itweb.co.za/article/klipboard-redefines-industry-specific-business-software-with-next-generation-erp-connected-technology-ecosystem/rxP3jMBEJ6k7A2ye",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-0072262ad70f4615a29bce17",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Bubbles and clouds: CipherWave drinks its own champagne with Nutanix",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:31:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "Bubbles and clouds: CipherWave drinks its own champagne with Nutanix",
-        "url": "https://www.itweb.co.za/article/bubbles-and-clouds-cipherwave-drinks-its-own-champagne-with-nutanix/P3gQ2MGAVKGvnRD1",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-5ba7af58f24957a06d506f1a",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AI boom fires up factories in Europe and Asia, but not South Africa",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:15:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "AI boom fires up factories in Europe and Asia, but not South Africa",
-        "url": "https://techcentral.co.za/ai-boom-factories-europe-asia-not-south-africa/288933/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-743bc625514ae7d904683f04",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Expands Foreign Currency Exemptions for Tourism, Reinsurance, and Government Payments",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:04:30+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Expands Foreign Currency Exemptions for Tourism, Reinsurance, and Government Payments",
-        "url": "https://www.tanzaniainvest.com/tourism/foreign-currency-exemptions-novembre-2026",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-af70d6a8165aa4124a882231",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigerian on-demand delivery startup Chowdeck raises $21m Series B round",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:00:59+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Nigerian on-demand delivery startup Chowdeck raises $21m Series B round",
-        "url": "https://disruptafrica.com/2026/12/02/nigerian-on-demand-delivery-startup-chowdeck-raises-21m-series-b-round/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-ab94a27fe720529b1a5a4b31",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "👨🏿‍🚀TechCabal Daily – A $21 million menu",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T05:59:58+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcabal-com",
-    "sources": [
-      {
-        "name": "TechCabal",
-        "title": "👨🏿‍🚀TechCabal Daily – A $21 million menu",
-        "url": "https://techcabal.com/2026/12/02/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-21-million-menu/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-adeea6d58897a8863f72a8ba",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "US lawmakers unconvinced by Jensen Huang’s spy-affair answers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T05:55:39+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "US lawmakers unconvinced by Jensen Huang’s spy-affair answers",
-        "url": "https://techcentral.co.za/us-lawmakers-unconvinced-jensen-huang-spy-affair/288940/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-7026f1207ee16cbfb5d0ffe6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Financial Equities Crash Local Stock Exchange by 0.22%",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T05:05:50+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Financial Equities Crash Local Stock Exchange by 0.22%",
-        "url": "https://businesspost.ng/economy/financial-equities-crash-local-stock-exchange-by-0-22/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-d2d69b3a85f210f93ee0a3ff",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Africa’s Delta40 Expands to Silicon Valley to Tap US Capital and Technology",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T03:49:08+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Africa’s Delta40 Expands to Silicon Valley to Tap US Capital and Technology",
-        "url": "https://techmoran.com/2026/12/02/africas-delta40-expands-to-silicon-valley-to-tap-us-capital-and-technology/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-3f9a7afc75d446ba0ae339c4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Tanzania Financial Markets Week to 27 November 2026: 15-Year Bond Yield Falls to 10.3620%, Shilling Weakens to TZS 2,678.17/USD",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Tanzania",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T03:22:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "tanzaniainvest-com",
-    "sources": [
-      {
-        "name": "TanzaniaInvest",
-        "title": "Tanzania Financial Markets Week to 27 November 2026: 15-Year Bond Yield Falls to 10.3620%, Shilling Weakens to TZS 2,678.17/USD",
-        "url": "https://www.tanzaniainvest.com/finance/capitalmarkets/financial-markets-report-27-november-2026-2",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-f4e26c82f7da21ab2667893c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EPOST International Logistics Outlines Azerbaijan Expansion and Planned Regional Investment",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "infrastructure",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T02:00:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "EPOST International Logistics Outlines Azerbaijan Expansion and Planned Regional Investment",
-        "url": "https://businesspost.ng/media-outreach/epost-international-logistics-outlines-azerbaijan-expansion-and-planned-regional-investment/",
         "date": "2026-12-02",
         "checked": "2026-12-02"
       }
