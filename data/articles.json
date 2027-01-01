@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-60aea266eb94e8e3898601d1",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Creative sector bets on digital platforms, sponsorships to boost 2027 earnings",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T02:00:54+00:00",
+    "collectedAt": "2027-01-01T02:36:07+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Creative sector bets on digital platforms, sponsorships to boost 2027 earnings",
+        "url": "https://businessday.ng/life-arts/article/creative-sector-bets-on-digital-platforms-sponsorships-to-boost-2027-earnings/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-9664941d7a5f296c89bd9bff",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BusinessDay’s Chukwu bags NUJ’s Icon of Nigerian Journalism after 49 service years",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T01:08:48+00:00",
+    "collectedAt": "2027-01-01T02:36:07+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "BusinessDay’s Chukwu bags NUJ’s Icon of Nigerian Journalism after 49 service years",
+        "url": "https://businessday.ng/news-2/article/businessdays-chukwu-bags-nujs-icon-of-nigerian-journalism-after-49-service-years/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-b645493119f82a4c4fa119b8",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "BREAKING: CBN extends payment data localisation deadline to Sept 2027",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T00:22:11+00:00",
+    "collectedAt": "2027-01-01T02:36:07+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "BREAKING: CBN extends payment data localisation deadline to Sept 2027",
+        "url": "https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-71219dcbac068ef886111dc4",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s sports industry creates over 480,000 jobs, targets two million – NSC",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T00:01:10+00:00",
+    "collectedAt": "2027-01-01T02:36:07+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s sports industry creates over 480,000 jobs, targets two million – NSC",
+        "url": "https://businessday.ng/sports/article/nigerias-sports-industry-creates-over-480000-jobs-targets-two-million-nsc/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-ae60dbbd59553c73c1457388",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "FG may spend 78% of revenue on debt servicing in 2027 if revenue target misses – AERE",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2026-12-31T23:54:40+00:00",
+    "collectedAt": "2027-01-01T02:36:07+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "FG may spend 78% of revenue on debt servicing in 2027 if revenue target misses – AERE",
+        "url": "https://businessday.ng/exclusives/article/fg-may-spend-78-of-revenue-on-debt-servicing-in-2027-if-revenue-target-misses-aere/",
+        "date": "2026-12-31",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-9bd473f12694fb5d7c8c4eb5",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN gives banks till September 2027 to move transaction data home",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2026-12-31T22:43:32+00:00",
+    "collectedAt": "2027-01-01T02:36:07+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "CBN gives banks till September 2027 to move transaction data home",
+        "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+        "date": "2026-12-31",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "feed-82bb98900a89811bee5f741a",
     "kind": "syndicated",
     "status": "published",
@@ -86820,180 +86994,6 @@
         "name": "BusinessDay",
         "title": "BOI launches $200m bond to finance businesses in priority sectors",
         "url": "https://businessday.ng/companies/article/boi-launches-200m-bond-to-finance-businesses-in-priority-sectors/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-32b5e25b9a40b7281440f283",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Mutfwang presents N708.6bn 2027 budget to Plateau assembly",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:39:44+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Mutfwang presents N708.6bn 2027 budget to Plateau assembly",
-        "url": "https://businessday.ng/news/article/mutfwang-presents-n708-6bn-2027-budget-to-plateau-assembly/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-faf02f2825297ee974fd938b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Are things falling apart? As violence threatens 2027 elections",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:36:23+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Are things falling apart? As violence threatens 2027 elections",
-        "url": "https://businessday.ng/opinion/article/are-things-falling-apart-as-violence-threatens-2027-elections/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-86a2e6f2f8b90ed5d5f0382d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Nigeria’s 4.99% GDP Growth: Oyedele says living standards must now improve",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:34:52+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Nigeria’s 4.99% GDP Growth: Oyedele says living standards must now improve",
-        "url": "https://nairametrics.com/2026/12/01/nigerias-4-99-gdp-growth-oyedele-says-living-standards-must-now-improve/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-1003a4dcba47a5627637acbc",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AfriLinx Capital secures $30m IFC financing for Liberian food producers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:32:45+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "AfriLinx Capital secures $30m IFC financing for Liberian food producers",
-        "url": "https://businessday.ng/companies/article/afrilinx-capital-secures-30m-ifc-financing-for-liberian-food-producers/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-4067064536818e26664626ed",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Responsible Consumer Credit Key to Economic Growth—Oyedele",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:27:54+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "Responsible Consumer Credit Key to Economic Growth—Oyedele",
-        "url": "https://businesspost.ng/economy/responsible-consumer-credit-key-to-economic-growth-oyedele/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-09432b25c173ea2dcdd22e5f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Best-performing Nigerian stocks in November: Honeywell Flour Mills leads gainers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "markets",
-    "also": [],
-    "country": "Nigeria",
-    "region": "West Africa",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:23:48+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "nairametrics-com",
-    "sources": [
-      {
-        "name": "Nairametrics",
-        "title": "Best-performing Nigerian stocks in November: Honeywell Flour Mills leads gainers",
-        "url": "https://nairametrics.com/2026/12/01/best-performing-nigerian-stocks-in-november-honeywell-flour-mills-leads-gainers/",
         "date": "2026-12-01",
         "checked": "2026-12-01"
       }
