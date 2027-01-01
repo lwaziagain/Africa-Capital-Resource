@@ -1,5 +1,585 @@
 [
   {
+    "id": "feed-5bd83364aa4d67aaaac50099",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "The ₦69 trillion question: Why 2027 Budget must pass the fiscal credibility and kitchen-table economics tests",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:51:22+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "The ₦69 trillion question: Why 2027 Budget must pass the fiscal credibility and kitchen-table economics tests",
+        "url": "https://businessday.ng/insight-2/article/the-%e2%82%a669-trillion-question-why-2027-budget-must-pass-the-fiscal-credibility-and-kitchen-table-economics-tests/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-1eac1bf48ffc45b227f2a9db",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s presidential promises need a credible price tag",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:32:37+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Nigeria’s presidential promises need a credible price tag",
+        "url": "https://businessday.ng/editorial/article/nigerias-presidential-promises-need-a-credible-price-tag/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-5ff5754586ca77efb74ae936",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Labour decries FG’s failure to constitute Minimum Wage negotiation committee",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:27:29+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Labour decries FG’s failure to constitute Minimum Wage negotiation committee",
+        "url": "https://businessday.ng/news-2/article/labour-decries-fgs-failure-to-constitute-minimum-wage-negotiation-committee/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-60df5e30fb6c11e22fd431c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Mo Abudu’s The Secret Lives of Baba Segi’s Wives grosses N1.02 billion in 30 days",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:27:22+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Mo Abudu’s The Secret Lives of Baba Segi’s Wives grosses N1.02 billion in 30 days",
+        "url": "https://nairametrics.com/2027/01/01/mo-abudus-the-secret-lives-of-baba-segis-wives-grosses-n1-02-billion-in-30-days/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-101c9a2c258b757127303e32",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Kwara: Customs generates N12.32bn revenue, seizes contraband worth N2.52bn",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:23:45+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Kwara: Customs generates N12.32bn revenue, seizes contraband worth N2.52bn",
+        "url": "https://businessday.ng/news-2/article/kwara-customs-generates-n12-32bn-revenue-seizes-contraband-worth-n2-52bn/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-63ae94abd36301890566f43f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "INEC Press Corps warns journalists against fake news, misinformation ahead 2027 polls",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:20:26+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "INEC Press Corps warns journalists against fake news, misinformation ahead 2027 polls",
+        "url": "https://businessday.ng/news-2/article/inec-press-corps-warns-journalists-against-fake-news-misinformation-ahead-2027-polls/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-1e53f4b5c420fd551329331b",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Customs Street Rebounds 0.57% on Last Trading Session of 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T08:45:40+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Customs Street Rebounds 0.57% on Last Trading Session of 2026",
+        "url": "https://businesspost.ng/economy/customs-street-rebounds-0-57-on-last-trading-session-of-2026/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-d3a404e9e4fe328d19d39e90",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Veritas Kapital Assurance Executive Director Sunkanmi Adekeye resigns",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T08:17:22+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Veritas Kapital Assurance Executive Director Sunkanmi Adekeye resigns",
+        "url": "https://nairametrics.com/2027/01/01/veritas-kapital-assurance-executive-director-sunkanmi-adekeye-resigns/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-597b5dae961797b447c6cd75",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira Ends 2026 on Stronger Note, Trades N1,381/$1 at Official Market",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T08:17:04+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Naira Ends 2026 on Stronger Note, Trades N1,381/$1 at Official Market",
+        "url": "https://businesspost.ng/economy/naira-ends-2026-on-stronger-note-trades-n1381-1-at-official-market/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-62f801c150e0fb3177740759",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "SAHCO appoints Babatunde Afolabi as acting CEO after Adenike Aboderin’s resignation",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T08:13:54+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "SAHCO appoints Babatunde Afolabi as acting CEO after Adenike Aboderin’s resignation",
+        "url": "https://nairametrics.com/2027/01/01/sahco-appoints-babatunde-afolabi-as-acting-ceo-after-adenike-aboderins-resignation/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-0aef0f40b437a772defbf373",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "VFD Group begins Ghana investment exit in portfolio restructuring",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T07:44:03+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "VFD Group begins Ghana investment exit in portfolio restructuring",
+        "url": "https://nairametrics.com/2027/01/01/vfd-group-begins-ghana-investment-exit-in-portfolio-restructuring/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-602843e043b97832c19706c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN projects Nigeria’s debt-to-GDP ratio to ease to 31.69% despite N21.18 trillion new borrowing",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "economy",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T07:14:50+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "CBN projects Nigeria’s debt-to-GDP ratio to ease to 31.69% despite N21.18 trillion new borrowing",
+        "url": "https://nairametrics.com/2027/01/01/cbn-projects-nigerias-debt-to-gdp-ratio-to-ease-to-31-69-despite-n21-18-trillion-new-borrowing/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-c93dc799ba35c89327ca5612",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "2027 Presidential Election: Final Appeal to Alhaji Atiku Abubakar",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T07:00:30+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "2027 Presidential Election: Final Appeal to Alhaji Atiku Abubakar",
+        "url": "https://businesspost.ng/featureoped/2027-presidential-election-final-appeal-to-alhaji-atiku-abubakar/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-ace04f710a5f602cd6d6084c",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Tinubu recalls Nigeria’s UN ambassador over remarks condemning US attack on Cuba",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:52:30+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Tinubu recalls Nigeria’s UN ambassador over remarks condemning US attack on Cuba",
+        "url": "https://nairametrics.com/2027/01/01/tinubu-recalls-nigerias-un-ambassador-over-remarks-condemning-us-attack-on-cuba/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-ed23d0d30454f4b2cf15fe57",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Naira closes 2026 at N1,374/$, up 3.85%",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:42:35+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Naira closes 2026 at N1,374/$, up 3.85%",
+        "url": "https://nairametrics.com/2027/01/01/naira-closes-2026-at-n1374-strongest-year-end-level-since-2024/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-7a2eb51d3057f9d4803b76fa",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "CBN Extends Payment Data Localisation Deadline to September 30",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:41:29+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "CBN Extends Payment Data Localisation Deadline to September 30",
+        "url": "https://businesspost.ng/banking/cbn-extends-payment-data-localisation-deadline-to-september-30/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-4bce39d4cb5ca8d37e73bc9e",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria Recalls UN Envoy Jimoh Ibrahim Over US-Cuba Remarks",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:38:32+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Nigeria Recalls UN Envoy Jimoh Ibrahim Over US-Cuba Remarks",
+        "url": "https://businesspost.ng/general/nigeria-recalls-un-envoy-jimoh-ibrahim-over-us-cuba-remarks/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-0d0b53221d4a1a80652744ff",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Anchor Borrowers: Appeal Court overturns N90 million order against Ecobank, berates trial judge",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:33:59+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Anchor Borrowers: Appeal Court overturns N90 million order against Ecobank, berates trial judge",
+        "url": "https://nairametrics.com/2027/01/01/anchor-borrowers-appeal-court-overturns-n90-million-order-against-ecobank-berates-trial-judge/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-13ee3a131089bb9c3ba25d34",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Lagos Concert Tragedy: Seyi Vibez Leaves Police Custody",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:17:04+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Lagos Concert Tragedy: Seyi Vibez Leaves Police Custody",
+        "url": "https://businesspost.ng/showbiz/lagos-concert-tragedy-seyi-vibez-leaves-police-custody/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-07e38f705133a62ca1963f59",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Oil Prices Jump as Trump Officials Discuss Next Steps in Iran War",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T06:00:35+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Oil Prices Jump as Trump Officials Discuss Next Steps in Iran War",
+        "url": "https://businesspost.ng/economy/oil-prices-jump-as-trump-officials-discuss-next-steps-in-iran-war/",
+        "date": "2027-01-01",
+        "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "feed-60aea266eb94e8e3898601d1",
     "kind": "syndicated",
     "status": "published",
@@ -344,6 +924,35 @@
         "url": "https://nairametrics.com/2026/12/31/nigerias-top-20-stocks-post-nominal-gains-of-between-319-01-and-100-in-2026/",
         "date": "2026-12-31",
         "checked": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "feed-7654a3f989a5e6b05f672fa0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Nigeria’s 20 best performing stocks in 2026",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-01",
+    "eventDate": "",
+    "publishedAt": "2026-12-31T18:52:39+00:00",
+    "collectedAt": "2027-01-01T10:09:27+00:00",
+    "sourceId": "nairametrics-com",
+    "sources": [
+      {
+        "name": "Nairametrics",
+        "title": "Nigeria’s 20 best performing stocks in 2026",
+        "url": "https://nairametrics.com/2026/12/31/nigerias-20-best-performing-stocks-in-2026/",
+        "date": "2026-12-31",
+        "checked": "2027-01-01"
       }
     ]
   },
@@ -86387,615 +86996,6 @@
         "url": "https://businesspost.ng/media-outreach/epost-international-logistics-outlines-azerbaijan-expansion-and-planned-regional-investment/",
         "date": "2026-12-02",
         "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-8c2af0c2a57e652f0074fe3f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "MediaPlus Digital Launches AI SEO and GEO Programme to Help Singapore Businesses Get Cited in AI Search Answers",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T00:25:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "businesspost-ng",
-    "sources": [
-      {
-        "name": "Business Post Nigeria",
-        "title": "MediaPlus Digital Launches AI SEO and GEO Programme to Help Singapore Businesses Get Cited in AI Search Answers",
-        "url": "https://businesspost.ng/media-outreach/mediaplus-digital-launches-ai-seo-and-geo-programme-to-help-singapore-businesses-get-cited-in-ai-search-answers/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-dfb6b5471b8acd9c4950ad6f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "startups",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T21:27:34+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "disruptafrica-com",
-    "sources": [
-      {
-        "name": "Disrupt Africa",
-        "title": "Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m",
-        "url": "https://disruptafrica.com/2026/12/01/pan-african-vc-form-loftyinc-capital-closes-alpha-fund-at-over-60m/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-56c062493f45aea94faa9caa",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T21:03:24+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techmoran-com",
-    "sources": [
-      {
-        "name": "TechMoran",
-        "title": "Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa",
-        "url": "https://techmoran.com/2026/12/02/chowdeck-raises-21-million-to-expand-delivery-and-quick-commerce-across-africa/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-db3cd68f7724c7f234a1daa8",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Europe puts R8.2-billion into Vodacom’s African networks",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T19:10:57+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "Europe puts R8.2-billion into Vodacom’s African networks",
-        "url": "https://techcentral.co.za/vodacom-eib-eu-433-million-ericsson-nokia/288938/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-a3f102b062d7e29581c111a4",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Opinion | American Jewish Organizations and the Crisis of Trust",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:53:44+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Opinion | American Jewish Organizations and the Crisis of Trust",
-        "url": "https://dailynewsegypt.com/2026/12/01/opinion-american-jewish-organizations-and-the-crisis-of-trust/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-9882ebb67564b67e3455292b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Opinion | Trump Between Ukraine and Iran: When Interlocking US Interests Become an Obstacle to Peace",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:47:37+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Opinion | Trump Between Ukraine and Iran: When Interlocking US Interests Become an Obstacle to Peace",
-        "url": "https://dailynewsegypt.com/2026/12/01/opinion-trump-between-ukraine-and-iran-when-interlocking-us-interests-become-an-obstacle-to-peace/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-901c75d5c9a4b28219efcdef",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Prometeon to spend $550m on new Alexandria tyre plant",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:39:42+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Prometeon to spend $550m on new Alexandria tyre plant",
-        "url": "https://dailynewsegypt.com/2026/12/01/prometeon-to-spend-550m-on-new-alexandria-tyre-plant/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-1fe763f35df70c591b560490",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Cairo tree-cutters face prosecution under Madbouly’s greening drive",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:35:25+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Cairo tree-cutters face prosecution under Madbouly’s greening drive",
-        "url": "https://dailynewsegypt.com/2026/12/01/cairo-tree-cutters-face-prosecution-under-madboulys-greening-drive/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-53c258c4c5f5a66470a97de9",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Egypt’s FM discusses Middle East de-escalation with Pakistan, Iran, Nile Basin cooperation with Tanzania",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:33:03+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Egypt’s FM discusses Middle East de-escalation with Pakistan, Iran, Nile Basin cooperation with Tanzania",
-        "url": "https://dailynewsegypt.com/2026/12/01/egypts-fm-discusses-middle-east-de-escalation-with-pakistan-iran-nile-basin-cooperation-with-tanzania/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-7dbc849fce21f16f5320b961",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Global shifts fuel uncertainty, disrupt value chains and raise financing costs: Planning Minister",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "banking",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:29:38+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Global shifts fuel uncertainty, disrupt value chains and raise financing costs: Planning Minister",
-        "url": "https://dailynewsegypt.com/2026/12/01/global-shifts-fuel-uncertainty-disrupt-value-chains-and-raise-financing-costs-planning-minister/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-674802b0835527bfe7a9c147",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Egypt considers AI-powered platform to protect children online",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:24:50+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Egypt considers AI-powered platform to protect children online",
-        "url": "https://dailynewsegypt.com/2026/12/01/egypt-considers-ai-powered-platform-to-protect-children-online/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-45eb833907482e5e51885a75",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Infinity Towers partners with IWG to launch No18 flexible workspace brand in Egypt",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T17:02:25+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Infinity Towers partners with IWG to launch No18 flexible workspace brand in Egypt",
-        "url": "https://dailynewsegypt.com/2026/12/01/infinity-towers-partners-with-iwg-to-launch-no18-flexible-workspace-brand-in-egypt/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-72d83d9e1d83c8300d33345f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Savills to run and lease IMKAN Misr’s Alburouj Business Park",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Egypt",
-    "region": "North Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T16:59:32+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Savills to run and lease IMKAN Misr’s Alburouj Business Park",
-        "url": "https://dailynewsegypt.com/2026/12/01/savills-to-run-and-lease-imkan-misrs-alburouj-business-park/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-2c4fe5d0a62d670fbdf07092",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "ISACA Launches New Early-Career Cybersecurity Certification to Close the Gap Between Cyber Knowledge and Job Readiness",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T16:57:00+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "itweb-co-za",
-    "sources": [
-      {
-        "name": "ITWeb",
-        "title": "ISACA Launches New Early-Career Cybersecurity Certification to Close the Gap Between Cyber Knowledge and Job Readiness",
-        "url": "https://www.itweb.co.za/article/isaca-launches-new-early-career-cybersecurity-certification-to-close-the-gap-between-cyber-knowledge-and-job-readiness/KBpdgvpmVlp7LEew",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-fa71367f60f0fffaf77d5c81",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Egypt’s garment exports projected to surpass $4bn in 2026",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "economy",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T16:56:54+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "dailynewsegypt-com",
-    "sources": [
-      {
-        "name": "Daily News Egypt",
-        "title": "Egypt’s garment exports projected to surpass $4bn in 2026",
-        "url": "https://dailynewsegypt.com/2026/12/01/egypts-garment-exports-projected-to-surpass-4bn-in-2026/",
-        "date": "2026-12-01",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-0653ce0efa1189aea9116152",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Mining giants lose $500bn in four-month sell-off",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Mining giants lose $500bn in four-month sell-off",
-        "url": "https://miningmx.com/2026-12-01-mining-giants-lose-500bn-in-four-month-sell-off",
-        "date": "",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-486d316de673080020d45af5",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Exxaro sets aside R4bn for further manganese expansion",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Exxaro sets aside R4bn for further manganese expansion",
-        "url": "https://miningmx.com/2026-12-01-exxaro-sets-aside-r4bn-for-further-manganese-expansion",
-        "date": "",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-9455cff68b7b632b4b734b9f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Congo's state gold trader targets expansion to curb smuggling",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "Congo's state gold trader targets expansion to curb smuggling",
-        "url": "https://miningmx.com/2026-12-01-congo-s-state-gold-trader-targets-expansion-to-curb-smuggling",
-        "date": "",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-c7e970184a0096143aaccdc1",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "PGM miners' emissions climb despite lower production",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": null,
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "miningmx-com",
-    "sources": [
-      {
-        "name": "Miningmx",
-        "title": "PGM miners' emissions climb despite lower production",
-        "url": "https://miningmx.com/news/2026-11-27-pgm-miners-emissions-climb-despite-lower-production",
-        "date": "",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-fb16f6a2bdbb0d6b3e84113c",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Pay our withheld salaries, respect non-victimisation clause-ASUU tells FG, as LAUTECH, EAUED threaten strike resumption",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:44:27+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "Pay our withheld salaries, respect non-victimisation clause-ASUU tells FG, as LAUTECH, EAUED threaten strike resumption",
-        "url": "https://businessday.ng/news/article/pay-our-withheld-salaries-respect-non-victimisation-clause-asuu-tells-fg-as-lautech-eaued-threaten-strike-resumption/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "id": "feed-29bd38a90632f2710cbc5639",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "BOI launches $200m bond to finance businesses in priority sectors",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-01",
-    "eventDate": "",
-    "publishedAt": "2026-12-01T15:42:15+00:00",
-    "collectedAt": "2026-12-01T15:49:12+00:00",
-    "sourceId": "businessday-ng",
-    "sources": [
-      {
-        "name": "BusinessDay",
-        "title": "BOI launches $200m bond to finance businesses in priority sectors",
-        "url": "https://businessday.ng/companies/article/boi-launches-200m-bond-to-finance-businesses-in-priority-sectors/",
-        "date": "2026-12-01",
-        "checked": "2026-12-01"
       }
     ]
   }
