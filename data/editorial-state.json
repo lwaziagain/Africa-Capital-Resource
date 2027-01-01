@@ -3851,7 +3851,8 @@
     "feed-87c3d5ed0ddaffe64139c209": "outside_freshness_window",
     "feed-891b804426635a7a906fa2c1": "outside_freshness_window",
     "feed-71219dcbac068ef886111dc4": "source_unavailable_or_insufficient",
-    "feed-d2487f9f183dc45fb9cfdd46": "rejected"
+    "feed-d2487f9f183dc45fb9cfdd46": "rejected",
+    "feed-a4b29c8cee1dd584ca2ca5c1": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5302,7 +5303,8 @@
     "c24088ca88a69d85b51c66888a563ff0c995bb31727e9040d628b8caff0aa849",
     "cdd466d4f6590fb2d552d9a9300142bf5a06bbabb493109c4652cbca3bb31985",
     "de898925b9d2f124fd6ebdbbe26c88413b83e1379a4046f94532f8024ae1d2e1",
-    "d2487f9f183dc45fb9cfdd463cb7460957898cfda6abf01ab5ffd3ec86270a61"
+    "d2487f9f183dc45fb9cfdd463cb7460957898cfda6abf01ab5ffd3ec86270a61",
+    "a4b29c8cee1dd584ca2ca5c16f098225c843b7200dd28ff8876341b39568a0dd"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -11513,6 +11515,28 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-a4b29c8cee1dd584ca2ca5c1": {
+      "started_at": "2027-01-01T02:37:36.154381+00:00",
+      "source_id": "techcabal-com",
+      "category": "startups",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-a4b29c8cee1dd584ca2ca5c1",
+        "version": "interest-popularity-v2",
+        "score": 44.99,
+        "signals": {
+          "Investment, funding or ownership change": 18,
+          "Explicit African relevance": 18,
+          "Freshness": 8.99
+        }
+      }
     }
   },
   "last_run": "2026-12-31T21:49:27.409071+00:00",
@@ -11521,16 +11545,6 @@
   "month_accounted_usd": "4.795334",
   "daily_attempts": 6,
   "selection_preview": [
-    {
-      "id": "feed-d2487f9f183dc45fb9cfdd46",
-      "version": "interest-popularity-v2",
-      "score": 45.57,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Explicit African relevance": 18,
-        "Freshness": 9.57
-      }
-    },
     {
       "id": "feed-a4b29c8cee1dd584ca2ca5c1",
       "version": "interest-popularity-v2",
@@ -11542,33 +11556,45 @@
       }
     },
     {
-      "id": "feed-7d4b6d4c859d2af3d93e2bd2",
-      "version": "interest-popularity-v2",
-      "score": 37.25,
-      "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 7.25
-      }
-    },
-    {
       "id": "feed-75e57a0b4d3515e3dc3f3038",
       "version": "interest-popularity-v2",
-      "score": 36.54,
+      "score": 34.54,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 8.54
+        "Freshness": 8.54,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-7d4b6d4c859d2af3d93e2bd2",
+      "version": "interest-popularity-v2",
+      "score": 33.25,
+      "signals": {
+        "Company performance or market movement": 12,
+        "Explicit African relevance": 18,
+        "Freshness": 7.25,
+        "Publisher already attempted today": -4
       }
     },
     {
       "id": "feed-7171e096f15a28480e159648",
       "version": "interest-popularity-v2",
-      "score": 35.07,
+      "score": 33.07,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 7.07
+        "Freshness": 7.07,
+        "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-51e41dc2767492df8b09a5c8",
+      "version": "interest-popularity-v2",
+      "score": 27.91,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Freshness": 9.91
       }
     }
   ]
