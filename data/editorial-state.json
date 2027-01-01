@@ -3851,7 +3851,7 @@
     "feed-87c3d5ed0ddaffe64139c209": "outside_freshness_window",
     "feed-891b804426635a7a906fa2c1": "outside_freshness_window",
     "feed-71219dcbac068ef886111dc4": "source_unavailable_or_insufficient",
-    "feed-d2487f9f183dc45fb9cfdd46": "attempted"
+    "feed-d2487f9f183dc45fb9cfdd46": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -11489,8 +11489,8 @@
       "source_id": "businesspost-ng",
       "category": "companies",
       "country": "Pan-African",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.005136",
       "actual_usd": "0.005136",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -11511,7 +11511,8 @@
           "Explicit African relevance": 18,
           "Freshness": 9.57
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-31T21:49:27.409071+00:00",
