@@ -3919,7 +3919,8 @@
     "feed-d3de78e07e140abcc1ff6948": "outside_freshness_window",
     "feed-cd847d579dc8ef121e3ccfdf": "outside_freshness_window",
     "feed-d80639a596bc257e563c121e": "outside_freshness_window",
-    "feed-7171e096f15a28480e159648": "rejected"
+    "feed-7171e096f15a28480e159648": "rejected",
+    "feed-7d4b6d4c859d2af3d93e2bd2": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5374,7 +5375,8 @@
     "a4b29c8cee1dd584ca2ca5c16f098225c843b7200dd28ff8876341b39568a0dd",
     "602843e043b97832c19706c0c007ae269faffecd43bebde540fc1fe40ce416a9",
     "0aef0f40b437a772defbf373ea410fe6befe19303b58c751af86c0130cab89f5",
-    "7171e096f15a28480e1596488737a70910a9aa7e3dfd472412959e3c9ccf39ca"
+    "7171e096f15a28480e1596488737a70910a9aa7e3dfd472412959e3c9ccf39ca",
+    "7d4b6d4c859d2af3d93e2bd29af6e1a5704e9bd9aa22bdce1ff1923206db6a4e"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -11709,6 +11711,30 @@
         }
       },
       "reason": "Event date is future or too old for automatic reporting."
+    },
+    "feed-7d4b6d4c859d2af3d93e2bd2": {
+      "started_at": "2027-01-01T18:28:22.113039+00:00",
+      "source_id": "businesspost-ng",
+      "category": "markets",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-7d4b6d4c859d2af3d93e2bd2",
+        "version": "interest-popularity-v2",
+        "score": 25.29,
+        "signals": {
+          "Company performance or market movement": 12,
+          "Explicit African relevance": 18,
+          "Freshness": 3.29,
+          "Publisher already attempted today": -4,
+          "Country already attempted today": -4
+        }
+      }
     }
   },
   "last_run": "2027-01-01T10:10:44.904507+00:00",
@@ -11717,28 +11743,6 @@
   "month_accounted_usd": "0.018554",
   "daily_attempts": 4,
   "selection_preview": [
-    {
-      "id": "feed-7171e096f15a28480e159648",
-      "version": "interest-popularity-v2",
-      "score": 27.11,
-      "signals": {
-        "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 3.11,
-        "Topic already attempted today": -4
-      }
-    },
-    {
-      "id": "feed-5ff5754586ca77efb74ae936",
-      "version": "interest-popularity-v2",
-      "score": 25.75,
-      "signals": {
-        "Household or economy-wide impact": 24,
-        "Freshness": 9.75,
-        "Topic already attempted today": -4,
-        "Country already attempted today": -4
-      }
-    },
     {
       "id": "feed-7d4b6d4c859d2af3d93e2bd2",
       "version": "interest-popularity-v2",
@@ -11752,12 +11756,14 @@
       }
     },
     {
-      "id": "feed-2950dab8800b838470b0e336",
+      "id": "feed-5ff5754586ca77efb74ae936",
       "version": "interest-popularity-v2",
-      "score": 23.79,
+      "score": 23.75,
       "signals": {
-        "Jobs, losses or service disruption": 20,
-        "Freshness": 3.79
+        "Household or economy-wide impact": 24,
+        "Freshness": 9.75,
+        "Topic already attempted today": -6,
+        "Country already attempted today": -4
       }
     },
     {
@@ -11769,6 +11775,29 @@
         "Quantified financial development": 5,
         "Freshness": 0.11,
         "Topic already attempted today": -2
+      }
+    },
+    {
+      "id": "feed-2950dab8800b838470b0e336",
+      "version": "interest-popularity-v2",
+      "score": 19.79,
+      "signals": {
+        "Jobs, losses or service disruption": 20,
+        "Freshness": 3.79,
+        "Publisher already attempted today": -4
+      }
+    },
+    {
+      "id": "feed-75e57a0b4d3515e3dc3f3038",
+      "version": "interest-popularity-v2",
+      "score": 14.57,
+      "signals": {
+        "Investment, funding or ownership change": 18,
+        "Reported concrete development": 10,
+        "Freshness": 4.57,
+        "Publisher already attempted today": -8,
+        "Topic already attempted today": -6,
+        "Country already attempted today": -4
       }
     }
   ]
