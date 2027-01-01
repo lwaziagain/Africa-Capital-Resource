@@ -3852,7 +3852,36 @@
     "feed-891b804426635a7a906fa2c1": "outside_freshness_window",
     "feed-71219dcbac068ef886111dc4": "source_unavailable_or_insufficient",
     "feed-d2487f9f183dc45fb9cfdd46": "rejected",
-    "feed-a4b29c8cee1dd584ca2ca5c1": "rejected"
+    "feed-a4b29c8cee1dd584ca2ca5c1": "rejected",
+    "feed-090854893eccf01941ea5b68": "outside_freshness_window",
+    "feed-46747a2461616685197ec0dc": "outside_freshness_window",
+    "feed-88592a50df5c0afeba7c5478": "outside_freshness_window",
+    "feed-241583d51d7a3b76da4d6f4f": "outside_freshness_window",
+    "feed-9e9cf5375d84b3607895cd2a": "outside_freshness_window",
+    "feed-26a671a43e359876c964f14f": "outside_freshness_window",
+    "feed-f1e904c1bd6ab72fa966cf7c": "outside_freshness_window",
+    "feed-cd99233f81e0284fa923dd94": "outside_freshness_window",
+    "feed-592b2f3b4a1b0a6c124eddd4": "outside_freshness_window",
+    "feed-243f789a1e0f56d48ff8c193": "outside_freshness_window",
+    "feed-98173a319a02d5dfb4cd46ca": "outside_freshness_window",
+    "feed-a57f97cbb6e4538d27080348": "outside_freshness_window",
+    "feed-ba4a4c2d623c4a680ace13fa": "outside_freshness_window",
+    "feed-8401bef9fec1873494e14ba7": "outside_freshness_window",
+    "feed-cfd89599f55cf1e0a6223524": "outside_freshness_window",
+    "feed-ce4d8c4d09fbac33482e861a": "outside_freshness_window",
+    "feed-5ce549a84d11ca88c314304a": "outside_freshness_window",
+    "feed-51fb7a0ecef5c5b595838d3b": "outside_freshness_window",
+    "feed-a0f5e900b26d4b6f6a1d3c13": "outside_freshness_window",
+    "feed-e612a7014da2bd23d85cc0bd": "outside_freshness_window",
+    "feed-256d7e1fa021c7b0d0a6e43f": "outside_freshness_window",
+    "feed-44cab84c309c3dda9ea4c4c7": "outside_freshness_window",
+    "feed-6e61456c606c49f413aa7dad": "outside_freshness_window",
+    "feed-03e0bc1ee04f9f3848e4cfeb": "outside_freshness_window",
+    "feed-5d5476657493b7638c52828e": "outside_freshness_window",
+    "feed-4ae329fcc8cb2ce9468ffccd": "outside_freshness_window",
+    "feed-b40ee9d8da2b515675046dc7": "outside_freshness_window",
+    "feed-9101656efafdda18f0644ad1": "outside_freshness_window",
+    "feed-602843e043b97832c19706c0": "attempted"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -5304,7 +5333,8 @@
     "cdd466d4f6590fb2d552d9a9300142bf5a06bbabb493109c4652cbca3bb31985",
     "de898925b9d2f124fd6ebdbbe26c88413b83e1379a4046f94532f8024ae1d2e1",
     "d2487f9f183dc45fb9cfdd463cb7460957898cfda6abf01ab5ffd3ec86270a61",
-    "a4b29c8cee1dd584ca2ca5c16f098225c843b7200dd28ff8876341b39568a0dd"
+    "a4b29c8cee1dd584ca2ca5c16f098225c843b7200dd28ff8876341b39568a0dd",
+    "602843e043b97832c19706c0c007ae269faffecd43bebde540fc1fe40ce416a9"
   ],
   "attempts": {
     "feed-3c1811ecb7cfb0a5dfc351ce": {
@@ -11545,6 +11575,29 @@
         }
       },
       "reason": "Insufficient supported facts."
+    },
+    "feed-602843e043b97832c19706c0": {
+      "started_at": "2027-01-01T10:10:31.064603+00:00",
+      "source_id": "nairametrics-com",
+      "category": "economy",
+      "country": "Nigeria",
+      "status": "reserved",
+      "accounted_usd": "0.462288",
+      "actual_usd": "0",
+      "model": "claude-sonnet-5-5",
+      "stages": {},
+      "ambiguous_charge": false,
+      "selection": {
+        "id": "feed-602843e043b97832c19706c0",
+        "version": "interest-popularity-v2",
+        "score": 51.27,
+        "signals": {
+          "Household or economy-wide impact": 24,
+          "Explicit African relevance": 18,
+          "Freshness": 11.27,
+          "Country already attempted today": -2
+        }
+      }
     }
   },
   "last_run": "2027-01-01T02:37:53.992543+00:00",
@@ -11554,55 +11607,59 @@
   "daily_attempts": 2,
   "selection_preview": [
     {
-      "id": "feed-a4b29c8cee1dd584ca2ca5c1",
+      "id": "feed-602843e043b97832c19706c0",
       "version": "interest-popularity-v2",
-      "score": 44.99,
+      "score": 51.27,
       "signals": {
-        "Investment, funding or ownership change": 18,
+        "Household or economy-wide impact": 24,
         "Explicit African relevance": 18,
-        "Freshness": 8.99
+        "Freshness": 11.27,
+        "Country already attempted today": -2
       }
     },
     {
-      "id": "feed-75e57a0b4d3515e3dc3f3038",
+      "id": "feed-0aef0f40b437a772defbf373",
       "version": "interest-popularity-v2",
-      "score": 34.54,
+      "score": 45.39,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Reported concrete development": 10,
-        "Freshness": 8.54,
+        "Explicit African relevance": 18,
+        "Freshness": 11.39,
         "Topic already attempted today": -2
       }
     },
     {
-      "id": "feed-7d4b6d4c859d2af3d93e2bd2",
+      "id": "feed-5ff5754586ca77efb74ae936",
       "version": "interest-popularity-v2",
-      "score": 33.25,
+      "score": 31.82,
       "signals": {
-        "Company performance or market movement": 12,
-        "Explicit African relevance": 18,
-        "Freshness": 7.25,
-        "Publisher already attempted today": -4
+        "Household or economy-wide impact": 24,
+        "Freshness": 11.82,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
       }
     },
     {
       "id": "feed-7171e096f15a28480e159648",
       "version": "interest-popularity-v2",
-      "score": 33.07,
+      "score": 31.19,
       "signals": {
         "Investment, funding or ownership change": 18,
         "Reported concrete development": 10,
-        "Freshness": 7.07,
+        "Freshness": 5.19,
         "Topic already attempted today": -2
       }
     },
     {
-      "id": "feed-51e41dc2767492df8b09a5c8",
+      "id": "feed-75e57a0b4d3515e3dc3f3038",
       "version": "interest-popularity-v2",
-      "score": 27.91,
+      "score": 30.65,
       "signals": {
         "Investment, funding or ownership change": 18,
-        "Freshness": 9.91
+        "Reported concrete development": 10,
+        "Freshness": 6.65,
+        "Topic already attempted today": -2,
+        "Country already attempted today": -2
       }
     }
   ]
