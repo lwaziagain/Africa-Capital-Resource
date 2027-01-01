@@ -3852,7 +3852,7 @@
     "feed-891b804426635a7a906fa2c1": "outside_freshness_window",
     "feed-71219dcbac068ef886111dc4": "source_unavailable_or_insufficient",
     "feed-d2487f9f183dc45fb9cfdd46": "rejected",
-    "feed-a4b29c8cee1dd584ca2ca5c1": "attempted"
+    "feed-a4b29c8cee1dd584ca2ca5c1": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -11521,8 +11521,8 @@
       "source_id": "techcabal-com",
       "category": "startups",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.004896",
       "actual_usd": "0.004896",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -11543,7 +11543,8 @@
           "Explicit African relevance": 18,
           "Freshness": 8.99
         }
-      }
+      },
+      "reason": "Insufficient supported facts."
     }
   },
   "last_run": "2026-12-31T21:49:27.409071+00:00",
