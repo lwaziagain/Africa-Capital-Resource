@@ -1,5 +1,179 @@
 [
   {
+    "id": "feed-3198fcc5ed5b354521bfa80f",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Attacks, killings that shake Plateau in 2026 expose deepening security crisis",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T19:34:49+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "Attacks, killings that shake Plateau in 2026 expose deepening security crisis",
+        "url": "https://businessday.ng/exclusives/article/attacks-killings-that-shake-plateau-in-2026-expose-deepening-security-crisis/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
+    "id": "feed-cbfe66a9ab1a929d97ee1469",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "United Nigeria airlines suffers bird strike, foreign object debris, ground incident in 3 days",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T19:24:25+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "businessday-ng",
+    "sources": [
+      {
+        "name": "BusinessDay",
+        "title": "United Nigeria airlines suffers bird strike, foreign object debris, ground incident in 3 days",
+        "url": "https://businessday.ng/aviation/article/united-nigeria-airlines-suffers-bird-strike-foreign-object-debris-ground-incident-in-3-days/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
+    "id": "feed-7025f1969ce55f616ebf1005",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Seplat Energy Welcomes Tony Elumelu as New Board Chairman",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T19:12:56+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Seplat Energy Welcomes Tony Elumelu as New Board Chairman",
+        "url": "https://businesspost.ng/jobs/seplat-energy-welcomes-tony-elumelu-as-new-board-chairman/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
+    "id": "feed-1d68d570232d1ddb72f3cf40",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Two Substantial Abbey Bank Shareholders Offload 1.285 billion Shares",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "markets",
+    "also": [],
+    "country": "Nigeria",
+    "region": "West Africa",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T19:09:49+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Two Substantial Abbey Bank Shareholders Offload 1.285 billion Shares",
+        "url": "https://businesspost.ng/economy/two-substantial-abbey-bank-shareholders-offload-1-285-billion-shares/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
+    "id": "feed-08734bfebaf17fb372b63be3",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Pastor Bolaji Idowu Steps Down as Amid Allegations",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T18:34:21+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "Pastor Bolaji Idowu Steps Down as Amid Allegations",
+        "url": "https://businesspost.ng/general/pastor-bolaji-idowu-steps-down-as-amid-allegations/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
+    "id": "feed-893bc71c6dedfc80124228f6",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "Foreign banks inject $33 million into Kenyan units as capital deadline expires",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "banking",
+    "also": [],
+    "country": "Kenya",
+    "region": "East Africa",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T17:56:43+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "techcabal-com",
+    "sources": [
+      {
+        "name": "TechCabal",
+        "title": "Foreign banks inject $33 million into Kenyan units as capital deadline expires",
+        "url": "https://techcabal.com/2027/01/01/foreign-parents-bail-kenya-units-bank/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "feed-0376f02eaded6eaa2e526b4a",
     "kind": "syndicated",
     "status": "published",
@@ -402,6 +576,35 @@
         "url": "https://businessday.ng/editorial/article/nigerias-presidential-promises-need-a-credible-price-tag/",
         "date": "2027-01-01",
         "checked": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "feed-6c753712d8b925f43ba881c0",
+    "kind": "syndicated",
+    "status": "published",
+    "type": "Source story",
+    "headline": "NASD Exchange Declines 0.83% as Market Cap Falls to N2.676trn",
+    "standfirst": "",
+    "summary": "",
+    "body": [],
+    "category": "companies",
+    "also": [],
+    "country": "Pan-African",
+    "region": "Pan-African",
+    "companies": [],
+    "acsDate": "2027-01-02",
+    "eventDate": "",
+    "publishedAt": "2027-01-01T09:29:10+00:00",
+    "collectedAt": "2027-01-02T00:00:43+00:00",
+    "sourceId": "businesspost-ng",
+    "sources": [
+      {
+        "name": "Business Post Nigeria",
+        "title": "NASD Exchange Declines 0.83% as Market Cap Falls to N2.676trn",
+        "url": "https://businesspost.ng/economy/nasd-exchange-declines-0-83-as-market-cap-falls-to-n2-676trn/",
+        "date": "2027-01-01",
+        "checked": "2027-01-02"
       }
     ]
   },
@@ -86791,209 +86994,6 @@
         "name": "ITWeb",
         "title": "It’s a new Wild West as AI puts pressure on MSSPs",
         "url": "https://www.itweb.co.za/article/its-a-new-wild-west-as-ai-puts-pressure-on-mssps/WnxpEv4Ywxx7V8XL",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-d530d7f8592407684162cd0d",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "EasyEquities is back online",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T07:15:20+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "EasyEquities is back online",
-        "url": "https://techcentral.co.za/easyequities-back-online/288953/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-0e74b9e7b08f05bcaa806ffe",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "The battle for South African e-commerce is getting tougher for Takealot",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T07:14:27+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcabal-com",
-    "sources": [
-      {
-        "name": "TechCabal",
-        "title": "The battle for South African e-commerce is getting tougher for Takealot",
-        "url": "https://techcabal.com/2026/12/02/takealot-sa-e-commerce-competition/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-c2c674d06d45d08bbe7ddeb6",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T07:13:16+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-        "url": "https://cms.cnbcafrica.com/2026/warren-buffett-the-billionaire-sage-of-investing-dies-at-age-96/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-260196008c70a9a57a86459b",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "UN agency stops aid for Trump administration deportees in Cameroon over rights concerns, statement says",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Cameroon",
-    "region": "Central Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T07:04:07+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "UN agency stops aid for Trump administration deportees in Cameroon over rights concerns, statement says",
-        "url": "https://cms.cnbcafrica.com/2026/un-agency-stops-aid-for-trump-administration-deportees-in-cameroon-over-rights-concerns-statement-says/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-fc8be32c2e0b1d5bc6b6110f",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "IDC not seeking long-term control of ArcelorMittal South Africa, minister says",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "South Africa",
-    "region": "Southern Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T07:00:43+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "IDC not seeking long-term control of ArcelorMittal South Africa, minister says",
-        "url": "https://cms.cnbcafrica.com/2026/idc-not-seeking-long-term-control-of-arcelormittal-south-africa-minister-says/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-3bc0670bbcc89b2d52093038",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "Moody’s places Ethiopia on upgrade watch over $1 billion bond exchange",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "companies",
-    "also": [],
-    "country": "Ethiopia",
-    "region": "East Africa",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:58:52+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "cnbcafrica-com",
-    "sources": [
-      {
-        "name": "CNBC Africa",
-        "title": "Moody’s places Ethiopia on upgrade watch over $1 billion bond exchange",
-        "url": "https://cms.cnbcafrica.com/2026/moodys-places-ethiopia-on-upgrade-watch-over-1-billion-bond-exchange/",
-        "date": "2026-12-02",
-        "checked": "2026-12-02"
-      }
-    ]
-  },
-  {
-    "id": "feed-d5c75466494fa62025521509",
-    "kind": "syndicated",
-    "status": "published",
-    "type": "Source story",
-    "headline": "AI won’t replace people but it will expose them",
-    "standfirst": "",
-    "summary": "",
-    "body": [],
-    "category": "tech",
-    "also": [],
-    "country": "Pan-African",
-    "region": "Pan-African",
-    "companies": [],
-    "acsDate": "2026-12-02",
-    "eventDate": "",
-    "publishedAt": "2026-12-02T06:47:42+00:00",
-    "collectedAt": "2026-12-02T13:46:31+00:00",
-    "sourceId": "techcentral-co-za",
-    "sources": [
-      {
-        "name": "TechCentral",
-        "title": "AI won’t replace people but it will expose them",
-        "url": "https://techcentral.co.za/ai-wont-replace-people-it-will-expose-them/288943/",
         "date": "2026-12-02",
         "checked": "2026-12-02"
       }
