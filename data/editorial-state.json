@@ -3937,7 +3937,7 @@
     "feed-2a0cc7efaa0c7e6b27a5d96a": "outside_freshness_window",
     "feed-58e60982a5e8a4ccbdc9a898": "outside_freshness_window",
     "feed-3022b5945affc000b59794c5": "outside_freshness_window",
-    "feed-5ff5754586ca77efb74ae936": "attempted"
+    "feed-5ff5754586ca77efb74ae936": "rejected"
   },
   "seen_urls": [
     "83059c347c05bb78f70282455aeb94cc059d867d6d16a05b19659cf692afc85e",
@@ -11767,8 +11767,8 @@
       "source_id": "businessday-ng",
       "category": "companies",
       "country": "Nigeria",
-      "status": "reserved",
-      "accounted_usd": "0.462288",
+      "status": "rejected",
+      "accounted_usd": "0.037776",
       "actual_usd": "0.037776",
       "model": "claude-sonnet-5-5",
       "stages": {
@@ -11800,7 +11800,8 @@
           "Household or economy-wide impact": 24,
           "Freshness": 8.36
         }
-      }
+      },
+      "reason": "Draft failed automated factual/editorial review."
     }
   },
   "last_run": "2027-01-01T18:28:44.113840+00:00",
